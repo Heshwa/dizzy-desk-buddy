@@ -1,6 +1,6 @@
 # Dizzy V2
 
-Full-motion prototype with a 1.75-inch AMOLED, eight joints, 24 reactions, voice conversation and real phone audio firmware. The desktop work is runnable now. The first hardware build is estimated at **₹9,752** including charger and print allowance. Confirm the delivered total stays below ₹10,000. [Parts estimate](hardware/BOM.csv)
+Full-motion prototype with a 1.75-inch AMOLED, eight joints, 24 reactions, voice conversation and Bluetooth Classic phone audio firmware. The [latest design preview](reports/design-preview/) records the revised enclosure, Webots motion and live Wokwi harness runs. The [prototype buying list](hardware/PROCUREMENT.md) estimates **₹13,708** for electronics and **₹15,258–₹15,758** for a first build with printing and shipping. These estimates exceed the original ₹10,000 target.
 
 ## Run on this Mac
 
@@ -23,5 +23,6 @@ To open the independent LVGL preview, run `v2/tools/build-preview.sh` from the p
 
 ## CAD and validation
 
-- [FreeCAD assembly](cad/output/Dizzy_V2.FCStd), [assembly GIF](cad/output/assembly.gif), [CAD assembly guide](cad/README.md), [component fit report](cad/output/fit-report.json).
+- [Latest preview images and recordings](reports/design-preview/) and [design preview Page downloads](https://chatgpt.com/space/page_20179f4d3d408191a9832c3d7dc09176).
+- [Checked-in FreeCAD assembly](cad/output/Dizzy_V2.FCStd), [CAD assembly guide](cad/README.md), and [component fit report](cad/output/fit-report.json) for the earlier source revision.
 - The separate `webots/worlds/dizzy_v2_cad.wbt` scene displays CAD-derived meshes. See the [test report](reports/TEST-REPORT.md) for confirmed, failed and hardware-dependent checks.

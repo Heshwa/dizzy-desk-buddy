@@ -2,6 +2,8 @@
 
 Open `output/Dizzy_V2.FCStd` to inspect printable solids and provisional component envelopes. The Parts group, individual STEP/STL files, front/rear pictures and assembly GIF correspond to this revision. Rebuild with `build.sh` or `Build.FCMacro`. The part dimensions and removal labels come from `components.json`.
 
+The [later enclosure preview](../reports/design-preview/) shows the revised shoulder collars, hip shrouds, and hands. Its updated FreeCAD assembly and bench sample STLs are linked on the [design preview Page](https://chatgpt.com/space/page_20179f4d3d408191a9832c3d7dc09176). The build files here regenerate the earlier assembly.
+
 1. Bring up the two electronic branches and controls on the open rig. Measure every board, the display cover glass and connector, the battery and supplied servo horns.
 2. Compare the measurements to the component envelopes. Check the display seat, neck pin gauge, chosen captive nuts and trial screw bosses before ordering a full shell print.
 3. Install the battery drawer, board retainers and controls in the torso. Place the pack low and leave the rear removal path and harness slack available.

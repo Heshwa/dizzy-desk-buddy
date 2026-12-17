@@ -1,6 +1,6 @@
 # Dizzy handover for the next agent
 
-This repository contains the current V1 project plus the implemented V2 prototype. Preserve the V1 assets while continuing V2. Treat this as a prototype: CAD dimensions and the under-₹10,000 budget are planning estimates until real parts are measured, a print is quoted, and hardware is tested.
+This repository contains the V1 project and the V2 prototype. Preserve the V1 assets while continuing V2. See the [newer enclosure and simulation preview](v2/reports/design-preview/) and [prototype buying list](v2/hardware/PROCUREMENT.md). The first-build estimate exceeds the original ₹10,000 target. The actual delivered cost depends on stock, checkout prices, and a print quote.
 
 ## Start here
 
@@ -17,13 +17,13 @@ This repository contains the current V1 project plus the implemented V2 prototyp
 - Webots motion and CAD-derived scenes passed the recorded gait, dance, and joint-limit checks.
 - Both ESP-IDF firmware targets build. Images in `v2/firmware/images/` have not been flashed to physical devices.
 - FreeCAD exports and sampled mesh checks are available in `v2/cad/output/`; component interference is checked using simplified boxes. This does not verify cable routing, real connector clearance, fastening, or strength.
-- Wokwi fixture/chip compilation passed; the full Wokwi run did not start because no CLI token is configured.
+- The original Wokwi fixture and chips compiled, and the later design preview records a passing live harness run. Its [capture and scope](v2/reports/design-preview/) are in the repository.
 
 ## Highest-priority remaining work
 
-1. Run the actual Wokwi simulation with a locally configured CLI token, then update the test report with evidence.
+1. Bring the revised FreeCAD assembly and bench files into GitHub from the [design preview Page](https://chatgpt.com/space/page_20179f4d3d408191a9832c3d7dc09176). Recover the matching source and rerun the geometry and simulation checks for that revision. The proposed SER0046 shoulder upgrade still needs a separate fit and travel verification.
 2. On the selected physical parts, verify AMOLED timing/safe area, microphone and speaker, Android/iPhone Bluetooth playback, servo currents, battery protection, motor shutoff, and thermal behavior. Do not present simulation as physical validation.
-3. Measure purchased components and connectors; revise adjustable carriers, harnesses, service paths, and mass estimates in FreeCAD. Slice the complete print and confirm delivered cost stays below ₹10,000.
+3. Measure purchased components and connectors. Revise carriers, harnesses, service paths, and mass estimates in FreeCAD. Slice the print and compare the actual quote with the build budget.
 4. Only after the open-frame rig passes current, voltage, fall, and stop checks, test unassisted walking. The simulated gait is tuned to its model; real walking remains disabled in the default head firmware image.
 5. Update `v2/reports/TEST-REPORT.md` with every new result, including failures and test conditions.
 
