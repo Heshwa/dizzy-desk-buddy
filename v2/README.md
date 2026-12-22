@@ -6,6 +6,12 @@
 
 [Start with the illustrated guide](reports/M2/Guide.html) · [Fitted STEP](cad/m2/output/Fitted_interfaces.step) · [All 30 faces](reports/M2/Faces.png)
 
+## Wiring and unpowered assembly
+
+[System map](deliverables/assembly/Wiring-map.png) · [Print guide](deliverables/assembly/Wiring-Assembly.pdf) · [Trace a wire offline](deliverables/assembly/Trace-a-wire.html) · [Narrated video](deliverables/assembly/Wiring-Assembly.mp4) · [Rebuild the guide](tools/assembly/README.md)
+
+Open the downloaded HTML locally to search a pin or joint. The video switches from wiring to exploded CAD at 03:39. Print pages 16-23 for the inspection record and tags. Keep power disconnected. The H2 drawing is provisional and the dry-fit sequence does not qualify the assembly.
+
 ## Try the current robot
 
 Double-click **Walk 30 cm.command** to run only the walk and hold in Webots. Use **Live Wokwi.command** for [circuit controls and activation](hardware/wokwi/README.md) or **Test Wokwi.command** for the automated scenario. [Display availability, H2 wiring hold and battery request](hardware/M2-RELEASE.md) · [Walk-only recording](reports/M2/Walk-30cm.mp4)

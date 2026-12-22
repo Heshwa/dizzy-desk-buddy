@@ -6,6 +6,18 @@
 
 [Illustrated guide](M2/Guide.html) · [Complete video](M2/Complete.mp4) · [Webots camera](M2/Webots.mp4) · [Walk only](M2/Walk-30cm.mp4) · [3D player](M2/Dizzy-Studio.html) · [Fitted STEP](../cad/m2/output/Fitted_interfaces.step) · [BOM](../hardware/M2-BOM.csv)
 
+### Wiring diagrams and assembly walkthrough · 22 December 2026
+
+[System map](../deliverables/assembly/Wiring-map.png) · [Printable guide](../deliverables/assembly/Wiring-Assembly.pdf) · [Offline route finder](../deliverables/assembly/Trace-a-wire.html) · [Narrated video](../deliverables/assembly/Wiring-Assembly.mp4)
+
+The macOS Python harness audit matched the prior wiring JSON byte for byte. The print check found all 44 route labels on the designated log pages and all 13 neck entries on page 4. Poppler previews exposed bus labels crossing the lines. The revised page separates wire crossings and clears the text behind the terminal labels. The first CAD preview fell back to slower normal calculation without SciPy. The final six views use explicit angle-weighted normals with NumPy, exported M2 meshes, component envelopes and the Metal renderer.
+
+The offline HTML passed all 44 route selections in headless Chrome at 1280 and 375 pixels wide, including no horizontal overflow, filters, forward and back, H2 warnings, empty results, an ankle lookup, CH6 and decoding the 17 selectable drawings. FFmpeg decoded the 1920 x 1080 film and narration. The file contains 9,130 frames at 24 fps, 16 chapters, selectable English captions and about 380.42 seconds of video. Sampled frames include exploded and closed views. The narration uses the local Piper model.
+
+The 236-file engineering ZIP includes the four assembly resources above. The extracted archive passed the SHA-256 manifest, launcher syntax, shared library, C++ safety, controls, wiring, power, sense, replay, loads, scene and BOM checks on the configured Mac.
+
+These checks verify documentation and recorded data. No new Wokwi or Webots trial, hardware continuity measurement or physical assembly occurred. The comparison of [Waveshare H2 on sheet 1](https://files.waveshare.com/wiki/ESP32-S3-Touch-AMOLED-1.75/ESP32-S3-Touch-AMOLED-1.75.pdf) with the [hardware reference](https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75/blob/main/HARDWARE_REFERENCE.md) still conflicts at positions 4-8. Do not fabricate this cable from the candidate diagram. Motion in the exploded views is illustrative. Wire gauge, bend paths, power protection, board fit, retention and fastener lengths remain subject to engineering review.
+
 ### Walk and hold
 
 Webots R2025a, 8 ms, 21 cycles, 20 ms command scheduler and independent joint dynamics. Nominal model mass 1.1071 kg. No repositioning or supports. The [nominal run](M2-motion.json) crossed 300 mm at 19.016 s, peaked at 307.524 mm and settled at **300.472 mm** forward and **12.723 mm** lateral. Peak tilt 13.084°. [Walk alone](M2/stop-only.json) reproduced this and held from 23–54.4 s with no measurable XYZ travel. The ten-cycle displacement was 140.398 mm. The robot can pass the target during settling. Do not use a 300 mm course next to a drop.
@@ -40,7 +52,7 @@ The five movie duration and frame-count checks passed. Sampled direct Webots foo
 
 A clean export of the Git index on macOS, using the project Python 3.13 environment, passed 136 tests with `python -m pytest -q`. The M2 verifier read the saved evidence and counted the frames using ffprobe. It confirmed the 14 configured trials, walk-only hold, 33 fixture expectations, 81 power outcomes, geometry, 30 expressions and five movies. The standard profile still missed on the lighter model at 291.268 mm. These are regression and recorded-data checks. No live Webots or Wokwi rerun or physical test was performed for publication.
 
-The 232-file workshop packet includes license texts and third-party notices. A clean export reproduced the ZIP byte for byte. The extracted archive passed SHA-256 verification, launcher syntax, shared C++ build, safety tests, wiring, controls, power and sense comparisons. Replaying the saved motion and regenerating the loads preserved the recorded outputs and scene. The mesh paths resolved and the 35-row BOM remained on hold at ₹12,496.71 for its priced rows. The repeatable check is `v2/tools/check-m2-package.py` in the full repository.
+The earlier 232-file workshop packet included license texts and third-party notices. A clean export reproduced the ZIP byte for byte. The extracted archive passed SHA-256 verification, launcher syntax, shared C++ build, safety tests, wiring, controls, power and sense comparisons. Replaying the saved motion and regenerating the loads preserved the recorded outputs and scene. The mesh paths resolved and the 35-row BOM remained on hold at ₹12,496.71 for its priced rows. The repeatable check is `v2/tools/check-m2-package.py` in the full repository.
 
 The full repository keeps the project memory, tracker, archived evidence and historical models. Only the current section of this report is bundled with the workshop files.
 

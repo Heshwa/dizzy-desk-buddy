@@ -27,6 +27,8 @@ The owner needs an outside workshop in Hyderabad for assembly and powered tests.
 - **20 December** · [M1](v2/cad/mechanical/) and the early M2 studies exposed foot-contact, panel, packing and stopping issues. Keep these baselines for comparison.
 - **22 December** · M2 gained a flush face surround, revised shoes and controls, measured motion replay, a new landing adjustment, a supervised sensing path and live Wokwi controls. Consult the current report before quoting a result from an archived section.
 
+- **22 December, assembly handoff** · The workshop packet now includes printable routes, an offline wire finder and six narrated CAD views. Update all three from [the assembly sources](v2/tools/assembly/README.md) after a board, harness or mechanical change. Preserve the H2 hold until there is physical evidence.
+
 ## Rules for the next change
 
 1. Start with [STATUS.md](STATUS.md) and the current section of the [test report](v2/reports/TEST-REPORT.md). Keep source, evidence and dated decisions together.

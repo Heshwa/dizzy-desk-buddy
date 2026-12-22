@@ -9,3 +9,5 @@
 *.gz binary
 reports/M2/Dizzy-Studio.html -diff -text linguist-generated=true
 cad/**/output/*.csv -text whitespace=cr-at-eol
+deliverables/assembly/Trace-a-wire.html -diff -text linguist-generated=true
+*.pdf binary

@@ -18,6 +18,9 @@ for board in ['audio','head']:
     for pattern in ['CMakeLists.txt','sdkconfig.defaults','dependencies.lock','main/*.cpp','main/*.hpp','main/CMakeLists.txt','main/idf_component.yml','main/Kconfig.projbuild','test/*.cpp']:
         patterns.append('firmware/'+board+'/'+pattern)
 items={str(path.relative_to(root)):path.read_bytes() for pat in patterns for path in v2.glob(pat) if path.is_file() and not path.is_symlink()}
+for asset in ('Wiring-Assembly.pdf', 'Wiring-Assembly.mp4', 'Wiring-map.png', 'Trace-a-wire.html'):
+    filename = 'v2/deliverables/assembly/' + asset
+    items[filename] = (root / filename).read_bytes()
 for name in ('LICENSE', 'NOTICE', 'THIRD_PARTY.md', 'THIRD_PARTY_LICENSES.txt'):
     items[name] = (root / name).read_bytes()
 for path in (root / 'LICENSES').glob('*.txt'):
@@ -31,6 +34,8 @@ items['v2/reports/TEST-REPORT.md']=report.encode()
 items['START-HERE.md']=b"""# Dizzy V2 M2 review package
 
 Quote only. Hold purchases and full prints. No physical test has been completed.
+
+Start with the [wiring map](v2/deliverables/assembly/Wiring-map.png) and [24-page print guide](v2/deliverables/assembly/Wiring-Assembly.pdf). Open [Trace a wire](v2/deliverables/assembly/Trace-a-wire.html) offline to look up either end. The [narrated walkthrough](v2/deliverables/assembly/Wiring-Assembly.mp4) covers wiring first and dry assembly from 03:39. H2 pins 4-8 conflict. Keep the pack and USB disconnected. Do not fabricate a cable from the candidate order.
 
 1. Open [the illustrated guide](v2/reports/M2/Guide.html). Read [the scope](v2/hardware/M2-BUILDER.md) and [M2 results](v2/reports/TEST-REPORT.md).
 2. Open [the offline player](v2/reports/M2/Dizzy-Studio.html) or [the full film](v2/reports/M2/Complete.mp4). Watch [Webots](v2/reports/M2/Webots.mp4) and [the studio replay](v2/reports/M2/Dizzy-M2.mp4). All 14 virtual stops were within 5 mm using a separate preset on the 5% lighter rig. The fixed preset failed that case. Review [the walk-only test](v2/reports/M2/Walk-30cm.mp4) and [the connector check](v2/hardware/M2-RELEASE.md). Check the [face detail](v2/reports/M2/Head.png) and [Wokwi log](v2/reports/M2/wokwi-live.json).

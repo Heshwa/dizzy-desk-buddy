@@ -14,6 +14,7 @@ Dizzy is a small, expressive desktop robot. **V2 M2 is the current prototype.** 
 | --- | --- |
 | Watch the sequence | [Complete film](v2/reports/M2/Complete.mp4) · [Webots recording](v2/reports/M2/Webots.mp4) · [All 30 expressions](v2/reports/M2/Faces.png) |
 | Try the controls | [Offline 3D player](v2/reports/M2/Dizzy-Studio.html) · [Webots setup](v2/README.md) · [Wokwi setup](v2/hardware/wokwi/README.md) |
+| Trace the wiring | [One-page map](v2/deliverables/assembly/Wiring-map.png) · [Printable guide](v2/deliverables/assembly/Wiring-Assembly.pdf) · [Offline signal finder](v2/deliverables/assembly/Trace-a-wire.html) · [Narrated assembly walkthrough](v2/deliverables/assembly/Wiring-Assembly.mp4) |
 | Review the engineering | [CAD and reproduction](v2/cad/m2/README.md) · [Wiring](v2/hardware/M2-wiring.csv) · [Display and battery constraints](v2/hardware/M2-RELEASE.md) |
 | Get a quotation | [Workshop ZIP](v2/deliverables/Dizzy-M2-Engineering.zip) · [SHA-256](v2/deliverables/SHA256SUMS.txt) · [Cost sheet](v2/hardware/M2-BOM.csv) · [Quote request](v2/hardware/M2-ORDER.md) |
 

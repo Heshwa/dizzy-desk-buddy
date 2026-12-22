@@ -21,6 +21,8 @@ Start with [project memory](PROJECT_MEMORY.md) for design choices, [status](STAT
 
 ## Prepare the workshop packet
 
+Follow the [wiring and assembly guide build steps](v2/tools/assembly/README.md) if a signal, pinout, drawing or fitting step changes. The package includes the four files in `v2/deliverables/assembly/`. The offline viewer embeds its data and drawings.
+
 Run from the repository root after updating the current report and any generated guide content. The archive contains the current engineering review material. The full repository retains earlier work, the project tracker and the complete test history.
 
 ```sh

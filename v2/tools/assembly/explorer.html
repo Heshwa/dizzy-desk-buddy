@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dizzy M2 · Trace a wire</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf4f5;font:16px/1.45 system-ui;color:#102f42}
+main{max-width:1180px;padding:24px;margin:auto}h1{font-size:clamp(26px,5vw,38px);letter-spacing:-1px;line-height:1.15;margin:6px 0 14px}
+small,label{font-weight:700;font-size:12px;letter-spacing:1.1px;color:#00736b;text-transform:uppercase}
+aside{border-left:4px solid #b55b1f;background:#fff0dd;padding:12px 16px;border-radius:4px;margin-bottom:18px}
+nav,.layout,.ends{display:grid;grid-template-columns:2fr 1fr;gap:12px;min-width:0}
+input,select,button{font:inherit;border:1px solid #adc6cc;padding:10px 12px;background:white;border-radius:7px;color:inherit;min-width:0;max-width:100%}
+input,select{width:100%;margin-top:4px;font-weight:450;font-size:16px;letter-spacing:0;text-transform:none}
+button,select{cursor:pointer}button:hover{border-color:#00786f}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #168cce}
+.layout{grid-template-columns:minmax(216px,28%) minmax(0,1fr);margin:16px 0;gap:16px}
+#list{overflow:auto;max-height:716px;padding:2px}#list button{width:100%;text-align:left;font-size:14px;margin-bottom:5px;font-weight:650;overflow-wrap:anywhere}
+#list button[aria-current=true]{color:white;background:#00786f}article{background:white;border-radius:12px;padding:20px;min-width:0}
+h2{font-size:23px;overflow-wrap:anywhere;margin:3px 0 14px}p{margin:10px 0}b{color:#8c3714}
+.ends{grid-template-columns:1fr auto 1fr;align-items:center;color:teal;font-size:24px}
+.ends section{background:#edf4f5;padding:14px;border-radius:8px;font-size:16px;color:#102f42;overflow-wrap:anywhere;align-self:stretch}
+.ends strong{display:block;margin-top:6px}img{width:100%;display:block;border:1px solid #c3d5d9;margin-top:9px}
+#neck{color:#7a3809;background:#fff4e5;border-radius:6px;padding:10px 14px;margin:12px 0}#neck:empty{display:none}
+#result{display:flex;gap:8px;align-items:center;justify-content:space-between}#result button{padding:6px 12px;font-size:14px}
+#caption{display:block;margin:14px 0 4px}#count{margin:10px 0 0;color:#435e6b}
+@media(max-width:700px){main{padding:14px}nav,.layout,.ends{grid-template-columns:1fr;gap:6px}
+#list{max-height:115px}#list button{padding:8px}article{padding:12px}.ends span{display:none}#result{font-size:13px}#result button{font-size:13px}
+aside{font-size:14px;margin-bottom:8px}label{font-size:11px}.ends section{padding:10px}}
+</style>
+<main>
+<small>Dizzy &nbsp; / &nbsp; V2 M2 &nbsp; / &nbsp; Workshop review</small>
+<h1>Trace a wire</h1>
+<aside><b>Power off.</b> Leave the battery and USB disconnected. Do not crimp H2. The two manufacturer maps disagree on pins 4-8. Confirm the board revision and all routes first.</aside>
+<nav><label>Find a signal, joint or pin<input type="search" id="q" placeholder="Try left ankle, GPIO17 or H2" autocomplete="off"></label>
+<label>Filter connections<select id="filter"><option value="">All 44 routes</option><option value="neck">Neck harness</option><option value="2">Power</option><option value="5">Body bus</option><option value="6">Motors</option><option value="7">Controls</option><option value="8">Audio</option><option value="9">Monitoring</option></select></label></nav>
+<p id="count" role="status"></p>
+<div class="layout"><div id="list"></div><article>
+<div id="result"><button id="prev">Previous</button><small id="index"></small><button id="next">Next</button></div>
+<div id="detail"><h2 id="name"></h2>
+<div class="ends"><section><small>End A</small><strong id="a"></strong></section><span>—</span><section><small>End B</small><strong id="b"></strong></section></div>
+<div id="neck"></div><p id="note"></p></div>
+<label id="caption">View a diagram or assembly step<select id="sheets"></select></label>
+<img id="sheet" alt="Selected wiring diagram"></article></div>
+<p>Match by signal name. The left and right sides belong to the robot. The table includes groups and design checks as well as individual wires. Page numbers match the printable guide. Zoom in to read a drawing.</p>
+</main>
+<script>
+const rows=ROUTE_DATA,images=PAGE_IMAGES,$=s=>document.getElementById(s);
+const titles={2:'Power',3:'H2 conflict',4:'Neck leads',5:'Sensor bus',6:'Motor channels',7:'Switches and touch',8:'Audio',9:'Battery sensing',10:'Frame and hips',11:'Calves and soles',12:'Electronics rack',13:'Arms and neck',14:'Display and helmet',15:'Rear access',16:'Inspection record',23:'Label pairs',24:'System map'};
+for(const n of [24,...Object.keys(titles).filter(k=>k!=24)]) $('sheets').add(new Option(n+' / '+titles[n],n));
+let matches=[],pos=0;
+function diagram(n){$('sheet').src=images[n];$('sheet').alt=titles[n];$('sheets').value=n}
+function show(i,scroll=false){
+ pos=i;const r=matches[i];
+ $('list').querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-current',String(k===i)));
+ $('prev').disabled=i===0;$('next').disabled=i>=matches.length-1;
+ $('detail').hidden=!r;
+ if(!r){$('index').textContent='No match';diagram(24);return}
+ const active=$('list').children[i];
+ if(scroll)$('list').scrollTop=active.offsetTop-$('list').children[0].offsetTop;
+ $('index').textContent='Route '+r.id+' / 44';
+ $('name').textContent=r.signal;$('a').textContent=r.from;$('b').textContent=r.to;
+ $('note').textContent=r.notes;$('neck').replaceChildren();
+ for(const k of r.neck){
+  const p=document.createElement('p');
+  p.textContent=(k.termination.startsWith('H2')?'HOLD · PDF candidate only · ':'')+k.termination+' · '+k.head+' ↔ '+k.body;
+  $('neck').append(p)
+ }
+ diagram($('filter').value==='neck'?4:r.page)
+}
+function refresh(){
+ const g=$('filter').value,terms=$('q').value.toLowerCase().trim().split(/\s+/);
+ matches=rows.filter(r=>(!g||(g==='neck'?r.neck.length:r.page==g))&&terms.every(s=>[r.signal,r.from,r.to,r.from.replace('PCA channel ','CH'),...r.neck.flatMap(n=>[n.termination,n.head,n.body])].join(' ').toLowerCase().includes(s)));
+ $('list').replaceChildren();
+ matches.forEach((r,k)=>{const b=document.createElement('button');b.textContent=String(r.id).padStart(2,'0')+'   '+r.signal;b.onclick=()=>show(k);$('list').append(b)});
+ $('count').textContent=matches.length?matches.length+(matches.length===1?' matching route.':' matching routes. Choose one below.'):'No match. Clear the filter or try another pin.';
+ show(0);$('list').scrollTop=0
+}
+$('next').onclick=()=>show(pos+1,true);$('prev').onclick=()=>show(pos-1,true);
+$('q').oninput=$('filter').onchange=refresh;$('sheets').onchange=e=>diagram(e.target.value);refresh();
+</script></html>
