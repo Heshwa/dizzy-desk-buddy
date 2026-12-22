@@ -1,0 +1,38 @@
+{
+  "Servo_bridge": {
+    "dimensions_mm": [
+      64.0,
+      40.0,
+      4.0
+    ],
+    "solid_mm3": 8398,
+    "envelopes_checked": 3
+  },
+  "Face_and_speaker_gauge": {
+    "dimensions_mm": [
+      104.0,
+      62.0,
+      3.0
+    ],
+    "solid_mm3": 11519,
+    "envelopes_checked": 2
+  },
+  "Electronics_plate": {
+    "dimensions_mm": [
+      120.0,
+      90.0,
+      3.0
+    ],
+    "solid_mm3": 32075,
+    "envelopes_checked": 1
+  },
+  "Pack_mockup_plate": {
+    "dimensions_mm": [
+      100.0,
+      56.0,
+      3.0
+    ],
+    "solid_mm3": 16475,
+    "envelopes_checked": 1
+  }
+}

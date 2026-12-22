@@ -1,0 +1,1614 @@
+{
+  "parts": 49,
+  "invalid_or_oversize": [],
+  "component_pairs": [],
+  "component_to_print": [
+    [
+      "amoled_31261",
+      "LCD_cassette",
+      3111.57
+    ],
+    [
+      "pitch_sg90",
+      "Neck_yoke",
+      1873.15
+    ],
+    [
+      "cut_and_arm_controls",
+      "Rear_controls",
+      949.92
+    ],
+    [
+      "left_arm_sg90",
+      "Left_shoulder_support",
+      769.45
+    ],
+    [
+      "right_arm_sg90",
+      "Right_shoulder_support",
+      769.45
+    ],
+    [
+      "classic_esp32",
+      "Torso_back",
+      673.19
+    ],
+    [
+      "left_hip_mg90s",
+      "Torso_back",
+      650.33
+    ],
+    [
+      "right_hip_mg90s",
+      "Torso_back",
+      646.56
+    ],
+    [
+      "chest_speaker",
+      "Music_clip",
+      638.0
+    ],
+    [
+      "amoled_31261",
+      "Helmet_front",
+      634.09
+    ],
+    [
+      "left_arm_sg90",
+      "Left_sleeve",
+      624.59
+    ],
+    [
+      "right_arm_sg90",
+      "Right_sleeve",
+      624.58
+    ],
+    [
+      "voice_speaker",
+      "Neck_yoke",
+      624.0
+    ],
+    [
+      "battery_pack_2s",
+      "Torso_back",
+      600.95
+    ],
+    [
+      "left_hip_mg90s",
+      "Left_calf_cover",
+      543.64
+    ],
+    [
+      "right_hip_mg90s",
+      "Right_calf_cover",
+      543.62
+    ],
+    [
+      "ds3231",
+      "Torso_back",
+      520.15
+    ],
+    [
+      "battery_pack_2s",
+      "Torso_front",
+      518.92
+    ],
+    [
+      "battery_pack_2s",
+      "Right_calf_cover",
+      500.55
+    ],
+    [
+      "battery_pack_2s",
+      "Left_calf_cover",
+      500.38
+    ],
+    [
+      "bmi270",
+      "Backplane",
+      492.03
+    ],
+    [
+      "left_hip_mg90s",
+      "Torso_front",
+      471.23
+    ],
+    [
+      "right_hip_mg90s",
+      "Torso_front",
+      469.57
+    ],
+    [
+      "yaw_sg90",
+      "Neck_yaw_cassette",
+      448.5
+    ],
+    [
+      "pitch_sg90",
+      "Neck_yaw_support",
+      428.45
+    ],
+    [
+      "voice_speaker",
+      "Voice_clip",
+      416.0
+    ],
+    [
+      "ds3231",
+      "RTC_clip",
+      387.2
+    ],
+    [
+      "battery_pack_2s",
+      "Left_calf_rear",
+      351.31
+    ],
+    [
+      "battery_pack_2s",
+      "Right_calf_rear",
+      350.47
+    ],
+    [
+      "left_ankle_mg90s",
+      "Left_calf_rear",
+      307.77
+    ],
+    [
+      "right_ankle_mg90s",
+      "Right_calf_rear",
+      307.25
+    ],
+    [
+      "cut_and_arm_controls",
+      "Torso_back",
+      278.59
+    ],
+    [
+      "right_hip_mg90s",
+      "Right_calf_rear",
+      234.39
+    ],
+    [
+      "left_hip_mg90s",
+      "Left_calf_rear",
+      234.31
+    ],
+    [
+      "left_ankle_mg90s",
+      "Left_calf_cover",
+      226.32
+    ],
+    [
+      "right_ankle_mg90s",
+      "Right_calf_cover",
+      226.32
+    ],
+    [
+      "talk_switch",
+      "Talk_button",
+      202.97
+    ],
+    [
+      "left_arm_sg90",
+      "Left_sleeve_rear",
+      193.46
+    ],
+    [
+      "right_arm_sg90",
+      "Right_sleeve_rear",
+      193.42
+    ],
+    [
+      "right_arm_sg90",
+      "Right_mitten",
+      177.77
+    ],
+    [
+      "left_arm_sg90",
+      "Left_mitten",
+      177.5
+    ],
+    [
+      "pitch_sg90",
+      "Neck_pitch_cassette",
+      149.5
+    ],
+    [
+      "left_arm_sg90",
+      "Left_shoulder_cassette",
+      149.5
+    ],
+    [
+      "right_arm_sg90",
+      "Right_shoulder_cassette",
+      149.5
+    ],
+    [
+      "yaw_sg90",
+      "Neck_yaw_support",
+      147.78
+    ],
+    [
+      "battery_pack_2s",
+      "Left_thigh_cassette",
+      137.81
+    ],
+    [
+      "battery_pack_2s",
+      "Right_thigh_cassette",
+      137.81
+    ],
+    [
+      "motor_buck",
+      "Backplane",
+      119.46
+    ],
+    [
+      "pca9685",
+      "Neck_yaw_cassette",
+      106.56
+    ],
+    [
+      "talk_switch",
+      "Talk_guide",
+      97.19
+    ],
+    [
+      "classic_esp32",
+      "Helmet_rear",
+      79.96
+    ],
+    [
+      "bmi270",
+      "Torso_back",
+      75.37
+    ],
+    [
+      "pitch_sg90",
+      "Helmet_rear",
+      60.85
+    ],
+    [
+      "pitch_sg90",
+      "Torso_back",
+      55.03
+    ],
+    [
+      "bmi270",
+      "Helmet_rear",
+      51.87
+    ],
+    [
+      "pitch_sg90",
+      "Voice_clip",
+      41.3
+    ],
+    [
+      "logic_buck",
+      "Torso_front",
+      39.55
+    ],
+    [
+      "pitch_sg90",
+      "Torso_front",
+      28.91
+    ],
+    [
+      "classic_esp32",
+      "Rear_controls",
+      13.5
+    ],
+    [
+      "pitch_sg90",
+      "Helmet_front",
+      7.26
+    ],
+    [
+      "classic_esp32",
+      "RTC_clip",
+      5.36
+    ],
+    [
+      "logic_buck",
+      "Helmet_front",
+      3.67
+    ],
+    [
+      "talk_switch",
+      "Torso_front",
+      3.37
+    ],
+    [
+      "logic_buck",
+      "Torso_back",
+      1.27
+    ],
+    [
+      "bmi270",
+      "Neck_yaw_cassette",
+      0.7
+    ]
+  ],
+  "print_to_print": [
+    [
+      "Neck_yaw_support",
+      "Neck_yoke",
+      790.84
+    ],
+    [
+      "Neck_yoke",
+      "Voice_clip",
+      745.48
+    ],
+    [
+      "Neck_pitch_cassette",
+      "Neck_yaw_support",
+      574.34
+    ],
+    [
+      "Left_mitten",
+      "Left_sleeve",
+      421.72
+    ],
+    [
+      "Right_mitten",
+      "Right_sleeve",
+      421.09
+    ],
+    [
+      "Battery_drawer",
+      "Torso_back",
+      371.56
+    ],
+    [
+      "Right_mitten",
+      "Right_shoulder_cassette",
+      361.2
+    ],
+    [
+      "Left_mitten",
+      "Left_shoulder_cassette",
+      361.09
+    ],
+    [
+      "Neck_yaw_support",
+      "Torso_back",
+      332.27
+    ],
+    [
+      "Neck_yaw_support",
+      "Torso_front",
+      289.71
+    ],
+    [
+      "Helmet_rear",
+      "Left_crown_cap",
+      253.9
+    ],
+    [
+      "Helmet_rear",
+      "Right_crown_cap",
+      253.59
+    ],
+    [
+      "Left_ankle_cassette",
+      "Left_calf_cover",
+      248.82
+    ],
+    [
+      "Right_ankle_cassette",
+      "Right_calf_cover",
+      248.82
+    ],
+    [
+      "Left_shoulder_cap",
+      "Left_sleeve",
+      232.11
+    ],
+    [
+      "Right_shoulder_cap",
+      "Right_sleeve",
+      231.68
+    ],
+    [
+      "Helmet_front",
+      "Left_crown_cap",
+      221.12
+    ],
+    [
+      "Helmet_front",
+      "Right_crown_cap",
+      221.07
+    ],
+    [
+      "Helmet_rear",
+      "Torso_back",
+      203.65
+    ],
+    [
+      "Battery_drawer",
+      "Torso_front",
+      200.21
+    ],
+    [
+      "Helmet_front",
+      "Torso_front",
+      192.07
+    ],
+    [
+      "Helmet_front",
+      "LCD_cassette",
+      191.81
+    ],
+    [
+      "Left_shoulder_support",
+      "Left_sleeve",
+      191.51
+    ],
+    [
+      "Right_shoulder_support",
+      "Right_sleeve",
+      191.3
+    ],
+    [
+      "Helmet_rear",
+      "Neck_pitch_cassette",
+      186.18
+    ],
+    [
+      "Chest_grille",
+      "Torso_front",
+      172.46
+    ],
+    [
+      "Left_shoulder_cassette",
+      "Left_sleeve",
+      172.16
+    ],
+    [
+      "Right_shoulder_cassette",
+      "Right_sleeve",
+      171.9
+    ],
+    [
+      "Expansion_blank",
+      "Torso_front",
+      148.38
+    ],
+    [
+      "Left_calf_rear",
+      "Torso_back",
+      136.08
+    ],
+    [
+      "Talk_guide",
+      "Torso_front",
+      135.93
+    ],
+    [
+      "Right_calf_rear",
+      "Torso_back",
+      134.89
+    ],
+    [
+      "Left_shoulder_cap",
+      "Left_sleeve_rear",
+      133.31
+    ],
+    [
+      "Right_shoulder_cap",
+      "Right_sleeve_rear",
+      133.24
+    ],
+    [
+      "Right_calf_cover",
+      "Torso_front",
+      130.85
+    ],
+    [
+      "Right_ankle_cassette",
+      "Right_calf_rear",
+      130.67
+    ],
+    [
+      "Left_ankle_cassette",
+      "Left_calf_rear",
+      130.63
+    ],
+    [
+      "Left_calf_cover",
+      "Torso_front",
+      130.0
+    ],
+    [
+      "Battery_drawer",
+      "Right_calf_cover",
+      128.42
+    ],
+    [
+      "Battery_drawer",
+      "Left_calf_cover",
+      128.11
+    ],
+    [
+      "Neck_pitch_cassette",
+      "Torso_back",
+      127.07
+    ],
+    [
+      "Battery_drawer",
+      "Left_calf_rear",
+      110.64
+    ],
+    [
+      "Battery_drawer",
+      "Right_calf_rear",
+      110.42
+    ],
+    [
+      "Left_shoulder_cassette",
+      "Left_sleeve_rear",
+      94.4
+    ],
+    [
+      "Right_shoulder_cassette",
+      "Right_sleeve_rear",
+      94.11
+    ],
+    [
+      "Left_calf_cover",
+      "Left_thigh_cassette",
+      92.03
+    ],
+    [
+      "Right_calf_cover",
+      "Right_thigh_cassette",
+      92.03
+    ],
+    [
+      "Helmet_front",
+      "Neck_pitch_cassette",
+      85.29
+    ],
+    [
+      "Left_ankle_cassette",
+      "Left_foot",
+      85.04
+    ],
+    [
+      "Right_ankle_cassette",
+      "Right_foot",
+      85.01
+    ],
+    [
+      "Face_bezel",
+      "Helmet_front",
+      82.85
+    ],
+    [
+      "Right_mitten",
+      "Right_sleeve_rear",
+      82.5
+    ],
+    [
+      "Left_mitten",
+      "Left_sleeve_rear",
+      82.49
+    ],
+    [
+      "Left_thigh_cassette",
+      "Torso_back",
+      80.04
+    ],
+    [
+      "Right_thigh_cassette",
+      "Torso_back",
+      79.97
+    ],
+    [
+      "Left_shoulder_support",
+      "Left_sleeve_rear",
+      79.83
+    ],
+    [
+      "Right_shoulder_support",
+      "Right_sleeve_rear",
+      79.74
+    ],
+    [
+      "Neck_pitch_cassette",
+      "Neck_yoke",
+      69.06
+    ],
+    [
+      "Left_thigh_cassette",
+      "Torso_front",
+      68.96
+    ],
+    [
+      "Right_thigh_cassette",
+      "Torso_front",
+      68.62
+    ],
+    [
+      "Backplane",
+      "Torso_back",
+      68.4
+    ],
+    [
+      "Battery_drawer",
+      "Left_thigh_cassette",
+      66.2
+    ],
+    [
+      "Battery_drawer",
+      "Right_thigh_cassette",
+      66.2
+    ],
+    [
+      "RTC_clip",
+      "Torso_back",
+      60.89
+    ],
+    [
+      "Chest_grille",
+      "Expansion_blank",
+      53.54
+    ],
+    [
+      "Left_shoulder_support",
+      "Torso_back",
+      51.89
+    ],
+    [
+      "Right_shoulder_support",
+      "Torso_back",
+      51.76
+    ],
+    [
+      "Neck_pitch_cassette",
+      "Torso_front",
+      49.88
+    ],
+    [
+      "Left_calf_cover",
+      "Torso_back",
+      39.38
+    ],
+    [
+      "Right_calf_cover",
+      "Torso_back",
+      39.3
+    ],
+    [
+      "Battery_door",
+      "Battery_drawer",
+      37.8
+    ],
+    [
+      "Right_shoulder_support",
+      "Torso_front",
+      36.97
+    ],
+    [
+      "Left_shoulder_support",
+      "Torso_front",
+      36.57
+    ],
+    [
+      "Backplane",
+      "Neck_yaw_cassette",
+      33.57
+    ],
+    [
+      "Rear_controls",
+      "Torso_back",
+      33.14
+    ],
+    [
+      "Left_calf_cover",
+      "Left_foot",
+      26.04
+    ],
+    [
+      "Right_calf_cover",
+      "Right_foot",
+      26.0
+    ],
+    [
+      "Chest_grille",
+      "Talk_guide",
+      6.92
+    ],
+    [
+      "Helmet_front",
+      "Torso_back",
+      4.69
+    ],
+    [
+      "Helmet_front",
+      "Neck_yaw_support",
+      4.42
+    ],
+    [
+      "Helmet_rear",
+      "Neck_yaw_support",
+      4.23
+    ],
+    [
+      "Right_calf_rear",
+      "Right_thigh_cassette",
+      4.05
+    ],
+    [
+      "Left_calf_rear",
+      "Left_thigh_cassette",
+      3.93
+    ],
+    [
+      "Left_calf_rear",
+      "Left_foot",
+      1.22
+    ],
+    [
+      "Right_calf_rear",
+      "Right_foot",
+      1.22
+    ]
+  ],
+  "sampled_motion": {
+    "neck_deg": [
+      {
+        "pose": [
+          -45,
+          -20
+        ],
+        "pairs": 6,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            146.44
+          ]
+        ]
+      },
+      {
+        "pose": [
+          -45,
+          -10
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            155.17
+          ]
+        ]
+      },
+      {
+        "pose": [
+          -45,
+          0
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            150.84
+          ]
+        ]
+      },
+      {
+        "pose": [
+          -45,
+          12.5
+        ],
+        "pairs": 5,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            171.32
+          ]
+        ]
+      },
+      {
+        "pose": [
+          -45,
+          25
+        ],
+        "pairs": 5,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            194.96
+          ]
+        ]
+      },
+      {
+        "pose": [
+          -22.5,
+          -20
+        ],
+        "pairs": 5,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            201.7
+          ]
+        ]
+      },
+      {
+        "pose": [
+          -22.5,
+          -10
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            183.25
+          ]
+        ]
+      },
+      {
+        "pose": [
+          -22.5,
+          0
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            179.27
+          ]
+        ]
+      },
+      {
+        "pose": [
+          -22.5,
+          12.5
+        ],
+        "pairs": 5,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            198.2
+          ]
+        ]
+      },
+      {
+        "pose": [
+          -22.5,
+          25
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            224.8
+          ]
+        ]
+      },
+      {
+        "pose": [
+          0,
+          -20
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            205.1
+          ]
+        ]
+      },
+      {
+        "pose": [
+          0,
+          -10
+        ],
+        "pairs": 3,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            196.11
+          ]
+        ]
+      },
+      {
+        "pose": [
+          0,
+          0
+        ],
+        "pairs": 3,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            203.65
+          ]
+        ]
+      },
+      {
+        "pose": [
+          0,
+          12.5
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            218.88
+          ]
+        ]
+      },
+      {
+        "pose": [
+          0,
+          25
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            229.85
+          ]
+        ]
+      },
+      {
+        "pose": [
+          22.5,
+          -20
+        ],
+        "pairs": 5,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            200.1
+          ]
+        ]
+      },
+      {
+        "pose": [
+          22.5,
+          -10
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            183.31
+          ]
+        ]
+      },
+      {
+        "pose": [
+          22.5,
+          0
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            179.09
+          ]
+        ]
+      },
+      {
+        "pose": [
+          22.5,
+          12.5
+        ],
+        "pairs": 5,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            198.17
+          ]
+        ]
+      },
+      {
+        "pose": [
+          22.5,
+          25
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            225.05
+          ]
+        ]
+      },
+      {
+        "pose": [
+          45,
+          -20
+        ],
+        "pairs": 6,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            145.55
+          ]
+        ]
+      },
+      {
+        "pose": [
+          45,
+          -10
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_front",
+            "Torso_front",
+            155.54
+          ]
+        ]
+      },
+      {
+        "pose": [
+          45,
+          0
+        ],
+        "pairs": 4,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            150.96
+          ]
+        ]
+      },
+      {
+        "pose": [
+          45,
+          12.5
+        ],
+        "pairs": 5,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            170.75
+          ]
+        ]
+      },
+      {
+        "pose": [
+          45,
+          25
+        ],
+        "pairs": 5,
+        "largest": [
+          [
+            "Helmet_rear",
+            "Torso_back",
+            194.41
+          ]
+        ]
+      }
+    ],
+    "left_arm_deg": [
+      {
+        "pose": 0,
+        "pairs": 5,
+        "largest": [
+          [
+            "Left_mitten",
+            "Left_shoulder_cassette",
+            361.09
+          ]
+        ]
+      },
+      {
+        "pose": 15,
+        "pairs": 5,
+        "largest": [
+          [
+            "Left_mitten",
+            "Left_shoulder_cassette",
+            250.23
+          ]
+        ]
+      },
+      {
+        "pose": 30,
+        "pairs": 5,
+        "largest": [
+          [
+            "Left_sleeve",
+            "Left_shoulder_support",
+            229.53
+          ]
+        ]
+      },
+      {
+        "pose": 45,
+        "pairs": 5,
+        "largest": [
+          [
+            "Left_sleeve",
+            "Left_shoulder_support",
+            254.99
+          ]
+        ]
+      },
+      {
+        "pose": 60,
+        "pairs": 5,
+        "largest": [
+          [
+            "Left_sleeve",
+            "Left_shoulder_support",
+            272.5
+          ]
+        ]
+      },
+      {
+        "pose": 75,
+        "pairs": 3,
+        "largest": [
+          [
+            "Left_sleeve_rear",
+            "Left_shoulder_cassette",
+            289.32
+          ]
+        ]
+      },
+      {
+        "pose": 90,
+        "pairs": 2,
+        "largest": [
+          [
+            "Left_sleeve_rear",
+            "Left_shoulder_cassette",
+            298.13
+          ]
+        ]
+      }
+    ],
+    "left_hip_deg": [
+      {
+        "pose": -14,
+        "pairs": 7,
+        "largest": [
+          [
+            "Left_calf_rear",
+            "Torso_back",
+            145.96
+          ]
+        ]
+      },
+      {
+        "pose": -7,
+        "pairs": 7,
+        "largest": [
+          [
+            "Left_calf_rear",
+            "Torso_back",
+            140.69
+          ]
+        ]
+      },
+      {
+        "pose": 0,
+        "pairs": 7,
+        "largest": [
+          [
+            "Left_calf_rear",
+            "Torso_back",
+            136.08
+          ]
+        ]
+      },
+      {
+        "pose": 7,
+        "pairs": 7,
+        "largest": [
+          [
+            "Left_calf_cover",
+            "Torso_front",
+            131.46
+          ]
+        ]
+      },
+      {
+        "pose": 14,
+        "pairs": 7,
+        "largest": [
+          [
+            "Left_calf_cover",
+            "Torso_front",
+            133.65
+          ]
+        ]
+      }
+    ],
+    "left_ankle_deg": [
+      {
+        "pose": -18,
+        "pairs": 2,
+        "largest": [
+          [
+            "Left_foot",
+            "Left_ankle_cassette",
+            17.26
+          ]
+        ]
+      },
+      {
+        "pose": -9,
+        "pairs": 2,
+        "largest": [
+          [
+            "Left_foot",
+            "Left_ankle_cassette",
+            61.97
+          ]
+        ]
+      },
+      {
+        "pose": 0,
+        "pairs": 3,
+        "largest": [
+          [
+            "Left_foot",
+            "Left_ankle_cassette",
+            85.04
+          ]
+        ]
+      },
+      {
+        "pose": 9,
+        "pairs": 3,
+        "largest": [
+          [
+            "Left_foot",
+            "Left_calf_cover",
+            95.53
+          ]
+        ]
+      },
+      {
+        "pose": 18,
+        "pairs": 3,
+        "largest": [
+          [
+            "Left_foot",
+            "Left_calf_cover",
+            146.63
+          ]
+        ]
+      }
+    ],
+    "right_arm_deg": [
+      {
+        "pose": 0,
+        "pairs": 5,
+        "largest": [
+          [
+            "Right_mitten",
+            "Right_shoulder_cassette",
+            361.2
+          ]
+        ]
+      },
+      {
+        "pose": 15,
+        "pairs": 5,
+        "largest": [
+          [
+            "Right_mitten",
+            "Right_shoulder_cassette",
+            250.12
+          ]
+        ]
+      },
+      {
+        "pose": 30,
+        "pairs": 5,
+        "largest": [
+          [
+            "Right_sleeve",
+            "Right_shoulder_support",
+            229.63
+          ]
+        ]
+      },
+      {
+        "pose": 45,
+        "pairs": 5,
+        "largest": [
+          [
+            "Right_sleeve",
+            "Right_shoulder_support",
+            254.37
+          ]
+        ]
+      },
+      {
+        "pose": 60,
+        "pairs": 5,
+        "largest": [
+          [
+            "Right_sleeve",
+            "Right_shoulder_support",
+            271.85
+          ]
+        ]
+      },
+      {
+        "pose": 75,
+        "pairs": 3,
+        "largest": [
+          [
+            "Right_sleeve_rear",
+            "Right_shoulder_cassette",
+            289.32
+          ]
+        ]
+      },
+      {
+        "pose": 90,
+        "pairs": 2,
+        "largest": [
+          [
+            "Right_sleeve_rear",
+            "Right_shoulder_cassette",
+            297.83
+          ]
+        ]
+      }
+    ],
+    "right_hip_deg": [
+      {
+        "pose": -14,
+        "pairs": 7,
+        "largest": [
+          [
+            "Right_calf_rear",
+            "Torso_back",
+            144.91
+          ]
+        ]
+      },
+      {
+        "pose": -7,
+        "pairs": 7,
+        "largest": [
+          [
+            "Right_calf_rear",
+            "Torso_back",
+            139.66
+          ]
+        ]
+      },
+      {
+        "pose": 0,
+        "pairs": 7,
+        "largest": [
+          [
+            "Right_calf_rear",
+            "Torso_back",
+            134.89
+          ]
+        ]
+      },
+      {
+        "pose": 7,
+        "pairs": 7,
+        "largest": [
+          [
+            "Right_calf_cover",
+            "Torso_front",
+            132.77
+          ]
+        ]
+      },
+      {
+        "pose": 14,
+        "pairs": 7,
+        "largest": [
+          [
+            "Right_calf_cover",
+            "Torso_front",
+            135.34
+          ]
+        ]
+      }
+    ],
+    "right_ankle_deg": [
+      {
+        "pose": -18,
+        "pairs": 3,
+        "largest": [
+          [
+            "Right_foot",
+            "Right_calf_cover",
+            146.39
+          ]
+        ]
+      },
+      {
+        "pose": -9,
+        "pairs": 3,
+        "largest": [
+          [
+            "Right_foot",
+            "Right_calf_cover",
+            95.41
+          ]
+        ]
+      },
+      {
+        "pose": 0,
+        "pairs": 3,
+        "largest": [
+          [
+            "Right_foot",
+            "Right_ankle_cassette",
+            85.01
+          ]
+        ]
+      },
+      {
+        "pose": 9,
+        "pairs": 2,
+        "largest": [
+          [
+            "Right_foot",
+            "Right_ankle_cassette",
+            61.88
+          ]
+        ]
+      },
+      {
+        "pose": 18,
+        "pairs": 2,
+        "largest": [
+          [
+            "Right_foot",
+            "Right_ankle_cassette",
+            17.29
+          ]
+        ]
+      }
+    ],
+    "battery_exit_mm": [
+      {
+        "pose": 0,
+        "pairs": 8,
+        "largest": [
+          [
+            "pack",
+            "Torso_back",
+            600.95
+          ]
+        ]
+      },
+      {
+        "pose": 5,
+        "pairs": 8,
+        "largest": [
+          [
+            "pack",
+            "Torso_back",
+            600.95
+          ]
+        ]
+      },
+      {
+        "pose": 10,
+        "pairs": 8,
+        "largest": [
+          [
+            "pack",
+            "Torso_back",
+            600.95
+          ]
+        ]
+      },
+      {
+        "pose": 15,
+        "pairs": 8,
+        "largest": [
+          [
+            "pack",
+            "Torso_back",
+            600.95
+          ]
+        ]
+      },
+      {
+        "pose": 20,
+        "pairs": 7,
+        "largest": [
+          [
+            "pack",
+            "Torso_back",
+            561.35
+          ]
+        ]
+      },
+      {
+        "pose": 25,
+        "pairs": 5,
+        "largest": [
+          [
+            "pack",
+            "Torso_back",
+            486.86
+          ]
+        ]
+      },
+      {
+        "pose": 30,
+        "pairs": 3,
+        "largest": [
+          [
+            "pack",
+            "Torso_back",
+            342.44
+          ]
+        ]
+      },
+      {
+        "pose": 35,
+        "pairs": 1,
+        "largest": [
+          [
+            "pack",
+            "Torso_back",
+            44.02
+          ]
+        ]
+      },
+      {
+        "pose": 40,
+        "pairs": 0,
+        "largest": []
+      },
+      {
+        "pose": 45,
+        "pairs": 0,
+        "largest": []
+      },
+      {
+        "pose": 50,
+        "pairs": 0,
+        "largest": []
+      },
+      {
+        "pose": 55,
+        "pairs": 0,
+        "largest": []
+      },
+      {
+        "pose": 60,
+        "pairs": 0,
+        "largest": []
+      }
+    ]
+  }
+}

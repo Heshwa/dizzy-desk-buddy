@@ -1,0 +1,2043 @@
+#VRML_SIM R2025a utf8
+
+WorldInfo {
+  title "Dizzy M2 contact study"
+  basicTimeStep 8
+  contactProperties [
+    ContactProperties {
+      coulombFriction [
+        0.78
+      ]
+      bounce 0
+      softCFM 0.0002
+    }
+  ]
+}
+Viewpoint {
+  fieldOfView 0.83
+  orientation -0.22396986825012793 0.08802614495407826 -0.9706126394811393 3.8704689903223155
+  position 0.5526750147299343 0.0712644178394463 -0.011239607371428938
+  follow "Dizzy M2"
+}
+Background {
+  skyColor [
+    0.09 0.14 0.18
+  ]
+}
+DirectionalLight {
+  direction -0.6 0.6 -1
+  intensity 1.65
+  castShadows TRUE
+}
+DirectionalLight {
+  direction -0.25 -1 -0.7
+  intensity 1.02
+}
+Solid {
+  translation 0 0 -0.012
+  children [
+    Pose {
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.44 0.54 0.6
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 3 3 0.024
+          }
+        }
+      ]
+    }
+  ]
+  boundingObject Box {
+    size 3 3 0.024
+  }
+}
+Group {
+  children [
+    Pose {
+      translation 0.2 -0.165 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.29 0.42 0.48
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.85 0.003 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.1 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.05 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.05 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.1 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.15000000000000002 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.2 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.25 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.30000000000000004 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.35000000000000003 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.4 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.45 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.5 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.55 -0.174 0.00013
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.35 0.54 0.57
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.002 0.019 0.00025
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 0.00017
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.08 0.3 0.39
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.004 0.42 0.0003
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.3 0 0.00017
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.05 0.64 0.52
+            roughness 0.67
+            metalness 0
+          }
+          geometry Box {
+            size 0.004 0.42 0.0003
+          }
+        }
+      ]
+    }
+  ]
+}
+Robot {
+  translation 0.6 -0.81 0.33
+  rotation 0 0 1 2.042
+  children [
+    Camera {
+      rotation 0 1 0 0.175
+      name "inspection"
+      fieldOfView 0.98
+      width 1280
+      height 720
+      near 0.02
+      antiAliasing TRUE
+    }
+  ]
+  name "Course camera"
+  controller "m2_camera"
+  supervisor TRUE
+}
+Robot {
+  translation 0 0 0.12100000000000001
+  children [
+    Transform {
+      translation 0 0 -0.114
+      scale 0.001 0.001 0.001
+      children [
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.3 0.42 0.5
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Grille.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.34 0.78 0.71
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Talk_ring.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.11 0.16 0.19
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Talk_key.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.11 0.16 0.19
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Music_seat.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.11 0.16 0.19
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/left_hip_clamp.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/left_waist.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/left_hip_cowl.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.11 0.16 0.19
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/right_hip_clamp.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/right_waist.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/right_hip_cowl.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/right_lower_plug.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/right_upper_plug.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/left_lower_plug.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/left_upper_plug.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.3 0.42 0.5
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Battery_bed.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.3 0.42 0.5
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Power_shelf.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.11 0.16 0.19
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Driver_carrier.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.11 0.16 0.19
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Logic_rack.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Belly_pan.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Service_cover.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Breastplate.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/Spine.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/left_front_skirt.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/left_rear_skirt.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/right_front_skirt.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.92 0.94 0.94
+                roughness 0.67
+                metalness 0
+              }
+              geometry Mesh {
+                url [
+                  "../../cad/m2/output/STL/right_rear_skirt.stl"
+                ]
+              }
+            }
+          ]
+        }
+        Pose {
+          translation -56 -24 143
+          rotation 0 1 0 1.5707963
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.12 0.19 0.22
+                roughness 0.67
+                metalness 0
+              }
+              geometry Cylinder {
+                height 12
+                radius 5.9
+                subdivision 64
+              }
+            }
+          ]
+        }
+        Pose {
+          translation -63 -24 143
+          rotation 0 1 0 1.5707963
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.29 0.82 0.72
+                roughness 0.67
+                metalness 0
+              }
+              geometry Cylinder {
+                radius 4.7
+                subdivision 64
+              }
+            }
+          ]
+        }
+        Pose {
+          translation -60 0 149
+          rotation 0 1 0 1.5707963
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.34 0.45 0.49
+                roughness 0.67
+                metalness 0
+              }
+              geometry Cylinder {
+                height 4
+                radius 3.05
+                subdivision 64
+              }
+            }
+          ]
+        }
+        Pose {
+          translation -56 24 143
+          rotation 0 1 0 1.5707963
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.12 0.19 0.22
+                roughness 0.67
+                metalness 0
+              }
+              geometry Cylinder {
+                height 12
+                radius 8.1
+                subdivision 64
+              }
+            }
+          ]
+        }
+        Pose {
+          translation -64.5 24 143
+          rotation 0 1 0 1.5707963
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.88 0.24 0.16
+                roughness 0.67
+                metalness 0
+              }
+              geometry Cylinder {
+                height 5
+                radius 10.1
+                subdivision 64
+              }
+            }
+          ]
+        }
+      ]
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 0 1
+        anchor 0 0 0.098
+        minStop -0.7853981633974483
+        maxStop 0.7853981633974483
+        dampingConstant 0.012
+      }
+      device [
+        RotationalMotor {
+          name "yaw"
+          acceleration 15
+          maxVelocity 4
+          minPosition -0.7853981633974483
+          maxPosition 0.7853981633974483
+          maxTorque 0.11
+        }
+        PositionSensor {
+          name "yaw_angle"
+        }
+      ]
+      endPoint Solid {
+        translation 0 0 0.098
+        children [
+          Transform {
+            translation 0 0 -0.212
+            scale 0.001 0.001 0.001
+            children [
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.11 0.16 0.19
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/Neck_shield.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.3 0.42 0.5
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/Pitch_fork.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+          HingeJoint {
+            jointParameters HingeJointParameters {
+              axis 0 -1 0
+              anchor 0 0 0.062
+              minStop -0.3490658503988659
+              maxStop 0.4363323129985824
+              dampingConstant 0.012
+            }
+            device [
+              RotationalMotor {
+                name "pitch"
+                acceleration 15
+                maxVelocity 4
+                minPosition -0.3490658503988659
+                maxPosition 0.4363323129985824
+                maxTorque 0.11
+              }
+              PositionSensor {
+                name "pitch_angle"
+              }
+            ]
+            endPoint Solid {
+              translation 0 0 0.062
+              children [
+                Transform {
+                  translation 0 0 -0.274
+                  scale 0.001 0.001 0.001
+                  children [
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.49 0.73 0.7
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/right_crown.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.49 0.73 0.7
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/left_crown.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.11 0.16 0.19
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/Pitch_saddle.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.3 0.42 0.5
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/Trunnion.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.92 0.94 0.94
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/Helmet_rear.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.92 0.94 0.94
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/Helmet_front.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.92 0.94 0.94
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/Lens_trim.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.001 0.001 0.001
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/Visor_mask.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.92 0.94 0.94
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/Display_bezel.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.11 0.16 0.19
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/Display_retainer.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation 48.8 0 274
+                      rotation 0 1 0 1.5707963
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.001 0.001 0.001
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Cylinder {
+                            height 0.4
+                            radius 24.47
+                            subdivision 96
+                          }
+                        }
+                      ]
+                    }
+                    Shape {
+                      appearance PBRAppearance {
+                        baseColor 0.64 0.97 0.91
+                        roughness 1
+                        metalness 0
+                        emissiveColor 0.31 0.79 0.68
+                      }
+                      geometry IndexedFaceSet {
+                        coord Coordinate {
+                          point [
+                            49.05 3.28961142 273.540078, 49.05 3.31292178 273.184431, 49.05 3.35944269 272.831069, 49.05 3.42897493 272.481507, 49.05 3.52122076 272.137241, 49.05 3.63578516 271.799745, 49.05 3.77217756 271.470465, 49.05 3.9298139 271.15081, 49.05 4.10801916 270.842149, 49.05 4.30603023 270.545805, 49.05 4.5229992 270.263045, 49.05 4.75799698 269.995082, 49.05 5.01001727 269.743061, 49.05 5.27798089 269.508064, 49.05 5.56074036 269.291095, 49.05 5.85708487 269.093084, 49.05 6.16574543 268.914878, 49.05 6.4854003 268.757242, 49.05 6.81468068 268.62085, 49.05 7.15217654 268.506285, 49.05 7.49644266 268.414039, 49.05 7.84600484 268.344507, 49.05 8.19936622 268.297986, 49.05 8.55501363 268.274676, 49.05 12.8554585 268.274676, 49.05 13.2111059 268.297986, 49.05 13.5644673 268.344507, 49.05 13.9140294 268.414039, 49.05 14.2582956 268.506285, 49.05 14.5957914 268.62085, 49.05 14.9250718 268.757242, 49.05 15.2447267 268.914878, 49.05 15.5533872 269.093084, 49.05 15.8497317 269.291095, 49.05 16.1324912 269.508064, 49.05 16.4004548 269.743061, 49.05 16.6524751 269.995082, 49.05 16.8874729 270.263045, 49.05 17.1044419 270.545805, 49.05 17.3024529 270.842149, 49.05 17.4806582 271.15081, 49.05 17.6382945 271.470465, 49.05 17.7746869 271.799745, 49.05 17.8892513 272.137241, 49.05 17.9814972 272.481507, 49.05 18.0510294 272.831069, 49.05 18.0975503 273.184431, 49.05 18.1208607 273.540078, 49.05 18.1208607 278.403956, 49.05 18.0975503 278.759604, 49.05 18.0510294 279.112965, 49.05 17.9814972 279.462527, 49.05 17.8892513 279.806793, 49.05 17.7746869 280.144289, 49.05 17.6382945 280.47357, 49.05 17.4806582 280.793225, 49.05 17.3024529 281.101885, 49.05 17.1044419 281.39823, 49.05 16.8874729 281.680989, 49.05 16.6524751 281.948953, 49.05 16.4004548 282.200973, 49.05 16.1324912 282.435971, 49.05 15.8497317 282.65294, 49.05 15.5533872 282.850951, 49.05 15.2447267 283.029156, 49.05 14.9250718 283.186792, 49.05 14.5957914 283.323185, 49.05 14.2582956 283.437749, 49.05 13.9140294 283.529995, 49.05 13.5644673 283.599527, 49.05 13.2111059 283.646048, 49.05 12.8554585 283.669359, 49.05 8.55501363 283.669359, 49.05 8.19936622 283.646048, 49.05 7.84600484 283.599527, 49.05 7.49644266 283.529995, 49.05 7.15217654 283.437749, 49.05 6.81468068 283.323185, 49.05 6.4854003 283.186792, 49.05 6.16574543 283.029156, 49.05 5.85708487 282.850951, 49.05 5.56074036 282.65294, 49.05 5.27798089 282.435971, 49.05 5.01001727 282.200973, 49.05 4.75799698 281.948953, 49.05 4.5229992 281.680989, 49.05 4.30603023 281.39823, 49.05 4.10801916 281.101885, 49.05 3.9298139 280.793225, 49.05 3.77217756 280.47357, 49.05 3.63578516 280.144289, 49.05 3.52122076 279.806793, 49.05 3.42897493 279.462527, 49.05 3.35944269 279.112965, 49.05 3.31292178 278.759604, 49.05 3.28961142 278.403956, 49.15 3.28961142 273.540078, 49.15 3.31292178 273.184431, 49.15 3.35944269 272.831069, 49.15 3.42897493 272.481507, 49.15 3.52122076 272.137241, 49.15 3.63578516 271.799745, 49.15 3.77217756 271.470465, 49.15 3.9298139 271.15081, 49.15 4.10801916 270.842149, 49.15 4.30603023 270.545805, 49.15 4.5229992 270.263045, 49.15 4.75799698 269.995082, 49.15 5.01001727 269.743061, 49.15 5.27798089 269.508064, 49.15 5.56074036 269.291095, 49.15 5.85708487 269.093084, 49.15 6.16574543 268.914878, 49.15 6.4854003 268.757242, 49.15 6.81468068 268.62085, 49.15 7.15217654 268.506285, 49.15 7.49644266 268.414039, 49.15 7.84600484 268.344507, 49.15 8.19936622 268.297986, 49.15 8.55501363 268.274676, 49.15 12.8554585 268.274676, 49.15 13.2111059 268.297986, 49.15 13.5644673 268.344507, 49.15 13.9140294 268.414039, 49.15 14.2582956 268.506285, 49.15 14.5957914 268.62085, 49.15 14.9250718 268.757242, 49.15 15.2447267 268.914878, 49.15 15.5533872 269.093084, 49.15 15.8497317 269.291095, 49.15 16.1324912 269.508064, 49.15 16.4004548 269.743061, 49.15 16.6524751 269.995082, 49.15 16.8874729 270.263045, 49.15 17.1044419 270.545805, 49.15 17.3024529 270.842149, 49.15 17.4806582 271.15081, 49.15 17.6382945 271.470465, 49.15 17.7746869 271.799745, 49.15 17.8892513 272.137241, 49.15 17.9814972 272.481507, 49.15 18.0510294 272.831069, 49.15 18.0975503 273.184431, 49.15 18.1208607 273.540078, 49.15 18.1208607 278.403956, 49.15 18.0975503 278.759604, 49.15 18.0510294 279.112965, 49.15 17.9814972 279.462527, 49.15 17.8892513 279.806793, 49.15 17.7746869 280.144289, 49.15 17.6382945 280.47357, 49.15 17.4806582 280.793225, 49.15 17.3024529 281.101885, 49.15 17.1044419 281.39823, 49.15 16.8874729 281.680989, 49.15 16.6524751 281.948953, 49.15 16.4004548 282.200973, 49.15 16.1324912 282.435971, 49.15 15.8497317 282.65294, 49.15 15.5533872 282.850951, 49.15 15.2447267 283.029156, 49.15 14.9250718 283.186792, 49.15 14.5957914 283.323185, 49.15 14.2582956 283.437749, 49.15 13.9140294 283.529995, 49.15 13.5644673 283.599527, 49.15 13.2111059 283.646048, 49.15 12.8554585 283.669359, 49.15 8.55501363 283.669359, 49.15 8.19936622 283.646048, 49.15 7.84600484 283.599527, 49.15 7.49644266 283.529995, 49.15 7.15217654 283.437749, 49.15 6.81468068 283.323185, 49.15 6.4854003 283.186792, 49.15 6.16574543 283.029156, 49.15 5.85708487 282.850951, 49.15 5.56074036 282.65294, 49.15 5.27798089 282.435971, 49.15 5.01001727 282.200973, 49.15 4.75799698 281.948953, 49.15 4.5229992 281.680989, 49.15 4.30603023 281.39823, 49.15 4.10801916 281.101885, 49.15 3.9298139 280.793225, 49.15 3.77217756 280.47357, 49.15 3.63578516 280.144289, 49.15 3.52122076 279.806793, 49.15 3.42897493 279.462527, 49.15 3.35944269 279.112965, 49.15 3.31292178 278.759604, 49.15 3.28961142 278.403956
+                          ]
+                        }
+                        coordIndex [
+                          0, 1, 97, -1, 0, 97, 96, -1, 1, 2, 98, -1, 1, 98, 97, -1, 0, 2, 1, -1, 96, 97, 98, -1, 2, 3, 99, -1, 2, 99, 98, -1, 0, 3, 2, -1, 96, 98, 99, -1, 3, 4, 100, -1, 3, 100, 99, -1, 0, 4, 3, -1, 96, 99, 100, -1, 4, 5, 101, -1, 4, 101, 100, -1, 0, 5, 4, -1, 96, 100, 101, -1, 5, 6, 102, -1, 5, 102, 101, -1, 0, 6, 5, -1, 96, 101, 102, -1, 6, 7, 103, -1, 6, 103, 102, -1, 0, 7, 6, -1, 96, 102, 103, -1, 7, 8, 104, -1, 7, 104, 103, -1, 0, 8, 7, -1, 96, 103, 104, -1, 8, 9, 105, -1, 8, 105, 104, -1, 0, 9, 8, -1, 96, 104, 105, -1, 9, 10, 106, -1, 9, 106, 105, -1, 0, 10, 9, -1, 96, 105, 106, -1, 10, 11, 107, -1, 10, 107, 106, -1, 0, 11, 10, -1, 96, 106, 107, -1, 11, 12, 108, -1, 11, 108, 107, -1, 0, 12, 11, -1, 96, 107, 108, -1, 12, 13, 109, -1, 12, 109, 108, -1, 0, 13, 12, -1, 96, 108, 109, -1, 13, 14, 110, -1, 13, 110, 109, -1, 0, 14, 13, -1, 96, 109, 110, -1, 14, 15, 111, -1, 14, 111, 110, -1, 0, 15, 14, -1, 96, 110, 111, -1, 15, 16, 112, -1, 15, 112, 111, -1, 0, 16, 15, -1, 96, 111, 112, -1, 16, 17, 113, -1, 16, 113, 112, -1, 0, 17, 16, -1, 96, 112, 113, -1, 17, 18, 114, -1, 17, 114, 113, -1, 0, 18, 17, -1, 96, 113, 114, -1, 18, 19, 115, -1, 18, 115, 114, -1, 0, 19, 18, -1, 96, 114, 115, -1, 19, 20, 116, -1, 19, 116, 115, -1, 0, 20, 19, -1, 96, 115, 116, -1, 20, 21, 117, -1, 20, 117, 116, -1, 0, 21, 20, -1, 96, 116, 117, -1, 21, 22, 118, -1, 21, 118, 117, -1, 0, 22, 21, -1, 96, 117, 118, -1, 22, 23, 119, -1, 22, 119, 118, -1, 0, 23, 22, -1, 96, 118, 119, -1, 23, 24, 120, -1, 23, 120, 119, -1, 0, 24, 23, -1, 96, 119, 120, -1, 24, 25, 121, -1, 24, 121, 120, -1, 0, 25, 24, -1, 96, 120, 121, -1, 25, 26, 122, -1, 25, 122, 121, -1, 0, 26, 25, -1, 96, 121, 122, -1, 26, 27, 123, -1, 26, 123, 122, -1, 0, 27, 26, -1, 96, 122, 123, -1, 27, 28, 124, -1, 27, 124, 123, -1, 0, 28, 27, -1, 96, 123, 124, -1, 28, 29, 125, -1, 28, 125, 124, -1, 0, 29, 28, -1, 96, 124, 125, -1, 29, 30, 126, -1, 29, 126, 125, -1, 0, 30, 29, -1, 96, 125, 126, -1, 30, 31, 127, -1, 30, 127, 126, -1, 0, 31, 30, -1, 96, 126, 127, -1, 31, 32, 128, -1, 31, 128, 127, -1, 0, 32, 31, -1, 96, 127, 128, -1, 32, 33, 129, -1, 32, 129, 128, -1, 0, 33, 32, -1, 96, 128, 129, -1, 33, 34, 130, -1, 33, 130, 129, -1, 0, 34, 33, -1, 96, 129, 130, -1, 34, 35, 131, -1, 34, 131, 130, -1, 0, 35, 34, -1, 96, 130, 131, -1, 35, 36, 132, -1, 35, 132, 131, -1, 0, 36, 35, -1, 96, 131, 132, -1, 36, 37, 133, -1, 36, 133, 132, -1, 0, 37, 36, -1, 96, 132, 133, -1, 37, 38, 134, -1, 37, 134, 133, -1, 0, 38, 37, -1, 96, 133, 134, -1, 38, 39, 135, -1, 38, 135, 134, -1, 0, 39, 38, -1, 96, 134, 135, -1, 39, 40, 136, -1, 39, 136, 135, -1, 0, 40, 39, -1, 96, 135, 136, -1, 40, 41, 137, -1, 40, 137, 136, -1, 0, 41, 40, -1, 96, 136, 137, -1, 41, 42, 138, -1, 41, 138, 137, -1, 0, 42, 41, -1, 96, 137, 138, -1, 42, 43, 139, -1, 42, 139, 138, -1, 0, 43, 42, -1, 96, 138, 139, -1, 43, 44, 140, -1, 43, 140, 139, -1, 0, 44, 43, -1, 96, 139, 140, -1, 44, 45, 141, -1, 44, 141, 140, -1, 0, 45, 44, -1, 96, 140, 141, -1, 45, 46, 142, -1, 45, 142, 141, -1, 0, 46, 45, -1, 96, 141, 142, -1, 46, 47, 143, -1, 46, 143, 142, -1, 0, 47, 46, -1, 96, 142, 143, -1, 47, 48, 144, -1, 47, 144, 143, -1, 0, 48, 47, -1, 96, 143, 144, -1, 48, 49, 145, -1, 48, 145, 144, -1, 0, 49, 48, -1, 96, 144, 145, -1, 49, 50, 146, -1, 49, 146, 145, -1, 0, 50, 49, -1, 96, 145, 146, -1, 50, 51, 147, -1, 50, 147, 146, -1, 0, 51, 50, -1, 96, 146, 147, -1, 51, 52, 148, -1, 51, 148, 147, -1, 0, 52, 51, -1, 96, 147, 148, -1, 52, 53, 149, -1, 52, 149, 148, -1, 0, 53, 52, -1, 96, 148, 149, -1, 53, 54, 150, -1, 53, 150, 149, -1, 0, 54, 53, -1, 96, 149, 150, -1, 54, 55, 151, -1, 54, 151, 150, -1, 0, 55, 54, -1, 96, 150, 151, -1, 55, 56, 152, -1, 55, 152, 151, -1, 0, 56, 55, -1, 96, 151, 152, -1, 56, 57, 153, -1, 56, 153, 152, -1, 0, 57, 56, -1, 96, 152, 153, -1, 57, 58, 154, -1, 57, 154, 153, -1, 0, 58, 57, -1, 96, 153, 154, -1, 58, 59, 155, -1, 58, 155, 154, -1, 0, 59, 58, -1, 96, 154, 155, -1, 59, 60, 156, -1, 59, 156, 155, -1, 0, 60, 59, -1, 96, 155, 156, -1, 60, 61, 157, -1, 60, 157, 156, -1, 0, 61, 60, -1, 96, 156, 157, -1, 61, 62, 158, -1, 61, 158, 157, -1, 0, 62, 61, -1, 96, 157, 158, -1, 62, 63, 159, -1, 62, 159, 158, -1, 0, 63, 62, -1, 96, 158, 159, -1, 63, 64, 160, -1, 63, 160, 159, -1, 0, 64, 63, -1, 96, 159, 160, -1, 64, 65, 161, -1, 64, 161, 160, -1, 0, 65, 64, -1, 96, 160, 161, -1, 65, 66, 162, -1, 65, 162, 161, -1, 0, 66, 65, -1, 96, 161, 162, -1, 66, 67, 163, -1, 66, 163, 162, -1, 0, 67, 66, -1, 96, 162, 163, -1, 67, 68, 164, -1, 67, 164, 163, -1, 0, 68, 67, -1, 96, 163, 164, -1, 68, 69, 165, -1, 68, 165, 164, -1, 0, 69, 68, -1, 96, 164, 165, -1, 69, 70, 166, -1, 69, 166, 165, -1, 0, 70, 69, -1, 96, 165, 166, -1, 70, 71, 167, -1, 70, 167, 166, -1, 0, 71, 70, -1, 96, 166, 167, -1, 71, 72, 168, -1, 71, 168, 167, -1, 0, 72, 71, -1, 96, 167, 168, -1, 72, 73, 169, -1, 72, 169, 168, -1, 0, 73, 72, -1, 96, 168, 169, -1, 73, 74, 170, -1, 73, 170, 169, -1, 0, 74, 73, -1, 96, 169, 170, -1, 74, 75, 171, -1, 74, 171, 170, -1, 0, 75, 74, -1, 96, 170, 171, -1, 75, 76, 172, -1, 75, 172, 171, -1, 0, 76, 75, -1, 96, 171, 172, -1, 76, 77, 173, -1, 76, 173, 172, -1, 0, 77, 76, -1, 96, 172, 173, -1, 77, 78, 174, -1, 77, 174, 173, -1, 0, 78, 77, -1, 96, 173, 174, -1, 78, 79, 175, -1, 78, 175, 174, -1, 0, 79, 78, -1, 96, 174, 175, -1, 79, 80, 176, -1, 79, 176, 175, -1, 0, 80, 79, -1, 96, 175, 176, -1, 80, 81, 177, -1, 80, 177, 176, -1, 0, 81, 80, -1, 96, 176, 177, -1, 81, 82, 178, -1, 81, 178, 177, -1, 0, 82, 81, -1, 96, 177, 178, -1, 82, 83, 179, -1, 82, 179, 178, -1, 0, 83, 82, -1, 96, 178, 179, -1, 83, 84, 180, -1, 83, 180, 179, -1, 0, 84, 83, -1, 96, 179, 180, -1, 84, 85, 181, -1, 84, 181, 180, -1, 0, 85, 84, -1, 96, 180, 181, -1, 85, 86, 182, -1, 85, 182, 181, -1, 0, 86, 85, -1, 96, 181, 182, -1, 86, 87, 183, -1, 86, 183, 182, -1, 0, 87, 86, -1, 96, 182, 183, -1, 87, 88, 184, -1, 87, 184, 183, -1, 0, 88, 87, -1, 96, 183, 184, -1, 88, 89, 185, -1, 88, 185, 184, -1, 0, 89, 88, -1, 96, 184, 185, -1, 89, 90, 186, -1, 89, 186, 185, -1, 0, 90, 89, -1, 96, 185, 186, -1, 90, 91, 187, -1, 90, 187, 186, -1, 0, 91, 90, -1, 96, 186, 187, -1, 91, 92, 188, -1, 91, 188, 187, -1, 0, 92, 91, -1, 96, 187, 188, -1, 92, 93, 189, -1, 92, 189, 188, -1, 0, 93, 92, -1, 96, 188, 189, -1, 93, 94, 190, -1, 93, 190, 189, -1, 0, 94, 93, -1, 96, 189, 190, -1, 94, 95, 191, -1, 94, 191, 190, -1, 0, 95, 94, -1, 96, 190, 191, -1, 95, 0, 96, -1, 95, 96, 191, -1
+                        ]
+                      }
+                    }
+                    Shape {
+                      appearance PBRAppearance {
+                        baseColor 0.64 0.97 0.91
+                        roughness 1
+                        metalness 0
+                        emissiveColor 0.31 0.79 0.68
+                      }
+                      geometry IndexedFaceSet {
+                        coord Coordinate {
+                          point [
+                            49.05 -18.1208607 273.540078, 49.05 -18.0975503 273.184431, 49.05 -18.0510294 272.831069, 49.05 -17.9814972 272.481507, 49.05 -17.8892513 272.137241, 49.05 -17.7746869 271.799745, 49.05 -17.6382945 271.470465, 49.05 -17.4806582 271.15081, 49.05 -17.3024529 270.842149, 49.05 -17.1044419 270.545805, 49.05 -16.8874729 270.263045, 49.05 -16.6524751 269.995082, 49.05 -16.4004548 269.743061, 49.05 -16.1324912 269.508064, 49.05 -15.8497317 269.291095, 49.05 -15.5533872 269.093084, 49.05 -15.2447267 268.914878, 49.05 -14.9250718 268.757242, 49.05 -14.5957914 268.62085, 49.05 -14.2582956 268.506285, 49.05 -13.9140294 268.414039, 49.05 -13.5644673 268.344507, 49.05 -13.2111059 268.297986, 49.05 -12.8554585 268.274676, 49.05 -8.55501363 268.274676, 49.05 -8.19936622 268.297986, 49.05 -7.84600484 268.344507, 49.05 -7.49644266 268.414039, 49.05 -7.15217654 268.506285, 49.05 -6.81468068 268.62085, 49.05 -6.4854003 268.757242, 49.05 -6.16574543 268.914878, 49.05 -5.85708487 269.093084, 49.05 -5.56074036 269.291095, 49.05 -5.27798089 269.508064, 49.05 -5.01001727 269.743061, 49.05 -4.75799698 269.995082, 49.05 -4.5229992 270.263045, 49.05 -4.30603023 270.545805, 49.05 -4.10801916 270.842149, 49.05 -3.9298139 271.15081, 49.05 -3.77217756 271.470465, 49.05 -3.63578516 271.799745, 49.05 -3.52122076 272.137241, 49.05 -3.42897493 272.481507, 49.05 -3.35944269 272.831069, 49.05 -3.31292178 273.184431, 49.05 -3.28961142 273.540078, 49.05 -3.28961142 278.403956, 49.05 -3.31292178 278.759604, 49.05 -3.35944269 279.112965, 49.05 -3.42897493 279.462527, 49.05 -3.52122076 279.806793, 49.05 -3.63578516 280.144289, 49.05 -3.77217756 280.47357, 49.05 -3.9298139 280.793225, 49.05 -4.10801916 281.101885, 49.05 -4.30603023 281.39823, 49.05 -4.5229992 281.680989, 49.05 -4.75799698 281.948953, 49.05 -5.01001727 282.200973, 49.05 -5.27798089 282.435971, 49.05 -5.56074036 282.65294, 49.05 -5.85708487 282.850951, 49.05 -6.16574543 283.029156, 49.05 -6.4854003 283.186792, 49.05 -6.81468068 283.323185, 49.05 -7.15217654 283.437749, 49.05 -7.49644266 283.529995, 49.05 -7.84600484 283.599527, 49.05 -8.19936622 283.646048, 49.05 -8.55501363 283.669359, 49.05 -12.8554585 283.669359, 49.05 -13.2111059 283.646048, 49.05 -13.5644673 283.599527, 49.05 -13.9140294 283.529995, 49.05 -14.2582956 283.437749, 49.05 -14.5957914 283.323185, 49.05 -14.9250718 283.186792, 49.05 -15.2447267 283.029156, 49.05 -15.5533872 282.850951, 49.05 -15.8497317 282.65294, 49.05 -16.1324912 282.435971, 49.05 -16.4004548 282.200973, 49.05 -16.6524751 281.948953, 49.05 -16.8874729 281.680989, 49.05 -17.1044419 281.39823, 49.05 -17.3024529 281.101885, 49.05 -17.4806582 280.793225, 49.05 -17.6382945 280.47357, 49.05 -17.7746869 280.144289, 49.05 -17.8892513 279.806793, 49.05 -17.9814972 279.462527, 49.05 -18.0510294 279.112965, 49.05 -18.0975503 278.759604, 49.05 -18.1208607 278.403956, 49.15 -18.1208607 273.540078, 49.15 -18.0975503 273.184431, 49.15 -18.0510294 272.831069, 49.15 -17.9814972 272.481507, 49.15 -17.8892513 272.137241, 49.15 -17.7746869 271.799745, 49.15 -17.6382945 271.470465, 49.15 -17.4806582 271.15081, 49.15 -17.3024529 270.842149, 49.15 -17.1044419 270.545805, 49.15 -16.8874729 270.263045, 49.15 -16.6524751 269.995082, 49.15 -16.4004548 269.743061, 49.15 -16.1324912 269.508064, 49.15 -15.8497317 269.291095, 49.15 -15.5533872 269.093084, 49.15 -15.2447267 268.914878, 49.15 -14.9250718 268.757242, 49.15 -14.5957914 268.62085, 49.15 -14.2582956 268.506285, 49.15 -13.9140294 268.414039, 49.15 -13.5644673 268.344507, 49.15 -13.2111059 268.297986, 49.15 -12.8554585 268.274676, 49.15 -8.55501363 268.274676, 49.15 -8.19936622 268.297986, 49.15 -7.84600484 268.344507, 49.15 -7.49644266 268.414039, 49.15 -7.15217654 268.506285, 49.15 -6.81468068 268.62085, 49.15 -6.4854003 268.757242, 49.15 -6.16574543 268.914878, 49.15 -5.85708487 269.093084, 49.15 -5.56074036 269.291095, 49.15 -5.27798089 269.508064, 49.15 -5.01001727 269.743061, 49.15 -4.75799698 269.995082, 49.15 -4.5229992 270.263045, 49.15 -4.30603023 270.545805, 49.15 -4.10801916 270.842149, 49.15 -3.9298139 271.15081, 49.15 -3.77217756 271.470465, 49.15 -3.63578516 271.799745, 49.15 -3.52122076 272.137241, 49.15 -3.42897493 272.481507, 49.15 -3.35944269 272.831069, 49.15 -3.31292178 273.184431, 49.15 -3.28961142 273.540078, 49.15 -3.28961142 278.403956, 49.15 -3.31292178 278.759604, 49.15 -3.35944269 279.112965, 49.15 -3.42897493 279.462527, 49.15 -3.52122076 279.806793, 49.15 -3.63578516 280.144289, 49.15 -3.77217756 280.47357, 49.15 -3.9298139 280.793225, 49.15 -4.10801916 281.101885, 49.15 -4.30603023 281.39823, 49.15 -4.5229992 281.680989, 49.15 -4.75799698 281.948953, 49.15 -5.01001727 282.200973, 49.15 -5.27798089 282.435971, 49.15 -5.56074036 282.65294, 49.15 -5.85708487 282.850951, 49.15 -6.16574543 283.029156, 49.15 -6.4854003 283.186792, 49.15 -6.81468068 283.323185, 49.15 -7.15217654 283.437749, 49.15 -7.49644266 283.529995, 49.15 -7.84600484 283.599527, 49.15 -8.19936622 283.646048, 49.15 -8.55501363 283.669359, 49.15 -12.8554585 283.669359, 49.15 -13.2111059 283.646048, 49.15 -13.5644673 283.599527, 49.15 -13.9140294 283.529995, 49.15 -14.2582956 283.437749, 49.15 -14.5957914 283.323185, 49.15 -14.9250718 283.186792, 49.15 -15.2447267 283.029156, 49.15 -15.5533872 282.850951, 49.15 -15.8497317 282.65294, 49.15 -16.1324912 282.435971, 49.15 -16.4004548 282.200973, 49.15 -16.6524751 281.948953, 49.15 -16.8874729 281.680989, 49.15 -17.1044419 281.39823, 49.15 -17.3024529 281.101885, 49.15 -17.4806582 280.793225, 49.15 -17.6382945 280.47357, 49.15 -17.7746869 280.144289, 49.15 -17.8892513 279.806793, 49.15 -17.9814972 279.462527, 49.15 -18.0510294 279.112965, 49.15 -18.0975503 278.759604, 49.15 -18.1208607 278.403956
+                          ]
+                        }
+                        coordIndex [
+                          0, 1, 97, -1, 0, 97, 96, -1, 1, 2, 98, -1, 1, 98, 97, -1, 0, 2, 1, -1, 96, 97, 98, -1, 2, 3, 99, -1, 2, 99, 98, -1, 0, 3, 2, -1, 96, 98, 99, -1, 3, 4, 100, -1, 3, 100, 99, -1, 0, 4, 3, -1, 96, 99, 100, -1, 4, 5, 101, -1, 4, 101, 100, -1, 0, 5, 4, -1, 96, 100, 101, -1, 5, 6, 102, -1, 5, 102, 101, -1, 0, 6, 5, -1, 96, 101, 102, -1, 6, 7, 103, -1, 6, 103, 102, -1, 0, 7, 6, -1, 96, 102, 103, -1, 7, 8, 104, -1, 7, 104, 103, -1, 0, 8, 7, -1, 96, 103, 104, -1, 8, 9, 105, -1, 8, 105, 104, -1, 0, 9, 8, -1, 96, 104, 105, -1, 9, 10, 106, -1, 9, 106, 105, -1, 0, 10, 9, -1, 96, 105, 106, -1, 10, 11, 107, -1, 10, 107, 106, -1, 0, 11, 10, -1, 96, 106, 107, -1, 11, 12, 108, -1, 11, 108, 107, -1, 0, 12, 11, -1, 96, 107, 108, -1, 12, 13, 109, -1, 12, 109, 108, -1, 0, 13, 12, -1, 96, 108, 109, -1, 13, 14, 110, -1, 13, 110, 109, -1, 0, 14, 13, -1, 96, 109, 110, -1, 14, 15, 111, -1, 14, 111, 110, -1, 0, 15, 14, -1, 96, 110, 111, -1, 15, 16, 112, -1, 15, 112, 111, -1, 0, 16, 15, -1, 96, 111, 112, -1, 16, 17, 113, -1, 16, 113, 112, -1, 0, 17, 16, -1, 96, 112, 113, -1, 17, 18, 114, -1, 17, 114, 113, -1, 0, 18, 17, -1, 96, 113, 114, -1, 18, 19, 115, -1, 18, 115, 114, -1, 0, 19, 18, -1, 96, 114, 115, -1, 19, 20, 116, -1, 19, 116, 115, -1, 0, 20, 19, -1, 96, 115, 116, -1, 20, 21, 117, -1, 20, 117, 116, -1, 0, 21, 20, -1, 96, 116, 117, -1, 21, 22, 118, -1, 21, 118, 117, -1, 0, 22, 21, -1, 96, 117, 118, -1, 22, 23, 119, -1, 22, 119, 118, -1, 0, 23, 22, -1, 96, 118, 119, -1, 23, 24, 120, -1, 23, 120, 119, -1, 0, 24, 23, -1, 96, 119, 120, -1, 24, 25, 121, -1, 24, 121, 120, -1, 0, 25, 24, -1, 96, 120, 121, -1, 25, 26, 122, -1, 25, 122, 121, -1, 0, 26, 25, -1, 96, 121, 122, -1, 26, 27, 123, -1, 26, 123, 122, -1, 0, 27, 26, -1, 96, 122, 123, -1, 27, 28, 124, -1, 27, 124, 123, -1, 0, 28, 27, -1, 96, 123, 124, -1, 28, 29, 125, -1, 28, 125, 124, -1, 0, 29, 28, -1, 96, 124, 125, -1, 29, 30, 126, -1, 29, 126, 125, -1, 0, 30, 29, -1, 96, 125, 126, -1, 30, 31, 127, -1, 30, 127, 126, -1, 0, 31, 30, -1, 96, 126, 127, -1, 31, 32, 128, -1, 31, 128, 127, -1, 0, 32, 31, -1, 96, 127, 128, -1, 32, 33, 129, -1, 32, 129, 128, -1, 0, 33, 32, -1, 96, 128, 129, -1, 33, 34, 130, -1, 33, 130, 129, -1, 0, 34, 33, -1, 96, 129, 130, -1, 34, 35, 131, -1, 34, 131, 130, -1, 0, 35, 34, -1, 96, 130, 131, -1, 35, 36, 132, -1, 35, 132, 131, -1, 0, 36, 35, -1, 96, 131, 132, -1, 36, 37, 133, -1, 36, 133, 132, -1, 0, 37, 36, -1, 96, 132, 133, -1, 37, 38, 134, -1, 37, 134, 133, -1, 0, 38, 37, -1, 96, 133, 134, -1, 38, 39, 135, -1, 38, 135, 134, -1, 0, 39, 38, -1, 96, 134, 135, -1, 39, 40, 136, -1, 39, 136, 135, -1, 0, 40, 39, -1, 96, 135, 136, -1, 40, 41, 137, -1, 40, 137, 136, -1, 0, 41, 40, -1, 96, 136, 137, -1, 41, 42, 138, -1, 41, 138, 137, -1, 0, 42, 41, -1, 96, 137, 138, -1, 42, 43, 139, -1, 42, 139, 138, -1, 0, 43, 42, -1, 96, 138, 139, -1, 43, 44, 140, -1, 43, 140, 139, -1, 0, 44, 43, -1, 96, 139, 140, -1, 44, 45, 141, -1, 44, 141, 140, -1, 0, 45, 44, -1, 96, 140, 141, -1, 45, 46, 142, -1, 45, 142, 141, -1, 0, 46, 45, -1, 96, 141, 142, -1, 46, 47, 143, -1, 46, 143, 142, -1, 0, 47, 46, -1, 96, 142, 143, -1, 47, 48, 144, -1, 47, 144, 143, -1, 0, 48, 47, -1, 96, 143, 144, -1, 48, 49, 145, -1, 48, 145, 144, -1, 0, 49, 48, -1, 96, 144, 145, -1, 49, 50, 146, -1, 49, 146, 145, -1, 0, 50, 49, -1, 96, 145, 146, -1, 50, 51, 147, -1, 50, 147, 146, -1, 0, 51, 50, -1, 96, 146, 147, -1, 51, 52, 148, -1, 51, 148, 147, -1, 0, 52, 51, -1, 96, 147, 148, -1, 52, 53, 149, -1, 52, 149, 148, -1, 0, 53, 52, -1, 96, 148, 149, -1, 53, 54, 150, -1, 53, 150, 149, -1, 0, 54, 53, -1, 96, 149, 150, -1, 54, 55, 151, -1, 54, 151, 150, -1, 0, 55, 54, -1, 96, 150, 151, -1, 55, 56, 152, -1, 55, 152, 151, -1, 0, 56, 55, -1, 96, 151, 152, -1, 56, 57, 153, -1, 56, 153, 152, -1, 0, 57, 56, -1, 96, 152, 153, -1, 57, 58, 154, -1, 57, 154, 153, -1, 0, 58, 57, -1, 96, 153, 154, -1, 58, 59, 155, -1, 58, 155, 154, -1, 0, 59, 58, -1, 96, 154, 155, -1, 59, 60, 156, -1, 59, 156, 155, -1, 0, 60, 59, -1, 96, 155, 156, -1, 60, 61, 157, -1, 60, 157, 156, -1, 0, 61, 60, -1, 96, 156, 157, -1, 61, 62, 158, -1, 61, 158, 157, -1, 0, 62, 61, -1, 96, 157, 158, -1, 62, 63, 159, -1, 62, 159, 158, -1, 0, 63, 62, -1, 96, 158, 159, -1, 63, 64, 160, -1, 63, 160, 159, -1, 0, 64, 63, -1, 96, 159, 160, -1, 64, 65, 161, -1, 64, 161, 160, -1, 0, 65, 64, -1, 96, 160, 161, -1, 65, 66, 162, -1, 65, 162, 161, -1, 0, 66, 65, -1, 96, 161, 162, -1, 66, 67, 163, -1, 66, 163, 162, -1, 0, 67, 66, -1, 96, 162, 163, -1, 67, 68, 164, -1, 67, 164, 163, -1, 0, 68, 67, -1, 96, 163, 164, -1, 68, 69, 165, -1, 68, 165, 164, -1, 0, 69, 68, -1, 96, 164, 165, -1, 69, 70, 166, -1, 69, 166, 165, -1, 0, 70, 69, -1, 96, 165, 166, -1, 70, 71, 167, -1, 70, 167, 166, -1, 0, 71, 70, -1, 96, 166, 167, -1, 71, 72, 168, -1, 71, 168, 167, -1, 0, 72, 71, -1, 96, 167, 168, -1, 72, 73, 169, -1, 72, 169, 168, -1, 0, 73, 72, -1, 96, 168, 169, -1, 73, 74, 170, -1, 73, 170, 169, -1, 0, 74, 73, -1, 96, 169, 170, -1, 74, 75, 171, -1, 74, 171, 170, -1, 0, 75, 74, -1, 96, 170, 171, -1, 75, 76, 172, -1, 75, 172, 171, -1, 0, 76, 75, -1, 96, 171, 172, -1, 76, 77, 173, -1, 76, 173, 172, -1, 0, 77, 76, -1, 96, 172, 173, -1, 77, 78, 174, -1, 77, 174, 173, -1, 0, 78, 77, -1, 96, 173, 174, -1, 78, 79, 175, -1, 78, 175, 174, -1, 0, 79, 78, -1, 96, 174, 175, -1, 79, 80, 176, -1, 79, 176, 175, -1, 0, 80, 79, -1, 96, 175, 176, -1, 80, 81, 177, -1, 80, 177, 176, -1, 0, 81, 80, -1, 96, 176, 177, -1, 81, 82, 178, -1, 81, 178, 177, -1, 0, 82, 81, -1, 96, 177, 178, -1, 82, 83, 179, -1, 82, 179, 178, -1, 0, 83, 82, -1, 96, 178, 179, -1, 83, 84, 180, -1, 83, 180, 179, -1, 0, 84, 83, -1, 96, 179, 180, -1, 84, 85, 181, -1, 84, 181, 180, -1, 0, 85, 84, -1, 96, 180, 181, -1, 85, 86, 182, -1, 85, 182, 181, -1, 0, 86, 85, -1, 96, 181, 182, -1, 86, 87, 183, -1, 86, 183, 182, -1, 0, 87, 86, -1, 96, 182, 183, -1, 87, 88, 184, -1, 87, 184, 183, -1, 0, 88, 87, -1, 96, 183, 184, -1, 88, 89, 185, -1, 88, 185, 184, -1, 0, 89, 88, -1, 96, 184, 185, -1, 89, 90, 186, -1, 89, 186, 185, -1, 0, 90, 89, -1, 96, 185, 186, -1, 90, 91, 187, -1, 90, 187, 186, -1, 0, 91, 90, -1, 96, 186, 187, -1, 91, 92, 188, -1, 91, 188, 187, -1, 0, 92, 91, -1, 96, 187, 188, -1, 92, 93, 189, -1, 92, 189, 188, -1, 0, 93, 92, -1, 96, 188, 189, -1, 93, 94, 190, -1, 93, 190, 189, -1, 0, 94, 93, -1, 96, 189, 190, -1, 94, 95, 191, -1, 94, 191, 190, -1, 0, 95, 94, -1, 96, 190, 191, -1, 95, 0, 96, -1, 95, 96, 191, -1
+                        ]
+                      }
+                    }
+                    Shape {
+                      appearance PBRAppearance {
+                        baseColor 0.64 0.97 0.91
+                        roughness 1
+                        metalness 0
+                        emissiveColor 0.31 0.79 0.68
+                      }
+                      geometry IndexedFaceSet {
+                        coord Coordinate {
+                          point [
+                            49.05 1.40883508 266.28438, 49.05 1.4108446 266.253721, 49.05 1.41485502 266.223259, 49.05 1.42084918 266.193124, 49.05 1.4288014 266.163446, 49.05 1.43867765 266.134351, 49.05 1.45043561 266.105965, 49.05 1.46402495 266.078409, 49.05 1.47938747 266.0518, 49.05 1.49645739 266.026253, 49.05 1.51516162 266.001877, 49.05 1.53542004 265.978777, 49.05 1.55714593 265.957051, 49.05 1.58024624 265.936793, 49.05 1.60462206 265.918088, 49.05 1.630169 265.901018, 49.05 1.65677767 265.885656, 49.05 1.68433412 265.872067, 49.05 1.71272036 265.860309, 49.05 1.74181483 265.850432, 49.05 1.77149295 265.84248, 49.05 1.80162762 265.836486, 49.05 1.83208981 265.832475, 49.05 1.86274907 265.830466, 49.05 1.89347411 265.830466, 49.05 1.92413337 265.832475, 49.05 1.95459556 265.836486, 49.05 1.98473023 265.84248, 49.05 2.01440834 265.850432, 49.05 2.04350281 265.860309, 49.05 2.07188905 265.872067, 49.05 3.5080292 266.6369, 49.05 3.53463787 266.652263, 49.05 3.56018481 266.669333, 49.05 3.58456062 266.688037, 49.05 3.60766093 266.708296, 49.05 3.62938682 266.730021, 49.05 3.64964525 266.753122, 49.05 3.66834947 266.777498, 49.05 3.68541939 266.803045, 49.05 3.70078192 266.829653, 49.05 3.71437126 266.85721, 49.05 3.72612922 266.885596, 49.05 3.73600546 266.91469, 49.05 3.74395769 266.944368, 49.05 3.74995185 266.974503, 49.05 3.75396227 267.004965, 49.05 3.75597178 267.035625, 49.05 3.75597178 267.06635, 49.05 3.75396227 267.097009, 49.05 3.74995185 267.127471, 49.05 3.74395769 267.157606, 49.05 3.73600546 267.187284, 49.05 3.72612922 267.216378, 49.05 3.71437126 267.244765, 49.05 3.70078192 267.272321, 49.05 3.68541939 267.29893, 49.05 3.66834947 267.324477, 49.05 3.64964525 267.348852, 49.05 3.62938682 267.371953, 49.05 3.60766093 267.393679, 49.05 3.58456062 267.413937, 49.05 3.56018481 267.432641, 49.05 3.53463787 267.449711, 49.05 3.5080292 267.465074, 49.05 3.48047274 267.478663, 49.05 3.4520865 267.490421, 49.05 3.42299203 267.500297, 49.05 3.39331392 267.50825, 49.05 3.36317925 267.514244, 49.05 3.33271706 267.518254, 49.05 3.3020578 267.520264, 49.05 3.27133276 267.520264, 49.05 3.2406735 267.518254, 49.05 3.21021131 267.514244, 49.05 3.18007664 267.50825, 49.05 3.15039852 267.500297, 49.05 3.12130405 267.490421, 49.05 3.09291782 267.478663, 49.05 1.65677767 266.713829, 49.05 1.630169 266.698467, 49.05 1.60462206 266.681397, 49.05 1.58024624 266.662692, 49.05 1.55714593 266.642434, 49.05 1.53542004 266.620708, 49.05 1.51516162 266.597608, 49.05 1.49645739 266.573232, 49.05 1.47938747 266.547685, 49.05 1.46402495 266.521076, 49.05 1.45043561 266.49352, 49.05 1.43867765 266.465134, 49.05 1.4288014 266.436039, 49.05 1.42084918 266.406361, 49.05 1.41485502 266.376226, 49.05 1.4108446 266.345764, 49.05 1.40883508 266.315105, 49.15 1.40883508 266.28438, 49.15 1.4108446 266.253721, 49.15 1.41485502 266.223259, 49.15 1.42084918 266.193124, 49.15 1.4288014 266.163446, 49.15 1.43867765 266.134351, 49.15 1.45043561 266.105965, 49.15 1.46402495 266.078409, 49.15 1.47938747 266.0518, 49.15 1.49645739 266.026253, 49.15 1.51516162 266.001877, 49.15 1.53542004 265.978777, 49.15 1.55714593 265.957051, 49.15 1.58024624 265.936793, 49.15 1.60462206 265.918088, 49.15 1.630169 265.901018, 49.15 1.65677767 265.885656, 49.15 1.68433412 265.872067, 49.15 1.71272036 265.860309, 49.15 1.74181483 265.850432, 49.15 1.77149295 265.84248, 49.15 1.80162762 265.836486, 49.15 1.83208981 265.832475, 49.15 1.86274907 265.830466, 49.15 1.89347411 265.830466, 49.15 1.92413337 265.832475, 49.15 1.95459556 265.836486, 49.15 1.98473023 265.84248, 49.15 2.01440834 265.850432, 49.15 2.04350281 265.860309, 49.15 2.07188905 265.872067, 49.15 3.5080292 266.6369, 49.15 3.53463787 266.652263, 49.15 3.56018481 266.669333, 49.15 3.58456062 266.688037, 49.15 3.60766093 266.708296, 49.15 3.62938682 266.730021, 49.15 3.64964525 266.753122, 49.15 3.66834947 266.777498, 49.15 3.68541939 266.803045, 49.15 3.70078192 266.829653, 49.15 3.71437126 266.85721, 49.15 3.72612922 266.885596, 49.15 3.73600546 266.91469, 49.15 3.74395769 266.944368, 49.15 3.74995185 266.974503, 49.15 3.75396227 267.004965, 49.15 3.75597178 267.035625, 49.15 3.75597178 267.06635, 49.15 3.75396227 267.097009, 49.15 3.74995185 267.127471, 49.15 3.74395769 267.157606, 49.15 3.73600546 267.187284, 49.15 3.72612922 267.216378, 49.15 3.71437126 267.244765, 49.15 3.70078192 267.272321, 49.15 3.68541939 267.29893, 49.15 3.66834947 267.324477, 49.15 3.64964525 267.348852, 49.15 3.62938682 267.371953, 49.15 3.60766093 267.393679, 49.15 3.58456062 267.413937, 49.15 3.56018481 267.432641, 49.15 3.53463787 267.449711, 49.15 3.5080292 267.465074, 49.15 3.48047274 267.478663, 49.15 3.4520865 267.490421, 49.15 3.42299203 267.500297, 49.15 3.39331392 267.50825, 49.15 3.36317925 267.514244, 49.15 3.33271706 267.518254, 49.15 3.3020578 267.520264, 49.15 3.27133276 267.520264, 49.15 3.2406735 267.518254, 49.15 3.21021131 267.514244, 49.15 3.18007664 267.50825, 49.15 3.15039852 267.500297, 49.15 3.12130405 267.490421, 49.15 3.09291782 267.478663, 49.15 1.65677767 266.713829, 49.15 1.630169 266.698467, 49.15 1.60462206 266.681397, 49.15 1.58024624 266.662692, 49.15 1.55714593 266.642434, 49.15 1.53542004 266.620708, 49.15 1.51516162 266.597608, 49.15 1.49645739 266.573232, 49.15 1.47938747 266.547685, 49.15 1.46402495 266.521076, 49.15 1.45043561 266.49352, 49.15 1.43867765 266.465134, 49.15 1.4288014 266.436039, 49.15 1.42084918 266.406361, 49.15 1.41485502 266.376226, 49.15 1.4108446 266.345764, 49.15 1.40883508 266.315105
+                          ]
+                        }
+                        coordIndex [
+                          0, 1, 97, -1, 0, 97, 96, -1, 1, 2, 98, -1, 1, 98, 97, -1, 0, 2, 1, -1, 96, 97, 98, -1, 2, 3, 99, -1, 2, 99, 98, -1, 0, 3, 2, -1, 96, 98, 99, -1, 3, 4, 100, -1, 3, 100, 99, -1, 0, 4, 3, -1, 96, 99, 100, -1, 4, 5, 101, -1, 4, 101, 100, -1, 0, 5, 4, -1, 96, 100, 101, -1, 5, 6, 102, -1, 5, 102, 101, -1, 0, 6, 5, -1, 96, 101, 102, -1, 6, 7, 103, -1, 6, 103, 102, -1, 0, 7, 6, -1, 96, 102, 103, -1, 7, 8, 104, -1, 7, 104, 103, -1, 0, 8, 7, -1, 96, 103, 104, -1, 8, 9, 105, -1, 8, 105, 104, -1, 0, 9, 8, -1, 96, 104, 105, -1, 9, 10, 106, -1, 9, 106, 105, -1, 0, 10, 9, -1, 96, 105, 106, -1, 10, 11, 107, -1, 10, 107, 106, -1, 0, 11, 10, -1, 96, 106, 107, -1, 11, 12, 108, -1, 11, 108, 107, -1, 0, 12, 11, -1, 96, 107, 108, -1, 12, 13, 109, -1, 12, 109, 108, -1, 0, 13, 12, -1, 96, 108, 109, -1, 13, 14, 110, -1, 13, 110, 109, -1, 0, 14, 13, -1, 96, 109, 110, -1, 14, 15, 111, -1, 14, 111, 110, -1, 0, 15, 14, -1, 96, 110, 111, -1, 15, 16, 112, -1, 15, 112, 111, -1, 0, 16, 15, -1, 96, 111, 112, -1, 16, 17, 113, -1, 16, 113, 112, -1, 0, 17, 16, -1, 96, 112, 113, -1, 17, 18, 114, -1, 17, 114, 113, -1, 0, 18, 17, -1, 96, 113, 114, -1, 18, 19, 115, -1, 18, 115, 114, -1, 0, 19, 18, -1, 96, 114, 115, -1, 19, 20, 116, -1, 19, 116, 115, -1, 0, 20, 19, -1, 96, 115, 116, -1, 20, 21, 117, -1, 20, 117, 116, -1, 0, 21, 20, -1, 96, 116, 117, -1, 21, 22, 118, -1, 21, 118, 117, -1, 0, 22, 21, -1, 96, 117, 118, -1, 22, 23, 119, -1, 22, 119, 118, -1, 0, 23, 22, -1, 96, 118, 119, -1, 23, 24, 120, -1, 23, 120, 119, -1, 0, 24, 23, -1, 96, 119, 120, -1, 24, 25, 121, -1, 24, 121, 120, -1, 0, 25, 24, -1, 96, 120, 121, -1, 25, 26, 122, -1, 25, 122, 121, -1, 0, 26, 25, -1, 96, 121, 122, -1, 26, 27, 123, -1, 26, 123, 122, -1, 0, 27, 26, -1, 96, 122, 123, -1, 27, 28, 124, -1, 27, 124, 123, -1, 0, 28, 27, -1, 96, 123, 124, -1, 28, 29, 125, -1, 28, 125, 124, -1, 0, 29, 28, -1, 96, 124, 125, -1, 29, 30, 126, -1, 29, 126, 125, -1, 0, 30, 29, -1, 96, 125, 126, -1, 30, 31, 127, -1, 30, 127, 126, -1, 0, 31, 30, -1, 96, 126, 127, -1, 31, 32, 128, -1, 31, 128, 127, -1, 0, 32, 31, -1, 96, 127, 128, -1, 32, 33, 129, -1, 32, 129, 128, -1, 0, 33, 32, -1, 96, 128, 129, -1, 33, 34, 130, -1, 33, 130, 129, -1, 0, 34, 33, -1, 96, 129, 130, -1, 34, 35, 131, -1, 34, 131, 130, -1, 0, 35, 34, -1, 96, 130, 131, -1, 35, 36, 132, -1, 35, 132, 131, -1, 0, 36, 35, -1, 96, 131, 132, -1, 36, 37, 133, -1, 36, 133, 132, -1, 0, 37, 36, -1, 96, 132, 133, -1, 37, 38, 134, -1, 37, 134, 133, -1, 0, 38, 37, -1, 96, 133, 134, -1, 38, 39, 135, -1, 38, 135, 134, -1, 0, 39, 38, -1, 96, 134, 135, -1, 39, 40, 136, -1, 39, 136, 135, -1, 0, 40, 39, -1, 96, 135, 136, -1, 40, 41, 137, -1, 40, 137, 136, -1, 0, 41, 40, -1, 96, 136, 137, -1, 41, 42, 138, -1, 41, 138, 137, -1, 0, 42, 41, -1, 96, 137, 138, -1, 42, 43, 139, -1, 42, 139, 138, -1, 0, 43, 42, -1, 96, 138, 139, -1, 43, 44, 140, -1, 43, 140, 139, -1, 0, 44, 43, -1, 96, 139, 140, -1, 44, 45, 141, -1, 44, 141, 140, -1, 0, 45, 44, -1, 96, 140, 141, -1, 45, 46, 142, -1, 45, 142, 141, -1, 0, 46, 45, -1, 96, 141, 142, -1, 46, 47, 143, -1, 46, 143, 142, -1, 0, 47, 46, -1, 96, 142, 143, -1, 47, 48, 144, -1, 47, 144, 143, -1, 0, 48, 47, -1, 96, 143, 144, -1, 48, 49, 145, -1, 48, 145, 144, -1, 0, 49, 48, -1, 96, 144, 145, -1, 49, 50, 146, -1, 49, 146, 145, -1, 0, 50, 49, -1, 96, 145, 146, -1, 50, 51, 147, -1, 50, 147, 146, -1, 0, 51, 50, -1, 96, 146, 147, -1, 51, 52, 148, -1, 51, 148, 147, -1, 0, 52, 51, -1, 96, 147, 148, -1, 52, 53, 149, -1, 52, 149, 148, -1, 0, 53, 52, -1, 96, 148, 149, -1, 53, 54, 150, -1, 53, 150, 149, -1, 0, 54, 53, -1, 96, 149, 150, -1, 54, 55, 151, -1, 54, 151, 150, -1, 0, 55, 54, -1, 96, 150, 151, -1, 55, 56, 152, -1, 55, 152, 151, -1, 0, 56, 55, -1, 96, 151, 152, -1, 56, 57, 153, -1, 56, 153, 152, -1, 0, 57, 56, -1, 96, 152, 153, -1, 57, 58, 154, -1, 57, 154, 153, -1, 0, 58, 57, -1, 96, 153, 154, -1, 58, 59, 155, -1, 58, 155, 154, -1, 0, 59, 58, -1, 96, 154, 155, -1, 59, 60, 156, -1, 59, 156, 155, -1, 0, 60, 59, -1, 96, 155, 156, -1, 60, 61, 157, -1, 60, 157, 156, -1, 0, 61, 60, -1, 96, 156, 157, -1, 61, 62, 158, -1, 61, 158, 157, -1, 0, 62, 61, -1, 96, 157, 158, -1, 62, 63, 159, -1, 62, 159, 158, -1, 0, 63, 62, -1, 96, 158, 159, -1, 63, 64, 160, -1, 63, 160, 159, -1, 0, 64, 63, -1, 96, 159, 160, -1, 64, 65, 161, -1, 64, 161, 160, -1, 0, 65, 64, -1, 96, 160, 161, -1, 65, 66, 162, -1, 65, 162, 161, -1, 0, 66, 65, -1, 96, 161, 162, -1, 66, 67, 163, -1, 66, 163, 162, -1, 0, 67, 66, -1, 96, 162, 163, -1, 67, 68, 164, -1, 67, 164, 163, -1, 0, 68, 67, -1, 96, 163, 164, -1, 68, 69, 165, -1, 68, 165, 164, -1, 0, 69, 68, -1, 96, 164, 165, -1, 69, 70, 166, -1, 69, 166, 165, -1, 0, 70, 69, -1, 96, 165, 166, -1, 70, 71, 167, -1, 70, 167, 166, -1, 0, 71, 70, -1, 96, 166, 167, -1, 71, 72, 168, -1, 71, 168, 167, -1, 0, 72, 71, -1, 96, 167, 168, -1, 72, 73, 169, -1, 72, 169, 168, -1, 0, 73, 72, -1, 96, 168, 169, -1, 73, 74, 170, -1, 73, 170, 169, -1, 0, 74, 73, -1, 96, 169, 170, -1, 74, 75, 171, -1, 74, 171, 170, -1, 0, 75, 74, -1, 96, 170, 171, -1, 75, 76, 172, -1, 75, 172, 171, -1, 0, 76, 75, -1, 96, 171, 172, -1, 76, 77, 173, -1, 76, 173, 172, -1, 0, 77, 76, -1, 96, 172, 173, -1, 77, 78, 174, -1, 77, 174, 173, -1, 0, 78, 77, -1, 96, 173, 174, -1, 78, 79, 175, -1, 78, 175, 174, -1, 0, 79, 78, -1, 96, 174, 175, -1, 79, 80, 176, -1, 79, 176, 175, -1, 0, 80, 79, -1, 96, 175, 176, -1, 80, 81, 177, -1, 80, 177, 176, -1, 0, 81, 80, -1, 96, 176, 177, -1, 81, 82, 178, -1, 81, 178, 177, -1, 0, 82, 81, -1, 96, 177, 178, -1, 82, 83, 179, -1, 82, 179, 178, -1, 0, 83, 82, -1, 96, 178, 179, -1, 83, 84, 180, -1, 83, 180, 179, -1, 0, 84, 83, -1, 96, 179, 180, -1, 84, 85, 181, -1, 84, 181, 180, -1, 0, 85, 84, -1, 96, 180, 181, -1, 85, 86, 182, -1, 85, 182, 181, -1, 0, 86, 85, -1, 96, 181, 182, -1, 86, 87, 183, -1, 86, 183, 182, -1, 0, 87, 86, -1, 96, 182, 183, -1, 87, 88, 184, -1, 87, 184, 183, -1, 0, 88, 87, -1, 96, 183, 184, -1, 88, 89, 185, -1, 88, 185, 184, -1, 0, 89, 88, -1, 96, 184, 185, -1, 89, 90, 186, -1, 89, 186, 185, -1, 0, 90, 89, -1, 96, 185, 186, -1, 90, 91, 187, -1, 90, 187, 186, -1, 0, 91, 90, -1, 96, 186, 187, -1, 91, 92, 188, -1, 91, 188, 187, -1, 0, 92, 91, -1, 96, 187, 188, -1, 92, 93, 189, -1, 92, 189, 188, -1, 0, 93, 92, -1, 96, 188, 189, -1, 93, 94, 190, -1, 93, 190, 189, -1, 0, 94, 93, -1, 96, 189, 190, -1, 94, 95, 191, -1, 94, 191, 190, -1, 0, 95, 94, -1, 96, 190, 191, -1, 95, 0, 96, -1, 95, 96, 191, -1
+                        ]
+                      }
+                    }
+                    Shape {
+                      appearance PBRAppearance {
+                        baseColor 0.64 0.97 0.91
+                        roughness 1
+                        metalness 0
+                        emissiveColor 0.31 0.79 0.68
+                      }
+                      geometry IndexedFaceSet {
+                        coord Coordinate {
+                          point [
+                            49.05 -0.469276506 266.002663, 49.05 -0.467266992 265.972004, 49.05 -0.463256569 265.941542, 49.05 -0.45726241 265.911407, 49.05 -0.449310183 265.881729, 49.05 -0.439433942 265.852635, 49.05 -0.427675976 265.824248, 49.05 -0.414086637 265.796692, 49.05 -0.398724114 265.770083, 49.05 -0.381654194 265.744536, 49.05 -0.362949973 265.72016, 49.05 -0.342691543 265.69706, 49.05 -0.320965656 265.675334, 49.05 -0.297865345 265.655076, 49.05 -0.273489528 265.636372, 49.05 -0.247942587 265.619302, 49.05 -0.221333918 265.603939, 49.05 -0.193777464 265.59035, 49.05 -0.165391224 265.578592, 49.05 -0.136296754 265.568716, 49.05 -0.10661864 265.560763, 49.05 -0.0764839691 265.554769, 49.05 -0.0460217818 265.550759, 49.05 -0.0153625221 265.548749, 49.05 0.0153625221 265.548749, 49.05 0.0460217818 265.550759, 49.05 1.95459556 265.836486, 49.05 1.98473023 265.84248, 49.05 2.01440834 265.850432, 49.05 2.04350281 265.860309, 49.05 2.07188905 265.872067, 49.05 2.09944551 265.885656, 49.05 2.12605418 265.901018, 49.05 2.15160112 265.918088, 49.05 2.17597693 265.936793, 49.05 2.19907724 265.957051, 49.05 2.22080313 265.978777, 49.05 2.24106156 266.001877, 49.05 2.25976578 266.026253, 49.05 2.2768357 266.0518, 49.05 2.29219822 266.078409, 49.05 2.30578756 266.105965, 49.05 2.31754553 266.134351, 49.05 2.32742177 266.163446, 49.05 2.335374 266.193124, 49.05 2.34136816 266.223259, 49.05 2.34537858 266.253721, 49.05 2.34738809 266.28438, 49.05 2.34738809 266.315105, 49.05 2.34537858 266.345764, 49.05 2.34136816 266.376226, 49.05 2.335374 266.406361, 49.05 2.32742177 266.436039, 49.05 2.31754553 266.465134, 49.05 2.30578756 266.49352, 49.05 2.29219822 266.521076, 49.05 2.2768357 266.547685, 49.05 2.25976578 266.573232, 49.05 2.24106156 266.597608, 49.05 2.22080313 266.620708, 49.05 2.19907724 266.642434, 49.05 2.17597693 266.662692, 49.05 2.15160112 266.681397, 49.05 2.12605418 266.698467, 49.05 2.09944551 266.713829, 49.05 2.07188905 266.727418, 49.05 2.04350281 266.739176, 49.05 2.01440834 266.749053, 49.05 1.98473023 266.757005, 49.05 1.95459556 266.762999, 49.05 1.92413337 266.767009, 49.05 1.89347411 266.769019, 49.05 1.86274907 266.769019, 49.05 1.83208981 266.767009, 49.05 -0.0764839691 266.481282, 49.05 -0.10661864 266.475288, 49.05 -0.136296754 266.467336, 49.05 -0.165391224 266.45746, 49.05 -0.193777464 266.445702, 49.05 -0.221333918 266.432112, 49.05 -0.247942587 266.41675, 49.05 -0.273489528 266.39968, 49.05 -0.297865345 266.380976, 49.05 -0.320965656 266.360717, 49.05 -0.342691543 266.338991, 49.05 -0.362949973 266.315891, 49.05 -0.381654194 266.291515, 49.05 -0.398724114 266.265968, 49.05 -0.414086637 266.23936, 49.05 -0.427675976 266.211803, 49.05 -0.439433942 266.183417, 49.05 -0.449310183 266.154323, 49.05 -0.45726241 266.124644, 49.05 -0.463256569 266.09451, 49.05 -0.467266992 266.064048, 49.05 -0.469276506 266.033388, 49.15 -0.469276506 266.002663, 49.15 -0.467266992 265.972004, 49.15 -0.463256569 265.941542, 49.15 -0.45726241 265.911407, 49.15 -0.449310183 265.881729, 49.15 -0.439433942 265.852635, 49.15 -0.427675976 265.824248, 49.15 -0.414086637 265.796692, 49.15 -0.398724114 265.770083, 49.15 -0.381654194 265.744536, 49.15 -0.362949973 265.72016, 49.15 -0.342691543 265.69706, 49.15 -0.320965656 265.675334, 49.15 -0.297865345 265.655076, 49.15 -0.273489528 265.636372, 49.15 -0.247942587 265.619302, 49.15 -0.221333918 265.603939, 49.15 -0.193777464 265.59035, 49.15 -0.165391224 265.578592, 49.15 -0.136296754 265.568716, 49.15 -0.10661864 265.560763, 49.15 -0.0764839691 265.554769, 49.15 -0.0460217818 265.550759, 49.15 -0.0153625221 265.548749, 49.15 0.0153625221 265.548749, 49.15 0.0460217818 265.550759, 49.15 1.95459556 265.836486, 49.15 1.98473023 265.84248, 49.15 2.01440834 265.850432, 49.15 2.04350281 265.860309, 49.15 2.07188905 265.872067, 49.15 2.09944551 265.885656, 49.15 2.12605418 265.901018, 49.15 2.15160112 265.918088, 49.15 2.17597693 265.936793, 49.15 2.19907724 265.957051, 49.15 2.22080313 265.978777, 49.15 2.24106156 266.001877, 49.15 2.25976578 266.026253, 49.15 2.2768357 266.0518, 49.15 2.29219822 266.078409, 49.15 2.30578756 266.105965, 49.15 2.31754553 266.134351, 49.15 2.32742177 266.163446, 49.15 2.335374 266.193124, 49.15 2.34136816 266.223259, 49.15 2.34537858 266.253721, 49.15 2.34738809 266.28438, 49.15 2.34738809 266.315105, 49.15 2.34537858 266.345764, 49.15 2.34136816 266.376226, 49.15 2.335374 266.406361, 49.15 2.32742177 266.436039, 49.15 2.31754553 266.465134, 49.15 2.30578756 266.49352, 49.15 2.29219822 266.521076, 49.15 2.2768357 266.547685, 49.15 2.25976578 266.573232, 49.15 2.24106156 266.597608, 49.15 2.22080313 266.620708, 49.15 2.19907724 266.642434, 49.15 2.17597693 266.662692, 49.15 2.15160112 266.681397, 49.15 2.12605418 266.698467, 49.15 2.09944551 266.713829, 49.15 2.07188905 266.727418, 49.15 2.04350281 266.739176, 49.15 2.01440834 266.749053, 49.15 1.98473023 266.757005, 49.15 1.95459556 266.762999, 49.15 1.92413337 266.767009, 49.15 1.89347411 266.769019, 49.15 1.86274907 266.769019, 49.15 1.83208981 266.767009, 49.15 -0.0764839691 266.481282, 49.15 -0.10661864 266.475288, 49.15 -0.136296754 266.467336, 49.15 -0.165391224 266.45746, 49.15 -0.193777464 266.445702, 49.15 -0.221333918 266.432112, 49.15 -0.247942587 266.41675, 49.15 -0.273489528 266.39968, 49.15 -0.297865345 266.380976, 49.15 -0.320965656 266.360717, 49.15 -0.342691543 266.338991, 49.15 -0.362949973 266.315891, 49.15 -0.381654194 266.291515, 49.15 -0.398724114 266.265968, 49.15 -0.414086637 266.23936, 49.15 -0.427675976 266.211803, 49.15 -0.439433942 266.183417, 49.15 -0.449310183 266.154323, 49.15 -0.45726241 266.124644, 49.15 -0.463256569 266.09451, 49.15 -0.467266992 266.064048, 49.15 -0.469276506 266.033388
+                          ]
+                        }
+                        coordIndex [
+                          0, 1, 97, -1, 0, 97, 96, -1, 1, 2, 98, -1, 1, 98, 97, -1, 0, 2, 1, -1, 96, 97, 98, -1, 2, 3, 99, -1, 2, 99, 98, -1, 0, 3, 2, -1, 96, 98, 99, -1, 3, 4, 100, -1, 3, 100, 99, -1, 0, 4, 3, -1, 96, 99, 100, -1, 4, 5, 101, -1, 4, 101, 100, -1, 0, 5, 4, -1, 96, 100, 101, -1, 5, 6, 102, -1, 5, 102, 101, -1, 0, 6, 5, -1, 96, 101, 102, -1, 6, 7, 103, -1, 6, 103, 102, -1, 0, 7, 6, -1, 96, 102, 103, -1, 7, 8, 104, -1, 7, 104, 103, -1, 0, 8, 7, -1, 96, 103, 104, -1, 8, 9, 105, -1, 8, 105, 104, -1, 0, 9, 8, -1, 96, 104, 105, -1, 9, 10, 106, -1, 9, 106, 105, -1, 0, 10, 9, -1, 96, 105, 106, -1, 10, 11, 107, -1, 10, 107, 106, -1, 0, 11, 10, -1, 96, 106, 107, -1, 11, 12, 108, -1, 11, 108, 107, -1, 0, 12, 11, -1, 96, 107, 108, -1, 12, 13, 109, -1, 12, 109, 108, -1, 0, 13, 12, -1, 96, 108, 109, -1, 13, 14, 110, -1, 13, 110, 109, -1, 0, 14, 13, -1, 96, 109, 110, -1, 14, 15, 111, -1, 14, 111, 110, -1, 0, 15, 14, -1, 96, 110, 111, -1, 15, 16, 112, -1, 15, 112, 111, -1, 0, 16, 15, -1, 96, 111, 112, -1, 16, 17, 113, -1, 16, 113, 112, -1, 0, 17, 16, -1, 96, 112, 113, -1, 17, 18, 114, -1, 17, 114, 113, -1, 0, 18, 17, -1, 96, 113, 114, -1, 18, 19, 115, -1, 18, 115, 114, -1, 0, 19, 18, -1, 96, 114, 115, -1, 19, 20, 116, -1, 19, 116, 115, -1, 0, 20, 19, -1, 96, 115, 116, -1, 20, 21, 117, -1, 20, 117, 116, -1, 0, 21, 20, -1, 96, 116, 117, -1, 21, 22, 118, -1, 21, 118, 117, -1, 0, 22, 21, -1, 96, 117, 118, -1, 22, 23, 119, -1, 22, 119, 118, -1, 0, 23, 22, -1, 96, 118, 119, -1, 23, 24, 120, -1, 23, 120, 119, -1, 0, 24, 23, -1, 96, 119, 120, -1, 24, 25, 121, -1, 24, 121, 120, -1, 0, 25, 24, -1, 96, 120, 121, -1, 25, 26, 122, -1, 25, 122, 121, -1, 0, 26, 25, -1, 96, 121, 122, -1, 26, 27, 123, -1, 26, 123, 122, -1, 0, 27, 26, -1, 96, 122, 123, -1, 27, 28, 124, -1, 27, 124, 123, -1, 0, 28, 27, -1, 96, 123, 124, -1, 28, 29, 125, -1, 28, 125, 124, -1, 0, 29, 28, -1, 96, 124, 125, -1, 29, 30, 126, -1, 29, 126, 125, -1, 0, 30, 29, -1, 96, 125, 126, -1, 30, 31, 127, -1, 30, 127, 126, -1, 0, 31, 30, -1, 96, 126, 127, -1, 31, 32, 128, -1, 31, 128, 127, -1, 0, 32, 31, -1, 96, 127, 128, -1, 32, 33, 129, -1, 32, 129, 128, -1, 0, 33, 32, -1, 96, 128, 129, -1, 33, 34, 130, -1, 33, 130, 129, -1, 0, 34, 33, -1, 96, 129, 130, -1, 34, 35, 131, -1, 34, 131, 130, -1, 0, 35, 34, -1, 96, 130, 131, -1, 35, 36, 132, -1, 35, 132, 131, -1, 0, 36, 35, -1, 96, 131, 132, -1, 36, 37, 133, -1, 36, 133, 132, -1, 0, 37, 36, -1, 96, 132, 133, -1, 37, 38, 134, -1, 37, 134, 133, -1, 0, 38, 37, -1, 96, 133, 134, -1, 38, 39, 135, -1, 38, 135, 134, -1, 0, 39, 38, -1, 96, 134, 135, -1, 39, 40, 136, -1, 39, 136, 135, -1, 0, 40, 39, -1, 96, 135, 136, -1, 40, 41, 137, -1, 40, 137, 136, -1, 0, 41, 40, -1, 96, 136, 137, -1, 41, 42, 138, -1, 41, 138, 137, -1, 0, 42, 41, -1, 96, 137, 138, -1, 42, 43, 139, -1, 42, 139, 138, -1, 0, 43, 42, -1, 96, 138, 139, -1, 43, 44, 140, -1, 43, 140, 139, -1, 0, 44, 43, -1, 96, 139, 140, -1, 44, 45, 141, -1, 44, 141, 140, -1, 0, 45, 44, -1, 96, 140, 141, -1, 45, 46, 142, -1, 45, 142, 141, -1, 0, 46, 45, -1, 96, 141, 142, -1, 46, 47, 143, -1, 46, 143, 142, -1, 0, 47, 46, -1, 96, 142, 143, -1, 47, 48, 144, -1, 47, 144, 143, -1, 0, 48, 47, -1, 96, 143, 144, -1, 48, 49, 145, -1, 48, 145, 144, -1, 0, 49, 48, -1, 96, 144, 145, -1, 49, 50, 146, -1, 49, 146, 145, -1, 0, 50, 49, -1, 96, 145, 146, -1, 50, 51, 147, -1, 50, 147, 146, -1, 0, 51, 50, -1, 96, 146, 147, -1, 51, 52, 148, -1, 51, 148, 147, -1, 0, 52, 51, -1, 96, 147, 148, -1, 52, 53, 149, -1, 52, 149, 148, -1, 0, 53, 52, -1, 96, 148, 149, -1, 53, 54, 150, -1, 53, 150, 149, -1, 0, 54, 53, -1, 96, 149, 150, -1, 54, 55, 151, -1, 54, 151, 150, -1, 0, 55, 54, -1, 96, 150, 151, -1, 55, 56, 152, -1, 55, 152, 151, -1, 0, 56, 55, -1, 96, 151, 152, -1, 56, 57, 153, -1, 56, 153, 152, -1, 0, 57, 56, -1, 96, 152, 153, -1, 57, 58, 154, -1, 57, 154, 153, -1, 0, 58, 57, -1, 96, 153, 154, -1, 58, 59, 155, -1, 58, 155, 154, -1, 0, 59, 58, -1, 96, 154, 155, -1, 59, 60, 156, -1, 59, 156, 155, -1, 0, 60, 59, -1, 96, 155, 156, -1, 60, 61, 157, -1, 60, 157, 156, -1, 0, 61, 60, -1, 96, 156, 157, -1, 61, 62, 158, -1, 61, 158, 157, -1, 0, 62, 61, -1, 96, 157, 158, -1, 62, 63, 159, -1, 62, 159, 158, -1, 0, 63, 62, -1, 96, 158, 159, -1, 63, 64, 160, -1, 63, 160, 159, -1, 0, 64, 63, -1, 96, 159, 160, -1, 64, 65, 161, -1, 64, 161, 160, -1, 0, 65, 64, -1, 96, 160, 161, -1, 65, 66, 162, -1, 65, 162, 161, -1, 0, 66, 65, -1, 96, 161, 162, -1, 66, 67, 163, -1, 66, 163, 162, -1, 0, 67, 66, -1, 96, 162, 163, -1, 67, 68, 164, -1, 67, 164, 163, -1, 0, 68, 67, -1, 96, 163, 164, -1, 68, 69, 165, -1, 68, 165, 164, -1, 0, 69, 68, -1, 96, 164, 165, -1, 69, 70, 166, -1, 69, 166, 165, -1, 0, 70, 69, -1, 96, 165, 166, -1, 70, 71, 167, -1, 70, 167, 166, -1, 0, 71, 70, -1, 96, 166, 167, -1, 71, 72, 168, -1, 71, 168, 167, -1, 0, 72, 71, -1, 96, 167, 168, -1, 72, 73, 169, -1, 72, 169, 168, -1, 0, 73, 72, -1, 96, 168, 169, -1, 73, 74, 170, -1, 73, 170, 169, -1, 0, 74, 73, -1, 96, 169, 170, -1, 74, 75, 171, -1, 74, 171, 170, -1, 0, 75, 74, -1, 96, 170, 171, -1, 75, 76, 172, -1, 75, 172, 171, -1, 0, 76, 75, -1, 96, 171, 172, -1, 76, 77, 173, -1, 76, 173, 172, -1, 0, 77, 76, -1, 96, 172, 173, -1, 77, 78, 174, -1, 77, 174, 173, -1, 0, 78, 77, -1, 96, 173, 174, -1, 78, 79, 175, -1, 78, 175, 174, -1, 0, 79, 78, -1, 96, 174, 175, -1, 79, 80, 176, -1, 79, 176, 175, -1, 0, 80, 79, -1, 96, 175, 176, -1, 80, 81, 177, -1, 80, 177, 176, -1, 0, 81, 80, -1, 96, 176, 177, -1, 81, 82, 178, -1, 81, 178, 177, -1, 0, 82, 81, -1, 96, 177, 178, -1, 82, 83, 179, -1, 82, 179, 178, -1, 0, 83, 82, -1, 96, 178, 179, -1, 83, 84, 180, -1, 83, 180, 179, -1, 0, 84, 83, -1, 96, 179, 180, -1, 84, 85, 181, -1, 84, 181, 180, -1, 0, 85, 84, -1, 96, 180, 181, -1, 85, 86, 182, -1, 85, 182, 181, -1, 0, 86, 85, -1, 96, 181, 182, -1, 86, 87, 183, -1, 86, 183, 182, -1, 0, 87, 86, -1, 96, 182, 183, -1, 87, 88, 184, -1, 87, 184, 183, -1, 0, 88, 87, -1, 96, 183, 184, -1, 88, 89, 185, -1, 88, 185, 184, -1, 0, 89, 88, -1, 96, 184, 185, -1, 89, 90, 186, -1, 89, 186, 185, -1, 0, 90, 89, -1, 96, 185, 186, -1, 90, 91, 187, -1, 90, 187, 186, -1, 0, 91, 90, -1, 96, 186, 187, -1, 91, 92, 188, -1, 91, 188, 187, -1, 0, 92, 91, -1, 96, 187, 188, -1, 92, 93, 189, -1, 92, 189, 188, -1, 0, 93, 92, -1, 96, 188, 189, -1, 93, 94, 190, -1, 93, 190, 189, -1, 0, 94, 93, -1, 96, 189, 190, -1, 94, 95, 191, -1, 94, 191, 190, -1, 0, 95, 94, -1, 96, 190, 191, -1, 95, 0, 96, -1, 95, 96, 191, -1
+                        ]
+                      }
+                    }
+                    Shape {
+                      appearance PBRAppearance {
+                        baseColor 0.64 0.97 0.91
+                        roughness 1
+                        metalness 0
+                        emissiveColor 0.31 0.79 0.68
+                      }
+                      geometry IndexedFaceSet {
+                        coord Coordinate {
+                          point [
+                            49.05 -2.34738809 266.28438, 49.05 -2.34537858 266.253721, 49.05 -2.34136816 266.223259, 49.05 -2.335374 266.193124, 49.05 -2.32742177 266.163446, 49.05 -2.31754553 266.134351, 49.05 -2.30578756 266.105965, 49.05 -2.29219822 266.078409, 49.05 -2.2768357 266.0518, 49.05 -2.25976578 266.026253, 49.05 -2.24106156 266.001877, 49.05 -2.22080313 265.978777, 49.05 -2.19907724 265.957051, 49.05 -2.17597693 265.936793, 49.05 -2.15160112 265.918088, 49.05 -2.12605418 265.901018, 49.05 -2.09944551 265.885656, 49.05 -2.07188905 265.872067, 49.05 -2.04350281 265.860309, 49.05 -2.01440834 265.850432, 49.05 -1.98473023 265.84248, 49.05 -1.95459556 265.836486, 49.05 -0.0460217818 265.550759, 49.05 -0.0153625221 265.548749, 49.05 0.0153625221 265.548749, 49.05 0.0460217818 265.550759, 49.05 0.0764839691 265.554769, 49.05 0.10661864 265.560763, 49.05 0.136296754 265.568716, 49.05 0.165391224 265.578592, 49.05 0.193777464 265.59035, 49.05 0.221333918 265.603939, 49.05 0.247942587 265.619302, 49.05 0.273489528 265.636372, 49.05 0.297865345 265.655076, 49.05 0.320965656 265.675334, 49.05 0.342691543 265.69706, 49.05 0.362949973 265.72016, 49.05 0.381654194 265.744536, 49.05 0.398724114 265.770083, 49.05 0.414086637 265.796692, 49.05 0.427675976 265.824248, 49.05 0.439433942 265.852635, 49.05 0.449310183 265.881729, 49.05 0.45726241 265.911407, 49.05 0.463256569 265.941542, 49.05 0.467266992 265.972004, 49.05 0.469276506 266.002663, 49.05 0.469276506 266.033388, 49.05 0.467266992 266.064048, 49.05 0.463256569 266.09451, 49.05 0.45726241 266.124644, 49.05 0.449310183 266.154323, 49.05 0.439433942 266.183417, 49.05 0.427675976 266.211803, 49.05 0.414086637 266.23936, 49.05 0.398724114 266.265968, 49.05 0.381654194 266.291515, 49.05 0.362949973 266.315891, 49.05 0.342691543 266.338991, 49.05 0.320965656 266.360717, 49.05 0.297865345 266.380976, 49.05 0.273489528 266.39968, 49.05 0.247942587 266.41675, 49.05 0.221333918 266.432112, 49.05 0.193777464 266.445702, 49.05 0.165391224 266.45746, 49.05 0.136296754 266.467336, 49.05 0.10661864 266.475288, 49.05 0.0764839691 266.481282, 49.05 -1.83208981 266.767009, 49.05 -1.86274907 266.769019, 49.05 -1.89347411 266.769019, 49.05 -1.92413337 266.767009, 49.05 -1.95459556 266.762999, 49.05 -1.98473023 266.757005, 49.05 -2.01440834 266.749053, 49.05 -2.04350281 266.739176, 49.05 -2.07188905 266.727418, 49.05 -2.09944551 266.713829, 49.05 -2.12605418 266.698467, 49.05 -2.15160112 266.681397, 49.05 -2.17597693 266.662692, 49.05 -2.19907724 266.642434, 49.05 -2.22080313 266.620708, 49.05 -2.24106156 266.597608, 49.05 -2.25976578 266.573232, 49.05 -2.2768357 266.547685, 49.05 -2.29219822 266.521076, 49.05 -2.30578756 266.49352, 49.05 -2.31754553 266.465134, 49.05 -2.32742177 266.436039, 49.05 -2.335374 266.406361, 49.05 -2.34136816 266.376226, 49.05 -2.34537858 266.345764, 49.05 -2.34738809 266.315105, 49.15 -2.34738809 266.28438, 49.15 -2.34537858 266.253721, 49.15 -2.34136816 266.223259, 49.15 -2.335374 266.193124, 49.15 -2.32742177 266.163446, 49.15 -2.31754553 266.134351, 49.15 -2.30578756 266.105965, 49.15 -2.29219822 266.078409, 49.15 -2.2768357 266.0518, 49.15 -2.25976578 266.026253, 49.15 -2.24106156 266.001877, 49.15 -2.22080313 265.978777, 49.15 -2.19907724 265.957051, 49.15 -2.17597693 265.936793, 49.15 -2.15160112 265.918088, 49.15 -2.12605418 265.901018, 49.15 -2.09944551 265.885656, 49.15 -2.07188905 265.872067, 49.15 -2.04350281 265.860309, 49.15 -2.01440834 265.850432, 49.15 -1.98473023 265.84248, 49.15 -1.95459556 265.836486, 49.15 -0.0460217818 265.550759, 49.15 -0.0153625221 265.548749, 49.15 0.0153625221 265.548749, 49.15 0.0460217818 265.550759, 49.15 0.0764839691 265.554769, 49.15 0.10661864 265.560763, 49.15 0.136296754 265.568716, 49.15 0.165391224 265.578592, 49.15 0.193777464 265.59035, 49.15 0.221333918 265.603939, 49.15 0.247942587 265.619302, 49.15 0.273489528 265.636372, 49.15 0.297865345 265.655076, 49.15 0.320965656 265.675334, 49.15 0.342691543 265.69706, 49.15 0.362949973 265.72016, 49.15 0.381654194 265.744536, 49.15 0.398724114 265.770083, 49.15 0.414086637 265.796692, 49.15 0.427675976 265.824248, 49.15 0.439433942 265.852635, 49.15 0.449310183 265.881729, 49.15 0.45726241 265.911407, 49.15 0.463256569 265.941542, 49.15 0.467266992 265.972004, 49.15 0.469276506 266.002663, 49.15 0.469276506 266.033388, 49.15 0.467266992 266.064048, 49.15 0.463256569 266.09451, 49.15 0.45726241 266.124644, 49.15 0.449310183 266.154323, 49.15 0.439433942 266.183417, 49.15 0.427675976 266.211803, 49.15 0.414086637 266.23936, 49.15 0.398724114 266.265968, 49.15 0.381654194 266.291515, 49.15 0.362949973 266.315891, 49.15 0.342691543 266.338991, 49.15 0.320965656 266.360717, 49.15 0.297865345 266.380976, 49.15 0.273489528 266.39968, 49.15 0.247942587 266.41675, 49.15 0.221333918 266.432112, 49.15 0.193777464 266.445702, 49.15 0.165391224 266.45746, 49.15 0.136296754 266.467336, 49.15 0.10661864 266.475288, 49.15 0.0764839691 266.481282, 49.15 -1.83208981 266.767009, 49.15 -1.86274907 266.769019, 49.15 -1.89347411 266.769019, 49.15 -1.92413337 266.767009, 49.15 -1.95459556 266.762999, 49.15 -1.98473023 266.757005, 49.15 -2.01440834 266.749053, 49.15 -2.04350281 266.739176, 49.15 -2.07188905 266.727418, 49.15 -2.09944551 266.713829, 49.15 -2.12605418 266.698467, 49.15 -2.15160112 266.681397, 49.15 -2.17597693 266.662692, 49.15 -2.19907724 266.642434, 49.15 -2.22080313 266.620708, 49.15 -2.24106156 266.597608, 49.15 -2.25976578 266.573232, 49.15 -2.2768357 266.547685, 49.15 -2.29219822 266.521076, 49.15 -2.30578756 266.49352, 49.15 -2.31754553 266.465134, 49.15 -2.32742177 266.436039, 49.15 -2.335374 266.406361, 49.15 -2.34136816 266.376226, 49.15 -2.34537858 266.345764, 49.15 -2.34738809 266.315105
+                          ]
+                        }
+                        coordIndex [
+                          0, 1, 97, -1, 0, 97, 96, -1, 1, 2, 98, -1, 1, 98, 97, -1, 0, 2, 1, -1, 96, 97, 98, -1, 2, 3, 99, -1, 2, 99, 98, -1, 0, 3, 2, -1, 96, 98, 99, -1, 3, 4, 100, -1, 3, 100, 99, -1, 0, 4, 3, -1, 96, 99, 100, -1, 4, 5, 101, -1, 4, 101, 100, -1, 0, 5, 4, -1, 96, 100, 101, -1, 5, 6, 102, -1, 5, 102, 101, -1, 0, 6, 5, -1, 96, 101, 102, -1, 6, 7, 103, -1, 6, 103, 102, -1, 0, 7, 6, -1, 96, 102, 103, -1, 7, 8, 104, -1, 7, 104, 103, -1, 0, 8, 7, -1, 96, 103, 104, -1, 8, 9, 105, -1, 8, 105, 104, -1, 0, 9, 8, -1, 96, 104, 105, -1, 9, 10, 106, -1, 9, 106, 105, -1, 0, 10, 9, -1, 96, 105, 106, -1, 10, 11, 107, -1, 10, 107, 106, -1, 0, 11, 10, -1, 96, 106, 107, -1, 11, 12, 108, -1, 11, 108, 107, -1, 0, 12, 11, -1, 96, 107, 108, -1, 12, 13, 109, -1, 12, 109, 108, -1, 0, 13, 12, -1, 96, 108, 109, -1, 13, 14, 110, -1, 13, 110, 109, -1, 0, 14, 13, -1, 96, 109, 110, -1, 14, 15, 111, -1, 14, 111, 110, -1, 0, 15, 14, -1, 96, 110, 111, -1, 15, 16, 112, -1, 15, 112, 111, -1, 0, 16, 15, -1, 96, 111, 112, -1, 16, 17, 113, -1, 16, 113, 112, -1, 0, 17, 16, -1, 96, 112, 113, -1, 17, 18, 114, -1, 17, 114, 113, -1, 0, 18, 17, -1, 96, 113, 114, -1, 18, 19, 115, -1, 18, 115, 114, -1, 0, 19, 18, -1, 96, 114, 115, -1, 19, 20, 116, -1, 19, 116, 115, -1, 0, 20, 19, -1, 96, 115, 116, -1, 20, 21, 117, -1, 20, 117, 116, -1, 0, 21, 20, -1, 96, 116, 117, -1, 21, 22, 118, -1, 21, 118, 117, -1, 0, 22, 21, -1, 96, 117, 118, -1, 22, 23, 119, -1, 22, 119, 118, -1, 0, 23, 22, -1, 96, 118, 119, -1, 23, 24, 120, -1, 23, 120, 119, -1, 0, 24, 23, -1, 96, 119, 120, -1, 24, 25, 121, -1, 24, 121, 120, -1, 0, 25, 24, -1, 96, 120, 121, -1, 25, 26, 122, -1, 25, 122, 121, -1, 0, 26, 25, -1, 96, 121, 122, -1, 26, 27, 123, -1, 26, 123, 122, -1, 0, 27, 26, -1, 96, 122, 123, -1, 27, 28, 124, -1, 27, 124, 123, -1, 0, 28, 27, -1, 96, 123, 124, -1, 28, 29, 125, -1, 28, 125, 124, -1, 0, 29, 28, -1, 96, 124, 125, -1, 29, 30, 126, -1, 29, 126, 125, -1, 0, 30, 29, -1, 96, 125, 126, -1, 30, 31, 127, -1, 30, 127, 126, -1, 0, 31, 30, -1, 96, 126, 127, -1, 31, 32, 128, -1, 31, 128, 127, -1, 0, 32, 31, -1, 96, 127, 128, -1, 32, 33, 129, -1, 32, 129, 128, -1, 0, 33, 32, -1, 96, 128, 129, -1, 33, 34, 130, -1, 33, 130, 129, -1, 0, 34, 33, -1, 96, 129, 130, -1, 34, 35, 131, -1, 34, 131, 130, -1, 0, 35, 34, -1, 96, 130, 131, -1, 35, 36, 132, -1, 35, 132, 131, -1, 0, 36, 35, -1, 96, 131, 132, -1, 36, 37, 133, -1, 36, 133, 132, -1, 0, 37, 36, -1, 96, 132, 133, -1, 37, 38, 134, -1, 37, 134, 133, -1, 0, 38, 37, -1, 96, 133, 134, -1, 38, 39, 135, -1, 38, 135, 134, -1, 0, 39, 38, -1, 96, 134, 135, -1, 39, 40, 136, -1, 39, 136, 135, -1, 0, 40, 39, -1, 96, 135, 136, -1, 40, 41, 137, -1, 40, 137, 136, -1, 0, 41, 40, -1, 96, 136, 137, -1, 41, 42, 138, -1, 41, 138, 137, -1, 0, 42, 41, -1, 96, 137, 138, -1, 42, 43, 139, -1, 42, 139, 138, -1, 0, 43, 42, -1, 96, 138, 139, -1, 43, 44, 140, -1, 43, 140, 139, -1, 0, 44, 43, -1, 96, 139, 140, -1, 44, 45, 141, -1, 44, 141, 140, -1, 0, 45, 44, -1, 96, 140, 141, -1, 45, 46, 142, -1, 45, 142, 141, -1, 0, 46, 45, -1, 96, 141, 142, -1, 46, 47, 143, -1, 46, 143, 142, -1, 0, 47, 46, -1, 96, 142, 143, -1, 47, 48, 144, -1, 47, 144, 143, -1, 0, 48, 47, -1, 96, 143, 144, -1, 48, 49, 145, -1, 48, 145, 144, -1, 0, 49, 48, -1, 96, 144, 145, -1, 49, 50, 146, -1, 49, 146, 145, -1, 0, 50, 49, -1, 96, 145, 146, -1, 50, 51, 147, -1, 50, 147, 146, -1, 0, 51, 50, -1, 96, 146, 147, -1, 51, 52, 148, -1, 51, 148, 147, -1, 0, 52, 51, -1, 96, 147, 148, -1, 52, 53, 149, -1, 52, 149, 148, -1, 0, 53, 52, -1, 96, 148, 149, -1, 53, 54, 150, -1, 53, 150, 149, -1, 0, 54, 53, -1, 96, 149, 150, -1, 54, 55, 151, -1, 54, 151, 150, -1, 0, 55, 54, -1, 96, 150, 151, -1, 55, 56, 152, -1, 55, 152, 151, -1, 0, 56, 55, -1, 96, 151, 152, -1, 56, 57, 153, -1, 56, 153, 152, -1, 0, 57, 56, -1, 96, 152, 153, -1, 57, 58, 154, -1, 57, 154, 153, -1, 0, 58, 57, -1, 96, 153, 154, -1, 58, 59, 155, -1, 58, 155, 154, -1, 0, 59, 58, -1, 96, 154, 155, -1, 59, 60, 156, -1, 59, 156, 155, -1, 0, 60, 59, -1, 96, 155, 156, -1, 60, 61, 157, -1, 60, 157, 156, -1, 0, 61, 60, -1, 96, 156, 157, -1, 61, 62, 158, -1, 61, 158, 157, -1, 0, 62, 61, -1, 96, 157, 158, -1, 62, 63, 159, -1, 62, 159, 158, -1, 0, 63, 62, -1, 96, 158, 159, -1, 63, 64, 160, -1, 63, 160, 159, -1, 0, 64, 63, -1, 96, 159, 160, -1, 64, 65, 161, -1, 64, 161, 160, -1, 0, 65, 64, -1, 96, 160, 161, -1, 65, 66, 162, -1, 65, 162, 161, -1, 0, 66, 65, -1, 96, 161, 162, -1, 66, 67, 163, -1, 66, 163, 162, -1, 0, 67, 66, -1, 96, 162, 163, -1, 67, 68, 164, -1, 67, 164, 163, -1, 0, 68, 67, -1, 96, 163, 164, -1, 68, 69, 165, -1, 68, 165, 164, -1, 0, 69, 68, -1, 96, 164, 165, -1, 69, 70, 166, -1, 69, 166, 165, -1, 0, 70, 69, -1, 96, 165, 166, -1, 70, 71, 167, -1, 70, 167, 166, -1, 0, 71, 70, -1, 96, 166, 167, -1, 71, 72, 168, -1, 71, 168, 167, -1, 0, 72, 71, -1, 96, 167, 168, -1, 72, 73, 169, -1, 72, 169, 168, -1, 0, 73, 72, -1, 96, 168, 169, -1, 73, 74, 170, -1, 73, 170, 169, -1, 0, 74, 73, -1, 96, 169, 170, -1, 74, 75, 171, -1, 74, 171, 170, -1, 0, 75, 74, -1, 96, 170, 171, -1, 75, 76, 172, -1, 75, 172, 171, -1, 0, 76, 75, -1, 96, 171, 172, -1, 76, 77, 173, -1, 76, 173, 172, -1, 0, 77, 76, -1, 96, 172, 173, -1, 77, 78, 174, -1, 77, 174, 173, -1, 0, 78, 77, -1, 96, 173, 174, -1, 78, 79, 175, -1, 78, 175, 174, -1, 0, 79, 78, -1, 96, 174, 175, -1, 79, 80, 176, -1, 79, 176, 175, -1, 0, 80, 79, -1, 96, 175, 176, -1, 80, 81, 177, -1, 80, 177, 176, -1, 0, 81, 80, -1, 96, 176, 177, -1, 81, 82, 178, -1, 81, 178, 177, -1, 0, 82, 81, -1, 96, 177, 178, -1, 82, 83, 179, -1, 82, 179, 178, -1, 0, 83, 82, -1, 96, 178, 179, -1, 83, 84, 180, -1, 83, 180, 179, -1, 0, 84, 83, -1, 96, 179, 180, -1, 84, 85, 181, -1, 84, 181, 180, -1, 0, 85, 84, -1, 96, 180, 181, -1, 85, 86, 182, -1, 85, 182, 181, -1, 0, 86, 85, -1, 96, 181, 182, -1, 86, 87, 183, -1, 86, 183, 182, -1, 0, 87, 86, -1, 96, 182, 183, -1, 87, 88, 184, -1, 87, 184, 183, -1, 0, 88, 87, -1, 96, 183, 184, -1, 88, 89, 185, -1, 88, 185, 184, -1, 0, 89, 88, -1, 96, 184, 185, -1, 89, 90, 186, -1, 89, 186, 185, -1, 0, 90, 89, -1, 96, 185, 186, -1, 90, 91, 187, -1, 90, 187, 186, -1, 0, 91, 90, -1, 96, 186, 187, -1, 91, 92, 188, -1, 91, 188, 187, -1, 0, 92, 91, -1, 96, 187, 188, -1, 92, 93, 189, -1, 92, 189, 188, -1, 0, 93, 92, -1, 96, 188, 189, -1, 93, 94, 190, -1, 93, 190, 189, -1, 0, 94, 93, -1, 96, 189, 190, -1, 94, 95, 191, -1, 94, 191, 190, -1, 0, 95, 94, -1, 96, 190, 191, -1, 95, 0, 96, -1, 95, 96, 191, -1
+                        ]
+                      }
+                    }
+                    Shape {
+                      appearance PBRAppearance {
+                        baseColor 0.64 0.97 0.91
+                        roughness 1
+                        metalness 0
+                        emissiveColor 0.31 0.79 0.68
+                      }
+                      geometry IndexedFaceSet {
+                        coord Coordinate {
+                          point [
+                            49.05 -3.75597178 267.035625, 49.05 -3.75396227 267.004965, 49.05 -3.74995185 266.974503, 49.05 -3.74395769 266.944368, 49.05 -3.73600546 266.91469, 49.05 -3.72612922 266.885596, 49.05 -3.71437126 266.85721, 49.05 -3.70078192 266.829653, 49.05 -3.68541939 266.803045, 49.05 -3.66834947 266.777498, 49.05 -3.64964525 266.753122, 49.05 -3.62938682 266.730021, 49.05 -3.60766093 266.708296, 49.05 -3.58456062 266.688037, 49.05 -3.56018481 266.669333, 49.05 -3.53463787 266.652263, 49.05 -3.5080292 266.6369, 49.05 -2.07188905 265.872067, 49.05 -2.04350281 265.860309, 49.05 -2.01440834 265.850432, 49.05 -1.98473023 265.84248, 49.05 -1.95459556 265.836486, 49.05 -1.92413337 265.832475, 49.05 -1.89347411 265.830466, 49.05 -1.86274907 265.830466, 49.05 -1.83208981 265.832475, 49.05 -1.80162762 265.836486, 49.05 -1.77149295 265.84248, 49.05 -1.74181483 265.850432, 49.05 -1.71272036 265.860309, 49.05 -1.68433412 265.872067, 49.05 -1.65677767 265.885656, 49.05 -1.630169 265.901018, 49.05 -1.60462206 265.918088, 49.05 -1.58024624 265.936793, 49.05 -1.55714593 265.957051, 49.05 -1.53542004 265.978777, 49.05 -1.51516162 266.001877, 49.05 -1.49645739 266.026253, 49.05 -1.47938747 266.0518, 49.05 -1.46402495 266.078409, 49.05 -1.45043561 266.105965, 49.05 -1.43867765 266.134351, 49.05 -1.4288014 266.163446, 49.05 -1.42084918 266.193124, 49.05 -1.41485502 266.223259, 49.05 -1.4108446 266.253721, 49.05 -1.40883508 266.28438, 49.05 -1.40883508 266.315105, 49.05 -1.4108446 266.345764, 49.05 -1.41485502 266.376226, 49.05 -1.42084918 266.406361, 49.05 -1.4288014 266.436039, 49.05 -1.43867765 266.465134, 49.05 -1.45043561 266.49352, 49.05 -1.46402495 266.521076, 49.05 -1.47938747 266.547685, 49.05 -1.49645739 266.573232, 49.05 -1.51516162 266.597608, 49.05 -1.53542004 266.620708, 49.05 -1.55714593 266.642434, 49.05 -1.58024624 266.662692, 49.05 -1.60462206 266.681397, 49.05 -1.630169 266.698467, 49.05 -1.65677767 266.713829, 49.05 -3.09291782 267.478663, 49.05 -3.12130405 267.490421, 49.05 -3.15039852 267.500297, 49.05 -3.18007664 267.50825, 49.05 -3.21021131 267.514244, 49.05 -3.2406735 267.518254, 49.05 -3.27133276 267.520264, 49.05 -3.3020578 267.520264, 49.05 -3.33271706 267.518254, 49.05 -3.36317925 267.514244, 49.05 -3.39331392 267.50825, 49.05 -3.42299203 267.500297, 49.05 -3.4520865 267.490421, 49.05 -3.48047274 267.478663, 49.05 -3.5080292 267.465074, 49.05 -3.53463787 267.449711, 49.05 -3.56018481 267.432641, 49.05 -3.58456062 267.413937, 49.05 -3.60766093 267.393679, 49.05 -3.62938682 267.371953, 49.05 -3.64964525 267.348852, 49.05 -3.66834947 267.324477, 49.05 -3.68541939 267.29893, 49.05 -3.70078192 267.272321, 49.05 -3.71437126 267.244765, 49.05 -3.72612922 267.216378, 49.05 -3.73600546 267.187284, 49.05 -3.74395769 267.157606, 49.05 -3.74995185 267.127471, 49.05 -3.75396227 267.097009, 49.05 -3.75597178 267.06635, 49.15 -3.75597178 267.035625, 49.15 -3.75396227 267.004965, 49.15 -3.74995185 266.974503, 49.15 -3.74395769 266.944368, 49.15 -3.73600546 266.91469, 49.15 -3.72612922 266.885596, 49.15 -3.71437126 266.85721, 49.15 -3.70078192 266.829653, 49.15 -3.68541939 266.803045, 49.15 -3.66834947 266.777498, 49.15 -3.64964525 266.753122, 49.15 -3.62938682 266.730021, 49.15 -3.60766093 266.708296, 49.15 -3.58456062 266.688037, 49.15 -3.56018481 266.669333, 49.15 -3.53463787 266.652263, 49.15 -3.5080292 266.6369, 49.15 -2.07188905 265.872067, 49.15 -2.04350281 265.860309, 49.15 -2.01440834 265.850432, 49.15 -1.98473023 265.84248, 49.15 -1.95459556 265.836486, 49.15 -1.92413337 265.832475, 49.15 -1.89347411 265.830466, 49.15 -1.86274907 265.830466, 49.15 -1.83208981 265.832475, 49.15 -1.80162762 265.836486, 49.15 -1.77149295 265.84248, 49.15 -1.74181483 265.850432, 49.15 -1.71272036 265.860309, 49.15 -1.68433412 265.872067, 49.15 -1.65677767 265.885656, 49.15 -1.630169 265.901018, 49.15 -1.60462206 265.918088, 49.15 -1.58024624 265.936793, 49.15 -1.55714593 265.957051, 49.15 -1.53542004 265.978777, 49.15 -1.51516162 266.001877, 49.15 -1.49645739 266.026253, 49.15 -1.47938747 266.0518, 49.15 -1.46402495 266.078409, 49.15 -1.45043561 266.105965, 49.15 -1.43867765 266.134351, 49.15 -1.4288014 266.163446, 49.15 -1.42084918 266.193124, 49.15 -1.41485502 266.223259, 49.15 -1.4108446 266.253721, 49.15 -1.40883508 266.28438, 49.15 -1.40883508 266.315105, 49.15 -1.4108446 266.345764, 49.15 -1.41485502 266.376226, 49.15 -1.42084918 266.406361, 49.15 -1.4288014 266.436039, 49.15 -1.43867765 266.465134, 49.15 -1.45043561 266.49352, 49.15 -1.46402495 266.521076, 49.15 -1.47938747 266.547685, 49.15 -1.49645739 266.573232, 49.15 -1.51516162 266.597608, 49.15 -1.53542004 266.620708, 49.15 -1.55714593 266.642434, 49.15 -1.58024624 266.662692, 49.15 -1.60462206 266.681397, 49.15 -1.630169 266.698467, 49.15 -1.65677767 266.713829, 49.15 -3.09291782 267.478663, 49.15 -3.12130405 267.490421, 49.15 -3.15039852 267.500297, 49.15 -3.18007664 267.50825, 49.15 -3.21021131 267.514244, 49.15 -3.2406735 267.518254, 49.15 -3.27133276 267.520264, 49.15 -3.3020578 267.520264, 49.15 -3.33271706 267.518254, 49.15 -3.36317925 267.514244, 49.15 -3.39331392 267.50825, 49.15 -3.42299203 267.500297, 49.15 -3.4520865 267.490421, 49.15 -3.48047274 267.478663, 49.15 -3.5080292 267.465074, 49.15 -3.53463787 267.449711, 49.15 -3.56018481 267.432641, 49.15 -3.58456062 267.413937, 49.15 -3.60766093 267.393679, 49.15 -3.62938682 267.371953, 49.15 -3.64964525 267.348852, 49.15 -3.66834947 267.324477, 49.15 -3.68541939 267.29893, 49.15 -3.70078192 267.272321, 49.15 -3.71437126 267.244765, 49.15 -3.72612922 267.216378, 49.15 -3.73600546 267.187284, 49.15 -3.74395769 267.157606, 49.15 -3.74995185 267.127471, 49.15 -3.75396227 267.097009, 49.15 -3.75597178 267.06635
+                          ]
+                        }
+                        coordIndex [
+                          0, 1, 97, -1, 0, 97, 96, -1, 1, 2, 98, -1, 1, 98, 97, -1, 0, 2, 1, -1, 96, 97, 98, -1, 2, 3, 99, -1, 2, 99, 98, -1, 0, 3, 2, -1, 96, 98, 99, -1, 3, 4, 100, -1, 3, 100, 99, -1, 0, 4, 3, -1, 96, 99, 100, -1, 4, 5, 101, -1, 4, 101, 100, -1, 0, 5, 4, -1, 96, 100, 101, -1, 5, 6, 102, -1, 5, 102, 101, -1, 0, 6, 5, -1, 96, 101, 102, -1, 6, 7, 103, -1, 6, 103, 102, -1, 0, 7, 6, -1, 96, 102, 103, -1, 7, 8, 104, -1, 7, 104, 103, -1, 0, 8, 7, -1, 96, 103, 104, -1, 8, 9, 105, -1, 8, 105, 104, -1, 0, 9, 8, -1, 96, 104, 105, -1, 9, 10, 106, -1, 9, 106, 105, -1, 0, 10, 9, -1, 96, 105, 106, -1, 10, 11, 107, -1, 10, 107, 106, -1, 0, 11, 10, -1, 96, 106, 107, -1, 11, 12, 108, -1, 11, 108, 107, -1, 0, 12, 11, -1, 96, 107, 108, -1, 12, 13, 109, -1, 12, 109, 108, -1, 0, 13, 12, -1, 96, 108, 109, -1, 13, 14, 110, -1, 13, 110, 109, -1, 0, 14, 13, -1, 96, 109, 110, -1, 14, 15, 111, -1, 14, 111, 110, -1, 0, 15, 14, -1, 96, 110, 111, -1, 15, 16, 112, -1, 15, 112, 111, -1, 0, 16, 15, -1, 96, 111, 112, -1, 16, 17, 113, -1, 16, 113, 112, -1, 0, 17, 16, -1, 96, 112, 113, -1, 17, 18, 114, -1, 17, 114, 113, -1, 0, 18, 17, -1, 96, 113, 114, -1, 18, 19, 115, -1, 18, 115, 114, -1, 0, 19, 18, -1, 96, 114, 115, -1, 19, 20, 116, -1, 19, 116, 115, -1, 0, 20, 19, -1, 96, 115, 116, -1, 20, 21, 117, -1, 20, 117, 116, -1, 0, 21, 20, -1, 96, 116, 117, -1, 21, 22, 118, -1, 21, 118, 117, -1, 0, 22, 21, -1, 96, 117, 118, -1, 22, 23, 119, -1, 22, 119, 118, -1, 0, 23, 22, -1, 96, 118, 119, -1, 23, 24, 120, -1, 23, 120, 119, -1, 0, 24, 23, -1, 96, 119, 120, -1, 24, 25, 121, -1, 24, 121, 120, -1, 0, 25, 24, -1, 96, 120, 121, -1, 25, 26, 122, -1, 25, 122, 121, -1, 0, 26, 25, -1, 96, 121, 122, -1, 26, 27, 123, -1, 26, 123, 122, -1, 0, 27, 26, -1, 96, 122, 123, -1, 27, 28, 124, -1, 27, 124, 123, -1, 0, 28, 27, -1, 96, 123, 124, -1, 28, 29, 125, -1, 28, 125, 124, -1, 0, 29, 28, -1, 96, 124, 125, -1, 29, 30, 126, -1, 29, 126, 125, -1, 0, 30, 29, -1, 96, 125, 126, -1, 30, 31, 127, -1, 30, 127, 126, -1, 0, 31, 30, -1, 96, 126, 127, -1, 31, 32, 128, -1, 31, 128, 127, -1, 0, 32, 31, -1, 96, 127, 128, -1, 32, 33, 129, -1, 32, 129, 128, -1, 0, 33, 32, -1, 96, 128, 129, -1, 33, 34, 130, -1, 33, 130, 129, -1, 0, 34, 33, -1, 96, 129, 130, -1, 34, 35, 131, -1, 34, 131, 130, -1, 0, 35, 34, -1, 96, 130, 131, -1, 35, 36, 132, -1, 35, 132, 131, -1, 0, 36, 35, -1, 96, 131, 132, -1, 36, 37, 133, -1, 36, 133, 132, -1, 0, 37, 36, -1, 96, 132, 133, -1, 37, 38, 134, -1, 37, 134, 133, -1, 0, 38, 37, -1, 96, 133, 134, -1, 38, 39, 135, -1, 38, 135, 134, -1, 0, 39, 38, -1, 96, 134, 135, -1, 39, 40, 136, -1, 39, 136, 135, -1, 0, 40, 39, -1, 96, 135, 136, -1, 40, 41, 137, -1, 40, 137, 136, -1, 0, 41, 40, -1, 96, 136, 137, -1, 41, 42, 138, -1, 41, 138, 137, -1, 0, 42, 41, -1, 96, 137, 138, -1, 42, 43, 139, -1, 42, 139, 138, -1, 0, 43, 42, -1, 96, 138, 139, -1, 43, 44, 140, -1, 43, 140, 139, -1, 0, 44, 43, -1, 96, 139, 140, -1, 44, 45, 141, -1, 44, 141, 140, -1, 0, 45, 44, -1, 96, 140, 141, -1, 45, 46, 142, -1, 45, 142, 141, -1, 0, 46, 45, -1, 96, 141, 142, -1, 46, 47, 143, -1, 46, 143, 142, -1, 0, 47, 46, -1, 96, 142, 143, -1, 47, 48, 144, -1, 47, 144, 143, -1, 0, 48, 47, -1, 96, 143, 144, -1, 48, 49, 145, -1, 48, 145, 144, -1, 0, 49, 48, -1, 96, 144, 145, -1, 49, 50, 146, -1, 49, 146, 145, -1, 0, 50, 49, -1, 96, 145, 146, -1, 50, 51, 147, -1, 50, 147, 146, -1, 0, 51, 50, -1, 96, 146, 147, -1, 51, 52, 148, -1, 51, 148, 147, -1, 0, 52, 51, -1, 96, 147, 148, -1, 52, 53, 149, -1, 52, 149, 148, -1, 0, 53, 52, -1, 96, 148, 149, -1, 53, 54, 150, -1, 53, 150, 149, -1, 0, 54, 53, -1, 96, 149, 150, -1, 54, 55, 151, -1, 54, 151, 150, -1, 0, 55, 54, -1, 96, 150, 151, -1, 55, 56, 152, -1, 55, 152, 151, -1, 0, 56, 55, -1, 96, 151, 152, -1, 56, 57, 153, -1, 56, 153, 152, -1, 0, 57, 56, -1, 96, 152, 153, -1, 57, 58, 154, -1, 57, 154, 153, -1, 0, 58, 57, -1, 96, 153, 154, -1, 58, 59, 155, -1, 58, 155, 154, -1, 0, 59, 58, -1, 96, 154, 155, -1, 59, 60, 156, -1, 59, 156, 155, -1, 0, 60, 59, -1, 96, 155, 156, -1, 60, 61, 157, -1, 60, 157, 156, -1, 0, 61, 60, -1, 96, 156, 157, -1, 61, 62, 158, -1, 61, 158, 157, -1, 0, 62, 61, -1, 96, 157, 158, -1, 62, 63, 159, -1, 62, 159, 158, -1, 0, 63, 62, -1, 96, 158, 159, -1, 63, 64, 160, -1, 63, 160, 159, -1, 0, 64, 63, -1, 96, 159, 160, -1, 64, 65, 161, -1, 64, 161, 160, -1, 0, 65, 64, -1, 96, 160, 161, -1, 65, 66, 162, -1, 65, 162, 161, -1, 0, 66, 65, -1, 96, 161, 162, -1, 66, 67, 163, -1, 66, 163, 162, -1, 0, 67, 66, -1, 96, 162, 163, -1, 67, 68, 164, -1, 67, 164, 163, -1, 0, 68, 67, -1, 96, 163, 164, -1, 68, 69, 165, -1, 68, 165, 164, -1, 0, 69, 68, -1, 96, 164, 165, -1, 69, 70, 166, -1, 69, 166, 165, -1, 0, 70, 69, -1, 96, 165, 166, -1, 70, 71, 167, -1, 70, 167, 166, -1, 0, 71, 70, -1, 96, 166, 167, -1, 71, 72, 168, -1, 71, 168, 167, -1, 0, 72, 71, -1, 96, 167, 168, -1, 72, 73, 169, -1, 72, 169, 168, -1, 0, 73, 72, -1, 96, 168, 169, -1, 73, 74, 170, -1, 73, 170, 169, -1, 0, 74, 73, -1, 96, 169, 170, -1, 74, 75, 171, -1, 74, 171, 170, -1, 0, 75, 74, -1, 96, 170, 171, -1, 75, 76, 172, -1, 75, 172, 171, -1, 0, 76, 75, -1, 96, 171, 172, -1, 76, 77, 173, -1, 76, 173, 172, -1, 0, 77, 76, -1, 96, 172, 173, -1, 77, 78, 174, -1, 77, 174, 173, -1, 0, 78, 77, -1, 96, 173, 174, -1, 78, 79, 175, -1, 78, 175, 174, -1, 0, 79, 78, -1, 96, 174, 175, -1, 79, 80, 176, -1, 79, 176, 175, -1, 0, 80, 79, -1, 96, 175, 176, -1, 80, 81, 177, -1, 80, 177, 176, -1, 0, 81, 80, -1, 96, 176, 177, -1, 81, 82, 178, -1, 81, 178, 177, -1, 0, 82, 81, -1, 96, 177, 178, -1, 82, 83, 179, -1, 82, 179, 178, -1, 0, 83, 82, -1, 96, 178, 179, -1, 83, 84, 180, -1, 83, 180, 179, -1, 0, 84, 83, -1, 96, 179, 180, -1, 84, 85, 181, -1, 84, 181, 180, -1, 0, 85, 84, -1, 96, 180, 181, -1, 85, 86, 182, -1, 85, 182, 181, -1, 0, 86, 85, -1, 96, 181, 182, -1, 86, 87, 183, -1, 86, 183, 182, -1, 0, 87, 86, -1, 96, 182, 183, -1, 87, 88, 184, -1, 87, 184, 183, -1, 0, 88, 87, -1, 96, 183, 184, -1, 88, 89, 185, -1, 88, 185, 184, -1, 0, 89, 88, -1, 96, 184, 185, -1, 89, 90, 186, -1, 89, 186, 185, -1, 0, 90, 89, -1, 96, 185, 186, -1, 90, 91, 187, -1, 90, 187, 186, -1, 0, 91, 90, -1, 96, 186, 187, -1, 91, 92, 188, -1, 91, 188, 187, -1, 0, 92, 91, -1, 96, 187, 188, -1, 92, 93, 189, -1, 92, 189, 188, -1, 0, 93, 92, -1, 96, 188, 189, -1, 93, 94, 190, -1, 93, 190, 189, -1, 0, 94, 93, -1, 96, 189, 190, -1, 94, 95, 191, -1, 94, 191, 190, -1, 0, 95, 94, -1, 96, 190, 191, -1, 95, 0, 96, -1, 95, 96, 191, -1
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+              name "pitch"
+              boundingObject Sphere {
+                radius 0.053
+              }
+              physics Physics {
+                density -1
+                mass 0.18453618771411243
+                centerOfMass [
+                  0.00491833067 0.00351427261 0.00347992598
+                ]
+                inertiaMatrix [
+                  0.00035683998 0.00031789331 0.000442752941
+                  7.52785934e-06 2.74970186e-06 2.12184677e-06
+                ]
+              }
+            }
+          }
+        ]
+        name "yaw"
+        boundingObject Cylinder {
+          height 0.01
+          radius 0.018
+        }
+        physics Physics {
+          density -1
+          mass 0.015267808920753472
+          centerOfMass [
+            0.00182160514 9.33149845e-11 0.0233573512
+          ]
+          inertiaMatrix [
+            7.72810958e-06 6.97869327e-06 2.53628493e-06
+            7.27762757e-09 3.17759195e-07 4.13995217e-14
+          ]
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 -1 0
+        anchor 0 0.066 -0.012
+        minStop -0.24434609527920614
+        maxStop 0.24434609527920614
+        dampingConstant 0.012
+      }
+      device [
+        RotationalMotor {
+          name "left_hip"
+          acceleration 15
+          maxVelocity 4
+          minPosition -0.24434609527920614
+          maxPosition 0.24434609527920614
+          maxTorque 0.17
+        }
+        PositionSensor {
+          name "left_hip_angle"
+        }
+      ]
+      endPoint Solid {
+        translation 0 0.066 -0.012
+        children [
+          Transform {
+            translation 0 -0.066 -0.102
+            scale 0.001 0.001 0.001
+            children [
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.3 0.42 0.5
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/left_ankle_door.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.3 0.42 0.5
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/left_calf.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+          HingeJoint {
+            jointParameters HingeJointParameters {
+              anchor 0 0 -0.066
+              minStop -0.3141592653589793
+              maxStop 0.3141592653589793
+              dampingConstant 0.012
+            }
+            device [
+              RotationalMotor {
+                name "left_ankle"
+                acceleration 15
+                maxVelocity 4
+                minPosition -0.3141592653589793
+                maxPosition 0.3141592653589793
+                maxTorque 0.17
+              }
+              PositionSensor {
+                name "left_ankle_angle"
+              }
+            ]
+            endPoint Solid {
+              translation 0 0 -0.066
+              children [
+                Transform {
+                  translation 0 -0.066 -0.036
+                  scale 0.001 0.001 0.001
+                  children [
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.11 0.16 0.19
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/left_sole.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.92 0.94 0.94
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/left_shoe.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation -24 66 36
+                      rotation 0 1 0 1.5707963
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.34 0.45 0.49
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Cylinder {
+                            height 5
+                            radius 2.7
+                            subdivision 64
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation -16.8 66 36
+                      rotation 0 1 0 1.5707963
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.34 0.45 0.49
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Cylinder {
+                            height 3.6000000000000014
+                            radius 2.7
+                            subdivision 64
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation -20.05 66 36
+                      rotation 0 1 0 1.5707963
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.12 0.19 0.22
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Cylinder {
+                            height 2.8999999999999986
+                            radius 9.3
+                            subdivision 64
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation 9 66 0.25
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.06 0.08 0.09
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Box {
+                            size 0.007 0.012 0.0005
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation -3 66 -3.5
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.06 0.08 0.09
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Box {
+                            size 42 38 7
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+              name "left_ankle"
+              boundingObject Group {
+                children [
+                  Pose {
+                    translation 0.012 0 -0.033
+                    children [
+                      Box {
+                        size 0.101 0.062 0.006
+                      }
+                    ]
+                  }
+                  Pose {
+                    translation -0.003 0 -0.0395
+                    children [
+                      Box {
+                        size 0.042 0.038 0.007
+                      }
+                    ]
+                  }
+                ]
+              }
+              physics Physics {
+                density -1
+                mass 0.05889211961353518
+                centerOfMass [
+                  0.0127083388 -0.000158560157 -0.028022079
+                ]
+                inertiaMatrix [
+                  2.05797845e-05 5.2801748e-05 6.55495105e-05
+                  -1.32709989e-07 -1.47454618e-06 3.02556868e-08
+                ]
+              }
+            }
+          }
+        ]
+        name "left_hip"
+        boundingObject Pose {
+          translation 0 0 -0.04
+          children [
+            Box {
+              size 0.038 0.037 0.058
+            }
+          ]
+        }
+        physics Physics {
+          density -1
+          mass 0.05606561069045113
+          centerOfMass [
+            0.00203630222 0.00192706887 -0.0516249023
+          ]
+          inertiaMatrix [
+            3.409462e-05 3.32549861e-05 1.67240338e-05
+            -1.48119661e-07 1.50763976e-06 1.87378509e-06
+          ]
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 -1 0
+        anchor 0 0.092 0.07
+        minStop -0.00872665
+        maxStop 2.8623399732707004
+        dampingConstant 0.012
+      }
+      device [
+        RotationalMotor {
+          name "left_arm"
+          acceleration 15
+          maxVelocity 4
+          maxPosition 2.8623399732707004
+          maxTorque 0.1
+        }
+        PositionSensor {
+          name "left_arm_angle"
+        }
+      ]
+      endPoint Solid {
+        translation 0 0.092 0.07
+        children [
+          Transform {
+            translation 0 -0.092 -0.184
+            scale 0.001 0.001 0.001
+            children [
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.3 0.42 0.5
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/left_sleeve.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.34 0.78 0.71
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/left_disc.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.3 0.42 0.5
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/left_hand.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+        name "left_arm"
+        boundingObject Group {
+          children [
+            Pose {
+              translation 0 0 -0.016
+              children [
+                Box {
+                  size 0.029 0.028 0.066
+                }
+              ]
+            }
+            Pose {
+              translation 0.011 0.01 -0.071
+              children [
+                Box {
+                  size 0.021 0.024 0.05
+                }
+              ]
+            }
+          ]
+        }
+        physics Physics {
+          density -1
+          mass 0.032243578359098295
+          centerOfMass [
+            0.00322699999 0.00456777141 -0.0390327583
+          ]
+          inertiaMatrix [
+            4.4165677e-05 4.48731337e-05 6.56481131e-06
+            -6.07036918e-07 5.5662904e-06 4.21323981e-06
+          ]
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 -1 0
+        anchor 0 -0.066 -0.012
+        minStop -0.24434609527920614
+        maxStop 0.24434609527920614
+        dampingConstant 0.012
+      }
+      device [
+        RotationalMotor {
+          name "right_hip"
+          acceleration 15
+          maxVelocity 4
+          minPosition -0.24434609527920614
+          maxPosition 0.24434609527920614
+          maxTorque 0.17
+        }
+        PositionSensor {
+          name "right_hip_angle"
+        }
+      ]
+      endPoint Solid {
+        translation 0 -0.066 -0.012
+        children [
+          Transform {
+            translation 0 0.066 -0.102
+            scale 0.001 0.001 0.001
+            children [
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.3 0.42 0.5
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/right_ankle_door.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.3 0.42 0.5
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/right_calf.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+          HingeJoint {
+            jointParameters HingeJointParameters {
+              anchor 0 0 -0.066
+              minStop -0.3141592653589793
+              maxStop 0.3141592653589793
+              dampingConstant 0.012
+            }
+            device [
+              RotationalMotor {
+                name "right_ankle"
+                acceleration 15
+                maxVelocity 4
+                minPosition -0.3141592653589793
+                maxPosition 0.3141592653589793
+                maxTorque 0.17
+              }
+              PositionSensor {
+                name "right_ankle_angle"
+              }
+            ]
+            endPoint Solid {
+              translation 0 0 -0.066
+              children [
+                Transform {
+                  translation 0 0.066 -0.036
+                  scale 0.001 0.001 0.001
+                  children [
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.11 0.16 0.19
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/right_sole.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.92 0.94 0.94
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Mesh {
+                            url [
+                              "../../cad/m2/output/STL/right_shoe.stl"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation -24 -66 36
+                      rotation 0 1 0 1.5707963
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.34 0.45 0.49
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Cylinder {
+                            height 5
+                            radius 2.7
+                            subdivision 64
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation -16.8 -66 36
+                      rotation 0 1 0 1.5707963
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.34 0.45 0.49
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Cylinder {
+                            height 3.6000000000000014
+                            radius 2.7
+                            subdivision 64
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation -20.05 -66 36
+                      rotation 0 1 0 1.5707963
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.12 0.19 0.22
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Cylinder {
+                            height 2.8999999999999986
+                            radius 9.3
+                            subdivision 64
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation 9 -66 0.25
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.06 0.08 0.09
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Box {
+                            size 0.007 0.012 0.0005
+                          }
+                        }
+                      ]
+                    }
+                    Pose {
+                      translation -3 -66 -3.5
+                      children [
+                        Shape {
+                          appearance PBRAppearance {
+                            baseColor 0.06 0.08 0.09
+                            roughness 0.67
+                            metalness 0
+                          }
+                          geometry Box {
+                            size 42 38 7
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+              name "right_ankle"
+              boundingObject Group {
+                children [
+                  Pose {
+                    translation 0.012 0 -0.033
+                    children [
+                      Box {
+                        size 0.101 0.062 0.006
+                      }
+                    ]
+                  }
+                  Pose {
+                    translation -0.003 0 -0.0395
+                    children [
+                      Box {
+                        size 0.042 0.038 0.007
+                      }
+                    ]
+                  }
+                ]
+              }
+              physics Physics {
+                density -1
+                mass 0.05889208938713436
+                centerOfMass [
+                  0.0127082863 0.000159316362 -0.0280220792
+                ]
+                inertiaMatrix [
+                  2.0579783e-05 5.28017751e-05 6.5549539e-05
+                  1.33232475e-07 -1.47450902e-06 -3.00244326e-08
+                ]
+              }
+            }
+          }
+        ]
+        name "right_hip"
+        boundingObject Pose {
+          translation 0 0 -0.04
+          children [
+            Box {
+              size 0.038 0.037 0.058
+            }
+          ]
+        }
+        physics Physics {
+          density -1
+          mass 0.05606602770248488
+          centerOfMass [
+            0.00203531801 -0.00192676295 -0.0516256923
+          ]
+          inertiaMatrix [
+            3.40926679e-05 3.3252847e-05 1.67243524e-05
+            1.47496425e-07 1.50912794e-06 -1.87352416e-06
+          ]
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 -1 0
+        anchor 0 -0.092 0.07
+        minStop -0.00872665
+        maxStop 2.8623399732707004
+        dampingConstant 0.012
+      }
+      device [
+        RotationalMotor {
+          name "right_arm"
+          acceleration 15
+          maxVelocity 4
+          maxPosition 2.8623399732707004
+          maxTorque 0.1
+        }
+        PositionSensor {
+          name "right_arm_angle"
+        }
+      ]
+      endPoint Solid {
+        translation 0 -0.092 0.07
+        children [
+          Transform {
+            translation 0 0.092 -0.184
+            scale 0.001 0.001 0.001
+            children [
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.3 0.42 0.5
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/right_sleeve.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.34 0.78 0.71
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/right_disc.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+              Pose {
+                children [
+                  Shape {
+                    appearance PBRAppearance {
+                      baseColor 0.3 0.42 0.5
+                      roughness 0.67
+                      metalness 0
+                    }
+                    geometry Mesh {
+                      url [
+                        "../../cad/m2/output/STL/right_hand.stl"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+        name "right_arm"
+        boundingObject Group {
+          children [
+            Pose {
+              translation 0 0 -0.016
+              children [
+                Box {
+                  size 0.029 0.028 0.066
+                }
+              ]
+            }
+            Pose {
+              translation 0.011 -0.01 -0.071
+              children [
+                Box {
+                  size 0.021 0.024 0.05
+                }
+              ]
+            }
+          ]
+        }
+        physics Physics {
+          density -1
+          mass 0.03224075847078815
+          centerOfMass [
+            0.00322726971 -0.00456947502 -0.0390372368
+          ]
+          inertiaMatrix [
+            4.41615934e-05 4.48689061e-05 6.56438597e-06
+            6.0667347e-07 5.5659952e-06 -4.21302632e-06
+          ]
+        }
+      }
+    }
+  ]
+  name "Dizzy M2"
+  boundingObject Pose {
+    translation 0 0 0.03
+    children [
+      Box {
+        size 0.106 0.12 0.12
+      }
+    ]
+  }
+  physics Physics {
+    density -1
+    mass 0.6128987390670873
+    centerOfMass [
+      0.000167335482 -0.000252322426 0.0274420663
+    ]
+    inertiaMatrix [
+      0.00126124753 0.00104450722 0.0011500209
+      7.48863452e-06 -9.7783063e-06 2.93030623e-06
+    ]
+  }
+  controller "dizzy_m2"
+  customData "m2"
+  supervisor TRUE
+  selfCollision TRUE
+}

@@ -20,101 +20,114 @@
     {
       "type": "chip-ds3231",
       "id": "rtc",
-      "top": 190,
-      "left": -155,
+      "top": 184,
+      "left": -165,
       "attrs": {}
     },
     {
       "type": "chip-body",
       "id": "body",
-      "top": 175,
-      "left": 85,
-      "attrs": {}
+      "top": 155,
+      "left": 50,
+      "attrs": {
+        "address": "32"
+      }
+    },
+    {
+      "type": "chip-body",
+      "id": "adc",
+      "top": 155,
+      "left": 200,
+      "attrs": {
+        "address": "72"
+      }
+    },
+    {
+      "type": "chip-body",
+      "id": "imu",
+      "top": 155,
+      "left": 350,
+      "attrs": {
+        "address": "105"
+      }
     },
     {
       "type": "wokwi-logic-analyzer",
       "id": "logic",
-      "top": -212,
-      "left": -18,
+      "top": -295,
+      "left": -55,
       "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "oePullup",
+      "top": -145,
+      "left": 80,
+      "attrs": {
+        "value": "4700"
+      }
     },
     {
       "type": "wokwi-servo",
       "id": "servo0",
-      "top": -167,
-      "left": 320,
-      "attrs": {
-        "label": "Yaw"
-      }
+      "top": -320,
+      "left": 555,
+      "attrs": {}
     },
     {
       "type": "wokwi-servo",
       "id": "servo1",
-      "top": -100,
-      "left": 320,
-      "attrs": {
-        "label": "Pitch"
-      }
+      "top": -205,
+      "left": 555,
+      "attrs": {}
     },
     {
       "type": "wokwi-servo",
       "id": "servo2",
-      "top": -33,
-      "left": 320,
-      "attrs": {
-        "label": "Left arm"
-      }
+      "top": -90,
+      "left": 555,
+      "attrs": {}
     },
     {
       "type": "wokwi-servo",
       "id": "servo3",
-      "top": 34,
-      "left": 320,
-      "attrs": {
-        "label": "Right arm"
-      }
+      "top": 25,
+      "left": 555,
+      "attrs": {}
     },
     {
       "type": "wokwi-servo",
       "id": "servo4",
-      "top": 101,
-      "left": 320,
-      "attrs": {
-        "label": "Left hip"
-      }
+      "top": 140,
+      "left": 555,
+      "attrs": {}
     },
     {
       "type": "wokwi-servo",
       "id": "servo5",
-      "top": 168,
-      "left": 320,
-      "attrs": {
-        "label": "Right hip"
-      }
+      "top": 255,
+      "left": 555,
+      "attrs": {}
     },
     {
       "type": "wokwi-servo",
       "id": "servo6",
-      "top": 235,
-      "left": 320,
-      "attrs": {
-        "label": "Left ankle"
-      }
+      "top": 370,
+      "left": 555,
+      "attrs": {}
     },
     {
       "type": "wokwi-servo",
       "id": "servo7",
-      "top": 302,
-      "left": 320,
-      "attrs": {
-        "label": "Right ankle"
-      }
+      "top": 485,
+      "left": 555,
+      "attrs": {}
     },
     {
       "type": "wokwi-pushbutton",
       "id": "button0",
-      "top": 300,
-      "left": -190,
+      "top": 376,
+      "left": -266,
       "attrs": {
         "color": "blue",
         "label": "TALK",
@@ -122,10 +135,19 @@
       }
     },
     {
+      "type": "wokwi-resistor",
+      "id": "pullup0",
+      "top": 328,
+      "left": -266,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
       "type": "wokwi-pushbutton",
       "id": "button1",
-      "top": 300,
-      "left": -122,
+      "top": 376,
+      "left": -121,
       "attrs": {
         "color": "blue",
         "label": "CROWN_L",
@@ -133,10 +155,19 @@
       }
     },
     {
+      "type": "wokwi-resistor",
+      "id": "pullup1",
+      "top": 328,
+      "left": -121,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
       "type": "wokwi-pushbutton",
       "id": "button2",
-      "top": 300,
-      "left": -54,
+      "top": 376,
+      "left": 24,
       "attrs": {
         "color": "blue",
         "label": "CROWN_R",
@@ -144,10 +175,19 @@
       }
     },
     {
+      "type": "wokwi-resistor",
+      "id": "pullup2",
+      "top": 328,
+      "left": 24,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
       "type": "wokwi-pushbutton",
       "id": "button3",
-      "top": 300,
-      "left": 14,
+      "top": 376,
+      "left": 169,
       "attrs": {
         "color": "blue",
         "label": "ARM",
@@ -155,10 +195,19 @@
       }
     },
     {
+      "type": "wokwi-resistor",
+      "id": "pullup3",
+      "top": 328,
+      "left": 169,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
       "type": "wokwi-pushbutton",
       "id": "button4",
-      "top": 300,
-      "left": 82,
+      "top": 376,
+      "left": 314,
       "attrs": {
         "color": "red",
         "label": "STOP",
@@ -166,10 +215,19 @@
       }
     },
     {
+      "type": "wokwi-resistor",
+      "id": "pullup4",
+      "top": 328,
+      "left": 314,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
       "type": "wokwi-pushbutton",
       "id": "button5",
-      "top": 360,
-      "left": -190,
+      "top": 521,
+      "left": -266,
       "attrs": {
         "color": "red",
         "label": "LOW_BAT",
@@ -177,18 +235,120 @@
       }
     },
     {
+      "type": "wokwi-resistor",
+      "id": "pullup5",
+      "top": 473,
+      "left": -266,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
       "type": "wokwi-pushbutton",
       "id": "button6",
-      "top": 360,
-      "left": -122,
+      "top": 521,
+      "left": -121,
       "attrs": {
         "color": "red",
         "label": "TILT",
         "key": "7"
       }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pullup6",
+      "top": 473,
+      "left": -121,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "button7",
+      "top": 521,
+      "left": 24,
+      "attrs": {
+        "color": "blue",
+        "label": "FOOT_L",
+        "key": "8"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pullup7",
+      "top": 473,
+      "left": 24,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "button8",
+      "top": 521,
+      "left": 169,
+      "attrs": {
+        "color": "blue",
+        "label": "FOOT_R",
+        "key": "9"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pullup8",
+      "top": 473,
+      "left": 169,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "button9",
+      "top": 521,
+      "left": 314,
+      "attrs": {
+        "color": "blue",
+        "label": "MARGINAL",
+        "key": "0"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pullup9",
+      "top": 473,
+      "left": 314,
+      "attrs": {
+        "value": "10000"
+      }
     }
   ],
   "connections": [
+    [
+      "s3:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "s3:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "oePullup:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "oePullup:2",
+      "pwm:OE",
+      "orange",
+      []
+    ],
     [
       "s3:17",
       "pwm:SDA",
@@ -202,7 +362,7 @@
       []
     ],
     [
-      "s3:3V3",
+      "s3:3V3.1",
       "pwm:VCC",
       "red",
       []
@@ -226,7 +386,7 @@
       []
     ],
     [
-      "s3:3V3",
+      "s3:3V3.1",
       "body:VCC",
       "red",
       []
@@ -250,7 +410,7 @@
       []
     ],
     [
-      "s3:3V3",
+      "s3:3V3.1",
       "rtc:VCC",
       "red",
       []
@@ -258,6 +418,54 @@
     [
       "s3:GND.1",
       "rtc:GND",
+      "black",
+      []
+    ],
+    [
+      "s3:17",
+      "adc:SDA",
+      "green",
+      []
+    ],
+    [
+      "s3:18",
+      "adc:SCL",
+      "blue",
+      []
+    ],
+    [
+      "s3:3V3.1",
+      "adc:VCC",
+      "red",
+      []
+    ],
+    [
+      "s3:GND.1",
+      "adc:GND",
+      "black",
+      []
+    ],
+    [
+      "s3:17",
+      "imu:SDA",
+      "green",
+      []
+    ],
+    [
+      "s3:18",
+      "imu:SCL",
+      "blue",
+      []
+    ],
+    [
+      "s3:3V3.1",
+      "imu:VCC",
+      "red",
+      []
+    ],
+    [
+      "s3:GND.1",
+      "imu:GND",
       "black",
       []
     ],
@@ -286,9 +494,21 @@
       []
     ],
     [
+      "pwm:OE",
+      "s3:12",
+      "purple",
+      []
+    ],
+    [
       "servo0:PWM",
       "pwm:PWM0",
       "orange",
+      []
+    ],
+    [
+      "pwm:PWM0",
+      "s3:4",
+      "purple",
       []
     ],
     [
@@ -310,6 +530,12 @@
       []
     ],
     [
+      "pwm:PWM1",
+      "s3:5",
+      "purple",
+      []
+    ],
+    [
       "servo1:V+",
       "s3:5V",
       "red",
@@ -325,6 +551,12 @@
       "servo2:PWM",
       "pwm:PWM2",
       "orange",
+      []
+    ],
+    [
+      "pwm:PWM2",
+      "s3:6",
+      "purple",
       []
     ],
     [
@@ -346,6 +578,12 @@
       []
     ],
     [
+      "pwm:PWM3",
+      "s3:7",
+      "purple",
+      []
+    ],
+    [
       "servo3:V+",
       "s3:5V",
       "red",
@@ -361,6 +599,12 @@
       "servo4:PWM",
       "pwm:PWM4",
       "orange",
+      []
+    ],
+    [
+      "pwm:PWM4",
+      "s3:8",
+      "purple",
       []
     ],
     [
@@ -382,6 +626,12 @@
       []
     ],
     [
+      "pwm:PWM5",
+      "s3:9",
+      "purple",
+      []
+    ],
+    [
       "servo5:V+",
       "s3:5V",
       "red",
@@ -397,6 +647,12 @@
       "servo6:PWM",
       "pwm:PWM6",
       "orange",
+      []
+    ],
+    [
+      "pwm:PWM6",
+      "s3:10",
+      "purple",
       []
     ],
     [
@@ -418,6 +674,12 @@
       []
     ],
     [
+      "pwm:PWM7",
+      "s3:11",
+      "purple",
+      []
+    ],
+    [
       "servo7:V+",
       "s3:5V",
       "red",
@@ -436,6 +698,18 @@
       []
     ],
     [
+      "pullup0:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup0:2",
+      "button0:1.l",
+      "purple",
+      []
+    ],
+    [
       "button0:2.l",
       "s3:GND.1",
       "black",
@@ -443,6 +717,18 @@
     ],
     [
       "body:CROWN_L",
+      "button1:1.l",
+      "purple",
+      []
+    ],
+    [
+      "pullup1:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup1:2",
       "button1:1.l",
       "purple",
       []
@@ -460,6 +746,18 @@
       []
     ],
     [
+      "pullup2:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup2:2",
+      "button2:1.l",
+      "purple",
+      []
+    ],
+    [
       "button2:2.l",
       "s3:GND.1",
       "black",
@@ -467,6 +765,18 @@
     ],
     [
       "body:ARM",
+      "button3:1.l",
+      "purple",
+      []
+    ],
+    [
+      "pullup3:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup3:2",
       "button3:1.l",
       "purple",
       []
@@ -484,13 +794,37 @@
       []
     ],
     [
+      "pullup4:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup4:2",
+      "button4:1.l",
+      "purple",
+      []
+    ],
+    [
       "button4:2.l",
       "s3:GND.1",
       "black",
       []
     ],
     [
-      "body:LOW_BAT",
+      "adc:LOW_BAT",
+      "button5:1.l",
+      "purple",
+      []
+    ],
+    [
+      "pullup5:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup5:2",
       "button5:1.l",
       "purple",
       []
@@ -502,13 +836,97 @@
       []
     ],
     [
-      "body:TILT",
+      "imu:TILT",
+      "button6:1.l",
+      "purple",
+      []
+    ],
+    [
+      "pullup6:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup6:2",
       "button6:1.l",
       "purple",
       []
     ],
     [
       "button6:2.l",
+      "s3:GND.1",
+      "black",
+      []
+    ],
+    [
+      "body:FOOT_L",
+      "button7:1.l",
+      "purple",
+      []
+    ],
+    [
+      "pullup7:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup7:2",
+      "button7:1.l",
+      "purple",
+      []
+    ],
+    [
+      "button7:2.l",
+      "s3:GND.1",
+      "black",
+      []
+    ],
+    [
+      "body:FOOT_R",
+      "button8:1.l",
+      "purple",
+      []
+    ],
+    [
+      "pullup8:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup8:2",
+      "button8:1.l",
+      "purple",
+      []
+    ],
+    [
+      "button8:2.l",
+      "s3:GND.1",
+      "black",
+      []
+    ],
+    [
+      "adc:MARGINAL",
+      "button9:1.l",
+      "purple",
+      []
+    ],
+    [
+      "pullup9:1",
+      "s3:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pullup9:2",
+      "button9:1.l",
+      "purple",
+      []
+    ],
+    [
+      "button9:2.l",
       "s3:GND.1",
       "black",
       []

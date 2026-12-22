@@ -1,0 +1,254 @@
+[
+  {
+    "id": 0,
+    "pad": {
+      "size": [
+        56,
+        34,
+        6
+      ],
+      "x": 4,
+      "density_kg_m3": 550
+    },
+    "fell": false,
+    "tilt": 11.25,
+    "travel_mm": [
+      27.66,
+      44.85,
+      0.61
+    ],
+    "yaw_deg": 4.61,
+    "ankle_deg": 13.54
+  },
+  {
+    "id": 1,
+    "pad": {
+      "size": [
+        56,
+        28,
+        7
+      ],
+      "x": 4,
+      "density_kg_m3": 550
+    },
+    "fell": false,
+    "tilt": 12.38,
+    "travel_mm": [
+      27.82,
+      -38.32,
+      0.41
+    ],
+    "yaw_deg": -4.1,
+    "ankle_deg": 13.54
+  },
+  {
+    "id": 2,
+    "pad": {
+      "size": [
+        56,
+        22,
+        8
+      ],
+      "x": 4,
+      "density_kg_m3": 550
+    },
+    "fell": false,
+    "tilt": 12.75,
+    "travel_mm": [
+      17.55,
+      -28.28,
+      0.37
+    ],
+    "yaw_deg": -1.93,
+    "ankle_deg": 13.54
+  },
+  {
+    "id": 3,
+    "pad": {
+      "size": [
+        42,
+        24,
+        8
+      ],
+      "x": 4,
+      "density_kg_m3": 550
+    },
+    "fell": true,
+    "tilt": 92.16,
+    "travel_mm": [
+      -144.62,
+      33.11,
+      -69.0
+    ],
+    "yaw_deg": -81.41,
+    "ankle_deg": 17.85
+  },
+  {
+    "id": 4,
+    "pad": {
+      "size": [
+        42,
+        34,
+        8
+      ],
+      "x": 4,
+      "density_kg_m3": 550
+    },
+    "fell": true,
+    "tilt": 95.62,
+    "travel_mm": [
+      -155.61,
+      43.53,
+      -69.0
+    ],
+    "yaw_deg": 68.33,
+    "ankle_deg": 13.46
+  },
+  {
+    "id": 5,
+    "pad": {
+      "size": [
+        62,
+        36,
+        5
+      ],
+      "x": 3,
+      "density_kg_m3": 550
+    },
+    "fell": false,
+    "tilt": 11.23,
+    "travel_mm": [
+      23.96,
+      39.31,
+      0.64
+    ],
+    "yaw_deg": 2.41,
+    "ankle_deg": 13.53
+  },
+  {
+    "id": 6,
+    "pad": {
+      "size": [
+        40,
+        18,
+        10
+      ],
+      "x": 0,
+      "density_kg_m3": 550
+    },
+    "fell": false,
+    "tilt": 21.12,
+    "travel_mm": [
+      46.13,
+      -2.18,
+      1.43
+    ],
+    "yaw_deg": 0.18,
+    "ankle_deg": 12.87
+  },
+  {
+    "id": 7,
+    "pad": {
+      "size": [
+        50,
+        30,
+        10
+      ],
+      "x": 0,
+      "density_kg_m3": 550
+    },
+    "fell": false,
+    "tilt": 24.82,
+    "travel_mm": [
+      63.17,
+      0.47,
+      2.39
+    ],
+    "yaw_deg": -1.39,
+    "ankle_deg": 13.35
+  },
+  {
+    "id": 8,
+    "pad": {
+      "size": [
+        62,
+        26,
+        10
+      ],
+      "x": -1,
+      "density_kg_m3": 550
+    },
+    "fell": false,
+    "tilt": 11.35,
+    "travel_mm": [
+      25.85,
+      45.5,
+      0.4
+    ],
+    "yaw_deg": 1.33,
+    "ankle_deg": 13.56
+  },
+  {
+    "id": 9,
+    "pad": {
+      "size": [
+        42,
+        38,
+        7
+      ],
+      "x": -3,
+      "density_kg_m3": 550
+    },
+    "fell": false,
+    "tilt": 17.58,
+    "travel_mm": [
+      79.29,
+      -6.12,
+      1.83
+    ],
+    "yaw_deg": -1.16,
+    "ankle_deg": 12.97
+  },
+  {
+    "id": 10,
+    "pad": {
+      "size": [
+        36,
+        28,
+        12
+      ],
+      "x": 0,
+      "density_kg_m3": 550
+    },
+    "fell": true,
+    "tilt": 97.23,
+    "travel_mm": [
+      181.79,
+      -7.05,
+      -73.0
+    ],
+    "yaw_deg": 104.18,
+    "ankle_deg": 11.5
+  },
+  {
+    "id": 11,
+    "pad": {
+      "size": [
+        58,
+        16,
+        7
+      ],
+      "x": 4,
+      "density_kg_m3": 550
+    },
+    "fell": false,
+    "tilt": 12.47,
+    "travel_mm": [
+      8.94,
+      -8.41,
+      0.19
+    ],
+    "yaw_deg": -1.0,
+    "ankle_deg": 13.52
+  }
+]

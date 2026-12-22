@@ -1,0 +1,11 @@
+# Keep generated geometry and media byte-exact. Review them in the CAD and 3D viewers.
+*.step binary
+*.FCStd binary
+*.stl binary
+*.obj binary
+*.png binary
+*.mp4 binary
+*.zip binary
+*.gz binary
+reports/M2/Dizzy-Studio.html -diff -text linguist-generated=true
+cad/**/output/*.csv -text whitespace=cr-at-eol

@@ -1,0 +1,26 @@
+{
+  "invalid": [],
+  "prints": 38,
+  "envelopes": 32,
+  "tests": {
+    "static": 1,
+    "fork": 42,
+    "neck": 42,
+    "neck_wire": 42,
+    "wave": 168,
+    "arms": 83,
+    "left_ankle": 35,
+    "left_hip": 35,
+    "feet": 105,
+    "right_ankle": 35,
+    "right_hip": 35,
+    "motor_insertion": 112,
+    "pack": 41,
+    "actual_head": 535,
+    "actual_foot": 1070,
+    "actual_leg": 1070,
+    "actual_feet": 535
+  },
+  "threshold_mm3": 0.01,
+  "failures": {}
+}

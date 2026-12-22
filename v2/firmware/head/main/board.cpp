@@ -1,5 +1,6 @@
 #include "device.hpp"
 #include "calendar.hpp"
+#include "safety.hpp"
 #include <algorithm>
 #include <cmath>
 #include <cstdio>
@@ -73,16 +74,19 @@ void receive_phone(void *) {
 bool board_init() {
     gpio_config_t oe{};
     oe.pin_bit_mask=1ULL<<enable_pin;oe.mode=GPIO_MODE_OUTPUT_OD;oe.pull_up_en=GPIO_PULLUP_ENABLE;
-    gpio_config(&oe);gpio_set_level(enable_pin,1);
+    // Preload the output latch before enabling the open-drain driver.
+    if(gpio_set_level(enable_pin,1)!=ESP_OK || gpio_config(&oe)!=ESP_OK)return false;
     i2c_master_bus_config_t conf{};
-    conf.i2c_port=I2C_NUM_1;conf.sda_io_num=GPIO_NUM_17;conf.scl_io_num=GPIO_NUM_18;
+    // The Waveshare BSP owns controller 1 by default on GPIO15/14.
+    conf.i2c_port=CONFIG_BSP_I2C_NUM==1 ? I2C_NUM_0 : I2C_NUM_1;
+    conf.sda_io_num=GPIO_NUM_17;conf.scl_io_num=GPIO_NUM_18;
     conf.clk_source=I2C_CLK_SRC_DEFAULT;conf.glitch_ignore_cnt=7;
     i2c_master_bus_handle_t bus;
     if(i2c_new_master_bus(&conf,&bus)!=ESP_OK)return false;
     for(int address:{PCA,IO,ADC,RTC,IMU}) {
         i2c_device_config_t target{};
         target.dev_addr_length=I2C_ADDR_BIT_LEN_7;target.device_address=address;target.scl_speed_hz=100000;
-        i2c_master_bus_add_device(bus,&target,&devices[address]);
+        if(i2c_master_bus_add_device(bus,&target,&devices[address])!=ESP_OK)return false;
     }
     bool pwm=reg(PCA,0x00,0x30) && reg(PCA,0xfe,121) && reg(PCA,0x01,0x04) && reg(PCA,0x00,0x20);
     bool controls=reg(IO,0x00,0xff) && reg(IO,0x0c,0xff);
@@ -92,7 +96,7 @@ bool board_init() {
     imu.intf=BMI2_I2C_INTF;imu.read_write_len=32;
     uint8_t sensor=BMI2_ACCEL;
     imu_ready=bmi270_init(&imu)==BMI2_OK && bmi270_sensor_enable(&sensor,1,&imu)==BMI2_OK;
-    return pwm && controls && power;
+    return pwm && controls && power && imu_ready;
 }
 
 uint8_t board_buttons() {
@@ -101,23 +105,29 @@ uint8_t board_buttons() {
     return (uint8_t)~buttons;
 }
 
-void board_servo(bool enabled,const float *angles) {
+bool board_servo(bool enabled,const float *angles) {
     if (!enabled) {
-        gpio_set_level(enable_pin,1);
-        return;
+        return gpio_set_level(enable_pin,1)==ESP_OK;
     }
     uint8_t data[32]{};
     constexpr int direction[]={-1,1,1,-1,1,-1,1,-1};
     for(int i=0;i<8;++i){
-        float degree=std::clamp(settings.trim[i]+direction[i]*angles[i],-90.f,90.f);
-        int tick=std::lround((1500+degree*9.2f)*4096/20000);
+        float pulse=1500+std::clamp(settings.trim[i]+direction[i]*angles[i],-90.f,90.f)*9.2f;
+#if CONFIG_DIZZY_SER0046
+        if(i==2 || i==3){
+            float offset=settings.trim[i]+direction[i]*(angles[i]-82.f);
+            pulse=1500+std::clamp(offset,-90.f,90.f)*(2000.f/270.f);
+        }
+#endif
+        int tick=std::lround(pulse*4096/20000);
         const int leading=i*256;
         const int trailing=(leading+tick)&4095;
         data[i*4]=leading&255;data[i*4+1]=(leading>>8)&15;
         data[i*4+2]=trailing&255;data[i*4+3]=(trailing>>8)&15;
         if(i>=4&&!armed)data[i*4+3]=0x10;
     }
-    gpio_set_level(enable_pin,write(PCA,0x06,data,sizeof data)?0:1);
+    bool sent=write(PCA,0x06,data,sizeof data);
+    return gpio_set_level(enable_pin,sent?0:1)==ESP_OK && sent;
 }
 
 bool board_imu(float &tilt) {
@@ -139,9 +149,14 @@ float board_battery() {
         configured=write(ADC,1,config,2);
         return 0;
     }
-    uint8_t data[2];
-    if(!read(ADC,0,data,2))return 0;
-    return (int16_t)((data[0]<<8)|data[1]) * 0.000125f * 4.f;
+    uint8_t data[2], state[2];
+    // A device reset restores a different mux, range and conversion mode.
+    if(!read(ADC,1,state,2) || !dizzy_safety::adc_config_ok(state[0],state[1]) ||
+       !read(ADC,0,data,2)){
+        configured=false;
+        return 0;
+    }
+    return dizzy_safety::pack_voltage(data[0],data[1]);
 }
 
 time_t board_rtc_read() {

@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dizzy · Motion studio</title>
+<style>
+*{box-sizing:border-box} :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#183237;background:#f1f5f4;font-size:15px;--sea:#146e68;--rule:#dce5e3;--muted:#607777}
+body{max-width:1490px;margin:auto;padding:20px 3.3vw}button,select,a,input{font:inherit;color:inherit;accent-color:var(--sea)}button,a,select{border:1px solid var(--rule);background:white;border-radius:11px;cursor:pointer;padding:10px 13px;font-size:14px;text-decoration:none;font-weight:550}button:hover,a:hover{background:#e7f2ee}button:active{transform:scale(.98)}button:focus-visible,a:focus-visible{outline:3px solid #52b6a9}button[aria-pressed=true]{background:#ddf5ec;border-color:#55a497;color:#0e635b}
+header,.row,section,nav,.between,.logo{display:flex;align-items:center;gap:9px}header,.between{justify-content:space-between}header{margin:0 auto 20px;flex-wrap:wrap}.logo{font-weight:720;font-size:24px;letter-spacing:-.8px}.logo i{display:flex;gap:5px;border-radius:16px;background:#173338;padding:9px 10px}.logo i:before,.logo i:after{content:"";background:#93e5d1;width:7px;height:10px;border-radius:3px}.logo span{font-weight:400;color:var(--muted);font-size:16px;letter-spacing:0;margin-left:6px;border-left:1px solid #becdcb;padding-left:15px}
+main{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(352px,1fr);align-items:start;gap:18px}article,aside{border-radius:22px;background:white;border:1px solid var(--rule);overflow:hidden;box-shadow:0 7px 20px #193b3605}#stage{height:clamp(390px,58vh,740px);position:relative;background:radial-gradient(ellipse at 50% 34%,#ecf4f4,#ccdcde 85%);isolation:isolate}
+#stage canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}#stage canvas:active{cursor:grabbing}.info,.cam,.hint,.metric{position:absolute;z-index:2}.info,.hint,.metric{pointer-events:none}.info{left:22px;top:22px}.metric{bottom:19px;right:22px;font:600 19px ui-monospace,monospace;text-align:right}.metric small{display:block;font:12px -apple-system,sans-serif;color:#496269}.hint{left:22px;bottom:20px;font-size:12px;color:#425f62}.cam{right:15px;top:16px}.cam button{padding:8px 11px;border:0;background:#ffffffb0}.cam button[aria-pressed=true]{background:#183237;color:white}
+.info strong{font-size:20px;letter-spacing:-.4px}.info small{display:block;margin-top:4px;color:#426360}.panel,aside{padding:20px}section{margin-bottom:16px}#scrub{width:100%;min-width:35px;cursor:pointer}#time{white-space:nowrap;font:12px ui-monospace,monospace}.primary{background:var(--sea);border-color:var(--sea);color:#fff}.primary:hover{background:#135a56}#play{width:80px;flex:none}#speed{padding:8px 5px;background:#f7faf9}.actions{display:flex;flex-wrap:wrap;gap:6px}.actions button{flex:auto;padding:10px 7px}.fine{font-size:12.5px;line-height:1.5;color:var(--muted);margin:14px 0 0}h2{font-size:20px;margin:0;letter-spacing:-.45px}#cycle{font-size:13px;padding:8px 10px}.focus{margin:18px 0;background:#13292f;color:white;border-radius:15px;padding:12px 14px;display:flex;align-items:center;gap:16px}.focus canvas{width:82px;height:82px;border-radius:50%}.focus small{color:#99c0bb;font-size:11px;letter-spacing:1.2px;text-transform:uppercase}.focus strong{display:block;font-size:20px;margin-top:5px}.focus button{margin-left:auto;background:#254248;color:#c7f5e9;border:0}
+nav{gap:3px;background:#edf2f1;padding:4px;border-radius:11px}nav button{background:none;border:none;color:var(--muted);flex:1;padding:8px 3px;border-radius:8px;font-size:13px}nav button[aria-pressed=true]{background:white;box-shadow:0 1px 5px #14282618}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}.grid button{text-align:left;display:flex;align-items:center;gap:9px;font-size:13px;padding:9px 7px}.grid canvas{flex:none;width:38px;height:38px;border-radius:50%}.manual{border-top:1px solid var(--rule);margin-top:19px;padding-top:15px}.manual summary{font-weight:650;cursor:pointer}.manual label{display:grid;grid-template-columns:68px 1fr 45px;font-size:13px;align-items:center;margin-top:10px}.manual output{text-align:right}.manual button{margin-top:10px}footer{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:16px 4px;color:var(--muted);font-size:12px}#online[hidden],[hidden]{display:none!important}
+@media(max-width:920px){body{padding:14px}main{grid-template-columns:minmax(0,1fr)}#stage{height:clamp(335px,54svh,560px)}.grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.panel,aside{padding:14px}.hint{left:12px;bottom:12px}.metric{bottom:10px;right:12px;font-size:15px}.info{top:14px;left:13px}.info strong{font-size:16px}.cam{right:10px;top:10px}.cam button{font-size:12px;padding:7px 9px}header{margin-bottom:14px}.logo{font-size:20px}.logo span{font-size:14px}.actions button{font-size:12px}.focus{margin:12px 0}.focus canvas{width:67px;height:67px}.focus strong{font-size:17px}}
+@media(max-width:470px){.hint{font-size:11px}.info small{font-size:11px}.metric small{font-size:10px}header button{font-size:12px;padding:8px}.panel section{gap:6px}#play{width:63px;padding:9px 4px}#time{font-size:11px}.grid button{gap:7px}.grid{grid-template-columns:repeat(2,1fr)}.grid canvas{width:30px;height:30px}}
+</style></head><body>
+<header><div class="logo"><i></i>Dizzy <span>Motion studio</span></div><div class="row"><div id="online" hidden><button id="sync" aria-pressed="false">Follow panel</button> <a href="/" target="_blank">Controls ↗</a></div><button id="reset">Reset</button></div></header>
+<main><article><div id="stage"><div class="info"><strong id="clip">Standing</strong><small id="detail">M2 · Webots replay</small></div><div class="cam"><button id="body" aria-pressed="true">Body</button> <button id="head">Face</button></div><div class="metric"><span id="distance">0.0</span> cm<small>Forward travel</small></div><div class="hint">Drag to orbit · Scroll to zoom</div></div>
+<div class="panel"><section><button class="primary" id="play">Play</button><input id="scrub" type="range" min="0" max="54.4" step=".008" value="0" aria-label="Playback position"><span id="time">0.0 / 54.4</span><select id="speed" aria-label="Playback speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></section>
+<div class="actions" id="clips"></div><p class="fine" id="note">Replay the measured Webots run or choose a movement. Switch faces at any point.</p></div></article>
+<aside><div class="between"><h2>Expressions</h2><button id="cycle">Play all 30</button></div>
+<div class="focus"><canvas id="mirror" width="466" height="466"></canvas><div><small id="collection"></small><strong id="title"></strong></div><button id="next" aria-label="Next expression">Next →</button></div>
+<nav id="tabs" aria-label="Expression groups"></nav><div id="faces" class="grid"></div>
+<details class="manual"><summary>Move the head and arms</summary><div id="joints"></div><button id="neutral">Return to neutral</button><p class="fine">Manual poses show joint angles only. Press Play to resume measured motion.</p></details></aside></main>
+<footer><span>Simulation only · No commands go to hardware</span><span>Space to pause · Arrow keys to change expression</span></footer>
+<script>/* THREE */</script>
+<script>
+const DATA=/* BUNDLE */;
+
+const $=id=>document.getElementById(id),T=THREE,V=(...a)=>new T.Vector3(...a),rad=Math.PI/180;
+const stage=$('stage'),scene=new T.Scene(),camera=new T.OrthographicCamera(-200,200,200,-200,.1,2800);
+camera.up.set(0,0,1);
+const renderer=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(2,window.devicePixelRatio));
+renderer.domElement.setAttribute('aria-label','3D Dizzy model');
+stage.append(renderer.domElement);
+const decode=(s,Type)=>new Type(Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer);
+const log=decode(DATA.log,Float32Array),pts=DATA.pivots,bones={},meshNames=[];
+const axes=['yaw','pitch','left_arm','right_arm','left_hip','right_hip','left_ankle','right_ankle'];
+for(const [key,loc] of Object.entries(pts)){
+ const parent=key==='pitch'?'yaw':key.endsWith('_ankle')?key.replace('_ankle','_hip'):'body';
+ const b=bones[key]=new T.Group();
+ if(key==='body'){scene.add(b);continue}
+ bones[parent].add(b);b.position.copy(V(...loc).sub(V(...pts[parent])));
+}
+for(const p of DATA.parts){
+ const g=new T.BufferGeometry();
+ g.setAttribute('position',new T.BufferAttribute(Float32Array.from(decode(p.p,Int16Array),v=>v/80),3));
+ g.setAttribute('normal',new T.BufferAttribute(decode(p.n,Int8Array),3,true));
+ g.setIndex(new T.BufferAttribute(decode(p.i,Uint32Array),1));
+ const color=new T.Color().setRGB(...p.color,T.SRGBColorSpace);
+ const mat=p.name==='Visor_mask'?new T.MeshBasicMaterial({color:0}):new T.MeshStandardMaterial({color,roughness:.63,metalness:0});
+ const obj=new T.Mesh(g,mat);obj.name=p.name;obj.position.copy(V(...pts[p.link]).negate());bones[p.link].add(obj);meshNames.push(obj);
+}
+scene.add(new T.HemisphereLight(0xf5fdff,0xbbcacd,1.88));
+function light(x,y,z,c,power){let l=new T.DirectionalLight(c,power);l.position.set(x,y,z);scene.add(l)}
+light(440,-390,640,0xfff8ef,2.1);light(-160,380,300,0xe1faff,1.8);light(200,270,150,0xfffbef,.61);
+const screenMap=new T.CanvasTexture($('mirror'));screenMap.colorSpace=T.SRGBColorSpace;
+const oled=new T.Mesh(new T.CircleGeometry(21.88,96),new T.MeshBasicMaterial({map:screenMap}));
+oled.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(V(0,1,0),V(0,0,1),V(1,0,0)));
+oled.position.set(49.15,0,0);bones.pitch.add(oled);
+const glass=new T.Mesh(new T.CircleGeometry(24.5,96),new T.MeshBasicMaterial({color:0x000000}));glass.quaternion.copy(oled.quaternion);glass.position.x=49;bones.pitch.add(glass);
+const sc=document.createElement('canvas');sc.width=sc.height=256;
+const shadowCtx=sc.getContext('2d'),grad=shadowCtx.createRadialGradient(128,128,0,128,128,128);
+grad.addColorStop(0,'#12303a9e');grad.addColorStop(.48,'#12303a4a');grad.addColorStop(1,'#12303a00');
+shadowCtx.fillStyle=grad;shadowCtx.fillRect(0,0,256,256);
+const shadowMap=new T.CanvasTexture(sc),shadows=[1,-1].map(()=>{const m=new T.Mesh(new T.PlaneGeometry(184,118),new T.MeshBasicMaterial({map:shadowMap,transparent:true,depthWrite:false}));scene.add(m);return m});
+const guide=new T.Group();scene.add(guide);
+for(let mm=-150;mm<=800;mm+=50){
+ const bar=new T.Mesh(new T.PlaneGeometry(mm===300?2.7:1.2,mm===300?307:mm%100===0?18:9),new T.MeshBasicMaterial({color:mm===300?0x369481:0x658086,transparent:true,opacity:.6}));
+ bar.position.set(mm,mm===300?0:-144,-.35);guide.add(bar);
+}
+let angle=-24,elev=10,zoom=1,closeup=false,faceId=24,epoch=performance.now(),cycle=false,cycleEpoch=0,tab=3;
+let pos=0,playing=false,speed=1,segment=0,manual=false,sync=false,onlineState=null,angles=[0,0,0,0],fixed=false;
+const clips=[['Full run',0,54.4],['Walk',0,33.6],['Sway',33.6,37.2],['Heel tap',37.2,40.8],['Bounce',40.8,44.8],['Wave',44.8,54.4]];
+const canvas=renderer.domElement;
+function resize(){
+ const w=stage.clientWidth,h=stage.clientHeight;
+ renderer.setSize(w,h,false);
+ const H=(closeup?163:406)*Math.max(1,(closeup?178:282)*h/w/(closeup?163:406))/zoom;
+ camera.left=-(camera.right=H*w/h/2);camera.bottom=-(camera.top=H/2);camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(stage);resize();
+function pressed(el,yes){el.setAttribute('aria-pressed',String(!!yes))}
+function view(head){closeup=head;zoom=1;angle=head?-9:-24;elev=head?5:10;pressed($('head'),head);pressed($('body'),!head);resize()}
+$('body').onclick=()=>view(false);$('head').onclick=()=>view(true);
+let grab=null;
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);grab=[e.clientX,e.clientY,angle,elev]};
+canvas.onpointermove=e=>{if(grab){angle=grab[2]-(e.clientX-grab[0])*.45;elev=Math.min(72,Math.max(-10,grab[3]+(e.clientY-grab[1])*.25))}};
+canvas.onpointerup=canvas.onpointercancel=()=>grab=null;
+canvas.onwheel=e=>{e.preventDefault();zoom=Math.min(2,Math.max(.68,zoom*Math.exp(-e.deltaY*.001)));resize()};
+function paint(c,shapes){
+ const ctx=c.getContext('2d');const scale=c.width/466;ctx.setTransform(scale,0,0,scale,0,0);ctx.fillStyle='#000000';ctx.fillRect(0,0,466,466);
+ for(const [k,x,y,a,b,r,col] of shapes){
+  ctx.fillStyle=ctx.strokeStyle='#'+col.toString(16).padStart(6,'0');ctx.beginPath();
+  if(k===0){ctx.roundRect(x,y,a,b,r);ctx.fill()}
+  else if(k===1){ctx.ellipse(x,y,a/2,b/2,0,0,Math.PI*2);ctx.fill()}
+  else {ctx.lineWidth=r;ctx.lineCap='round';ctx.moveTo(x,y);ctx.lineTo(a,b);ctx.stroke()}
+ }
+}
+const button=(parent,label,fn)=>{const el=document.createElement('button');el.textContent=label;el.onclick=fn;parent.append(el);return el};
+function group(i){
+ tab=i;[...$('tabs').children].forEach((b,j)=>pressed(b,i===j));$('faces').replaceChildren();
+ DATA.faces.slice(i*8,i*8+8).forEach(f=>{
+  const b=button($('faces'),f.name,()=>choose(f.id));
+  b.dataset.face=f.id;pressed(b,f.id===faceId);
+  const c=document.createElement('canvas');c.width=c.height=114;b.prepend(c);paint(c,f.frames[8]);
+ });
+}
+['Mint','Pixel','Starlight','Status'].forEach((name,i)=>button($('tabs'),name,()=>group(i)));
+function follow(x){sync=x;pressed($('sync'),x);if(!x)onlineState=null}
+function auto(on){cycle=on;cycleEpoch=performance.now();$('cycle').textContent=on?'Stop tour':'Play all 30';pressed($('cycle'),on)}
+function choose(id,keep=false){
+ if(!keep){follow(false);auto(false)}
+ faceId=(id+30)%30;epoch=performance.now();
+ const f=DATA.faces[faceId];$('collection').textContent=f.style+' · '+String(faceId+1).padStart(2,'0')+' / 30';$('title').textContent=f.name;
+ if(tab!==Math.floor(faceId/8)||!$('faces').children.length)group(Math.floor(faceId/8));
+ else for(const b of $('faces').children)pressed(b,+b.dataset.face===faceId);
+}
+$('next').onclick=()=>choose(faceId+1);
+$('cycle').onclick=()=>{if(cycle){auto(false);return}follow(false);auto(true);choose(0,true);view(true)};
+function pause(on){playing=!on;$('play').textContent=playing?'Pause':'Play'}
+function selectClip(i,run=true){
+ follow(false);manual=false;segment=i;pos=clips[i][1];pause(!run);view(false);
+ [...$('clips').children].forEach((b,j)=>pressed(b,i===j));
+}
+clips.forEach(([name],i)=>button($('clips'),name,()=>selectClip(i)));
+$('play').onclick=()=>{follow(false);manual=false;if(pos>=clips[segment][2]-.001)pos=clips[segment][1];pause(playing)};
+$('speed').onchange=()=>speed=Number($('speed').value);
+$('scrub').oninput=()=>{const t=+$('scrub').value;selectClip(0,false);pos=t};
+function neutral(){
+ follow(false);pause(true);manual=true;angles.fill(0);view(false);
+ [...$('joints').querySelectorAll('input')].forEach(el=>{el.value=0;el.nextElementSibling.value='0°'});
+}
+$('neutral').onclick=neutral;
+[['Turn',-45,45],['Tilt',-20,25],['Left arm',0,164],['Right arm',0,164]].forEach(([name,min,max],i)=>{
+ const row=document.createElement('label');row.textContent=name;
+ const el=document.createElement('input'),out=document.createElement('output');el.type='range';el.min=min;el.max=max;el.value=0;out.value='0°';
+ el.oninput=()=>{pause(true);follow(false);manual=true;angles[i]=+el.value;out.value=el.value+'°'};
+ row.append(el,out);$('joints').append(row);
+});
+$('reset').onclick=()=>{neutral();choose(24);selectClip(0,false);speed=1;$('speed').value=1};
+document.onkeydown=e=>{if(['INPUT','SELECT','BUTTON'].includes(e.target.tagName))return;
+ if(e.code==='Space'){e.preventDefault();$('play').click()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();choose(faceId+(e.key==='ArrowLeft'?-1:1))}
+};
+
+if(location.protocol.startsWith('http')){
+ $('online').hidden=false;
+ $('sync').onclick=()=>{pause(true);auto(false);manual=false;follow(!sync)};
+ let busy=false;
+ setInterval(async()=>{
+  if(!sync||busy)return;busy=true;
+  try{const response=await fetch('/api/status');if(!response.ok)throw Error('unavailable');
+   const state=(await response.json()).state;if(sync){onlineState=state;if(faceId!==state.face)choose(state.face,true)}
+  }catch(e){follow(false);$('note').textContent='Panel unavailable. Reopen the local simulator to reconnect.'}
+  finally{busy=false}
+ },65);
+}
+function place(){
+ const i=Math.max(0,Math.min(6799,Math.round(pos/.008)-1))*20,q=log.subarray(i,i+20),live=sync&&onlineState;
+ const free=manual||live;
+ const base=bones.body;
+ if(free){base.position.set(0,0,121);base.quaternion.identity()}
+ else{
+  base.position.set(q[0]*1000,q[1]*1000,q[2]*1000);
+  base.quaternion.setFromRotationMatrix(new T.Matrix4().set(q[3],q[4],q[5],0,q[6],q[7],q[8],0,q[9],q[10],q[11],0,0,0,0,1));
+ }
+ const a=live?live.angles:manual?angles:q.subarray(12);
+ axes.forEach((name,j)=>{
+  const v=(a[j]||0)*rad;const b=bones[name];
+  if(j===0)b.rotation.z=v;else if(j>=6)b.rotation.x=v;else b.rotation.y=-v;
+ });
+ base.updateMatrixWorld(true);
+ const ctr=closeup?bones.pitch.getWorldPosition(V()):V(base.position.x,base.position.y,162);
+ const az=angle*rad,el=elev*rad;
+ camera.position.copy(ctr).addScaledVector(V(Math.cos(az)*Math.cos(el),Math.sin(az)*Math.cos(el),Math.sin(el)),900);camera.lookAt(ctr);
+ shadows.forEach((m,j)=>{const b=bones[j?'right_ankle':'left_ankle'],loc=b.localToWorld(V(10,0,-43));m.position.set(loc.x,loc.y,-.4);m.material.opacity=Math.min(1,Math.max(.08,1-loc.z/34))});
+ guide.visible=!free&&pos>.35&&!closeup;
+ const named=clips.slice(1).find(c=>pos>=c[1]&&pos<c[2]);
+ $('clip').textContent=live?'Live pose':manual?'Manual pose':pos>=54.39?'Finished':pos<.4?'Standing':pos>=22&&pos<33.6?'Stop · hold':named?.[0]||'Rest';
+ $('detail').textContent=live?'Desktop simulator':manual?'Joint preview':'M2 · Webots replay';
+ $('distance').textContent=(free||pos<=.4?0:(q[0]-log[49*20])*100).toFixed(1);
+ $('scrub').value=pos;$('time').textContent=pos.toFixed(1)+' / 54.4';
+}
+let drawn='',last=performance.now(),prior='';
+function render(t){
+ if(cycle){
+  const k=Math.floor((t-cycleEpoch)/1700);
+  if(k>=30)auto(false);else if(k!==faceId)choose(k,true);
+ }
+ const f=DATA.faces[faceId],elapsed=onlineState?.phase??Math.max(0,t-epoch),
+ idx=Math.floor((faceId===24?(elapsed+(cycle?4600:0))%5300:elapsed%2400)/40),key=faceId+'-'+idx;
+ const state=[angle,elev,zoom,closeup,pos,manual,...angles,sync,onlineState?.angles,stage.clientWidth,stage.clientHeight].join(',');
+ if(state!==prior||drawn!==key||fixed){
+  if(drawn!==key){paint($('mirror'),f.frames[idx]);screenMap.needsUpdate=true;drawn=key}
+  place();renderer.render(scene,camera);prior=state;
+ }
+}
+function tick(t){
+ if(!fixed){
+  if(playing){pos=Math.min(clips[segment][2],pos+Math.min(.25,(t-last)/1000)*speed);if(pos>=clips[segment][2])pause(true)}
+  render(t);
+ }
+ last=t;requestAnimationFrame(tick)
+}
+selectClip(0,false);choose(24);render(last);requestAnimationFrame(tick);
+window.dizzy={
+ frame(id,seconds,elapsed,az=-7,el=5,head=true){
+  fixed=true;pause(true);follow(false);manual=false;choose(id);pos=seconds;view(head);angle=az;elev=el;render(epoch+elapsed);
+ },
+ resume(){fixed=false},
+ get info(){return {face:faceId,position:pos,playing,meshes:meshNames.length,head:closeup,manual,sync,points:log.length/20}}
+};
+</script></body></html>

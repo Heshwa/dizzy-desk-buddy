@@ -1,0 +1,472 @@
+{
+  "units": "mm",
+  "origins": {
+    "body": [
+      0,
+      0,
+      81
+    ],
+    "yaw": [
+      0,
+      0,
+      200
+    ],
+    "pitch": [
+      0,
+      0,
+      258
+    ],
+    "left_arm": [
+      0,
+      90,
+      171
+    ],
+    "left_hip": [
+      0,
+      34,
+      66
+    ],
+    "left_ankle": [
+      0,
+      34,
+      30
+    ],
+    "right_arm": [
+      0,
+      -90,
+      171
+    ],
+    "right_hip": [
+      0,
+      -34,
+      66
+    ],
+    "right_ankle": [
+      0,
+      -34,
+      30
+    ]
+  },
+  "components": [
+    {
+      "id": "battery_pack_2s",
+      "center": [
+        -13,
+        0,
+        100
+      ],
+      "size": [
+        48,
+        82,
+        26
+      ],
+      "link": "body"
+    },
+    {
+      "id": "classic_esp32",
+      "center": [
+        -26,
+        -31,
+        145
+      ],
+      "size": [
+        18,
+        32,
+        57
+      ],
+      "link": "body"
+    },
+    {
+      "id": "pca9685",
+      "center": [
+        -26,
+        20,
+        131
+      ],
+      "size": [
+        18,
+        68,
+        29
+      ],
+      "link": "body"
+    },
+    {
+      "id": "mcp23017",
+      "center": [
+        -26,
+        3,
+        164
+      ],
+      "size": [
+        18,
+        32,
+        30
+      ],
+      "link": "body"
+    },
+    {
+      "id": "ads1115",
+      "center": [
+        -26,
+        36,
+        164
+      ],
+      "size": [
+        18,
+        28,
+        29
+      ],
+      "link": "body"
+    },
+    {
+      "id": "yaw_sg90",
+      "center": [
+        6,
+        0,
+        174
+      ],
+      "size": [
+        35,
+        15,
+        32
+      ],
+      "link": "body"
+    },
+    {
+      "id": "chest_speaker",
+      "center": [
+        50,
+        0,
+        122
+      ],
+      "size": [
+        15,
+        30,
+        30
+      ],
+      "link": "body"
+    },
+    {
+      "id": "talk_switch",
+      "center": [
+        52,
+        0,
+        154
+      ],
+      "size": [
+        9,
+        9,
+        9
+      ],
+      "link": "body"
+    },
+    {
+      "id": "arm_button",
+      "center": [
+        -50.0,
+        30,
+        154
+      ],
+      "size": [
+        9,
+        9,
+        9
+      ],
+      "link": "body"
+    },
+    {
+      "id": "cut",
+      "center": [
+        -46.5,
+        27,
+        132
+      ],
+      "size": [
+        16,
+        22,
+        26
+      ],
+      "link": "body"
+    },
+    {
+      "id": "master",
+      "center": [
+        -47.0,
+        -30,
+        132
+      ],
+      "size": [
+        15,
+        16,
+        19
+      ],
+      "link": "body"
+    },
+    {
+      "id": "motor_buck",
+      "center": [
+        18.5,
+        -46,
+        130
+      ],
+      "size": [
+        14,
+        23,
+        52
+      ],
+      "link": "body"
+    },
+    {
+      "id": "logic_buck",
+      "center": [
+        18.5,
+        42,
+        110
+      ],
+      "size": [
+        13,
+        19,
+        30
+      ],
+      "link": "body"
+    },
+    {
+      "id": "max98357a",
+      "center": [
+        18.5,
+        44,
+        144
+      ],
+      "size": [
+        9,
+        21,
+        24
+      ],
+      "link": "body"
+    },
+    {
+      "id": "bmi270",
+      "center": [
+        18.5,
+        0,
+        150
+      ],
+      "size": [
+        10,
+        17,
+        16
+      ],
+      "link": "body"
+    },
+    {
+      "id": "ds3231",
+      "center": [
+        18.5,
+        0,
+        109
+      ],
+      "size": [
+        13,
+        40,
+        24
+      ],
+      "link": "body"
+    },
+    {
+      "id": "fuse",
+      "center": [
+        18.5,
+        -27,
+        103
+      ],
+      "size": [
+        13,
+        11,
+        31
+      ],
+      "link": "body"
+    },
+    {
+      "id": "amoled_31261",
+      "center": [
+        30,
+        0,
+        258
+      ],
+      "size": [
+        11,
+        50,
+        50
+      ],
+      "link": "pitch"
+    },
+    {
+      "id": "voice_speaker",
+      "center": [
+        -43,
+        0,
+        258
+      ],
+      "size": [
+        10,
+        28,
+        18
+      ],
+      "link": "pitch"
+    },
+    {
+      "id": "pitch_sg90",
+      "center": [
+        6,
+        29,
+        258
+      ],
+      "size": [
+        35,
+        30,
+        15
+      ],
+      "link": "pitch"
+    },
+    {
+      "id": "left_touch",
+      "center": [
+        9,
+        20,
+        294
+      ],
+      "size": [
+        17,
+        14,
+        6
+      ],
+      "link": "pitch"
+    },
+    {
+      "id": "left_arm_ser0046",
+      "center": [
+        6,
+        50,
+        171
+      ],
+      "size": [
+        35,
+        32,
+        15
+      ],
+      "link": "body"
+    },
+    {
+      "id": "left_hip_mg90s",
+      "center": [
+        5,
+        21,
+        66
+      ],
+      "size": [
+        34,
+        30,
+        14
+      ],
+      "link": "body"
+    },
+    {
+      "id": "left_ankle_mg90s",
+      "center": [
+        0,
+        34,
+        30
+      ],
+      "size": [
+        30,
+        34,
+        14
+      ],
+      "link": "left_hip"
+    },
+    {
+      "id": "left_sole_switch",
+      "center": [
+        23,
+        34,
+        3.5
+      ],
+      "size": [
+        7,
+        11,
+        6
+      ],
+      "link": "left_ankle"
+    },
+    {
+      "id": "right_touch",
+      "center": [
+        9,
+        -20,
+        294
+      ],
+      "size": [
+        17,
+        14,
+        6
+      ],
+      "link": "pitch"
+    },
+    {
+      "id": "right_arm_ser0046",
+      "center": [
+        6,
+        -50,
+        171
+      ],
+      "size": [
+        35,
+        32,
+        15
+      ],
+      "link": "body"
+    },
+    {
+      "id": "right_hip_mg90s",
+      "center": [
+        5,
+        -21,
+        66
+      ],
+      "size": [
+        34,
+        30,
+        14
+      ],
+      "link": "body"
+    },
+    {
+      "id": "right_ankle_mg90s",
+      "center": [
+        0,
+        -34,
+        30
+      ],
+      "size": [
+        30,
+        34,
+        14
+      ],
+      "link": "right_hip"
+    },
+    {
+      "id": "right_sole_switch",
+      "center": [
+        23,
+        -34,
+        3.5
+      ],
+      "size": [
+        7,
+        11,
+        6
+      ],
+      "link": "right_ankle"
+    }
+  ]
+}

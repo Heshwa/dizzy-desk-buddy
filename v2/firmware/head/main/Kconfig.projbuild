@@ -18,4 +18,16 @@ config DIZZY_ALLOW_FLOOR
   bool "Enable floor arming after the gait trial"
   depends on DIZZY_ALLOW_MOTORS
   default n
+config DIZZY_SER0046
+  bool "Calibrated SER0046 shoulders with arms vertical at 82 degrees from midpoint"
+  depends on DIZZY_ALLOW_MOTORS
+  default n
+config DIZZY_M2_GAIT
+  bool "M2 experimental 21-cycle sequence on qualified supported rig only"
+  depends on DIZZY_ALLOW_FLOOR && DIZZY_SER0046
+  default n
+config DIZZY_M2_LIGHT
+  bool "Light calibration for the 95 percent mass rig only"
+  depends on DIZZY_M2_GAIT
+  default n
 endmenu

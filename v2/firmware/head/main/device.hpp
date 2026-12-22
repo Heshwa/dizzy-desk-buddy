@@ -31,7 +31,7 @@ extern char status_text[100];
 
 bool board_init();
 uint8_t board_buttons();
-void board_servo(bool enabled, const float *angles);
+bool board_servo(bool enabled, const float *angles);
 bool board_imu(float &tilt);
 float board_battery();
 time_t board_rtc_read();

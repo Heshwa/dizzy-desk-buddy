@@ -1,0 +1,21 @@
+{
+  "samples": 5350,
+  "checked_poses": 460,
+  "boolean_tests": 7686,
+  "overlaps_mm3_and_time": {},
+  "forward_mm": 312.62,
+  "drift_mm": 17.4,
+  "max_tilt_deg": 10.2,
+  "wave_peak_deg": 162.94,
+  "wave_strokes": 3,
+  "fingertip_mm": [
+    201.15,
+    206.26
+  ],
+  "palm_mm": [
+    187.36,
+    191.37
+  ],
+  "eye_line_mm": 196.2,
+  "final_arm_deg": 0.0
+}

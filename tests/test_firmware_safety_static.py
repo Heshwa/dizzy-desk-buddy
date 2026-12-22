@@ -20,7 +20,10 @@ def test_fault_clear_requires_fresh_upright_imu_read():
     body = SAFETY[start:SAFETY.index('\n}\n', start)]
     assert 'read_imu(tilt)' in body
     assert 'tilt <= kArmMaxTiltDegrees' in body
-    assert 'stop_switch_pressed' in body and 'battery_ok(battery_volts)' in body
+    assert '!io_ready || stop_switch_pressed || !battery_can_start(battery_volts)' in body
+    start_guard = re.search(r'bool battery_can_start\(float volts\)\s*\{([^}]+)', SAFETY)
+    assert start_guard and 'battery_ok(volts) && volts >= kStartBatteryVolts' in start_guard.group(1)
+    assert 'kStartBatteryVolts = 7.65f' in SAFETY
     assert 'kArmMaxTiltDegrees = 12.0f' in SAFETY
 
 
@@ -40,6 +43,6 @@ def test_arm_key_clears_fault_only_through_the_guarded_helper():
 
 
 def test_motor_outputs_and_floor_mode_default_off():
-    for symbol in ('DIZZY_ALLOW_MOTORS', 'DIZZY_ALLOW_FLOOR'):
+    for symbol in ('DIZZY_ALLOW_MOTORS', 'DIZZY_ALLOW_FLOOR', 'DIZZY_SER0046', 'DIZZY_M2_GAIT'):
         block = re.search(rf'config {symbol}\n(.*?)(?=\nconfig |\nendmenu)', KCONFIG, re.S).group(1)
         assert 'default n' in block

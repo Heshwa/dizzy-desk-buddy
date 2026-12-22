@@ -1,0 +1,162 @@
+[
+  {
+    "forward_mm": 295.741,
+    "side_mm": 17.634,
+    "settle": [
+      293.007,
+      300.853,
+      293.702,
+      295.181,
+      295.741,
+      295.741
+    ],
+    "peak_tilt": 10.087,
+    "wave": 162.941,
+    "fell": false,
+    "case": "repeat",
+    "friction": 0.78,
+    "mass_factor": 1,
+    "torque_factor": 1,
+    "reached": false
+  },
+  {
+    "forward_mm": 291.151,
+    "side_mm": 24.794,
+    "settle": [
+      287.488,
+      296.525,
+      289.089,
+      291.449,
+      291.151,
+      291.151
+    ],
+    "peak_tilt": 13.46,
+    "wave": 162.941,
+    "fell": false,
+    "case": "less grip",
+    "friction": 0.72,
+    "mass_factor": 1,
+    "torque_factor": 1,
+    "reached": false
+  },
+  {
+    "forward_mm": 297.585,
+    "side_mm": 2.024,
+    "settle": [
+      296.512,
+      303.365,
+      300.666,
+      303.294,
+      297.61,
+      297.585
+    ],
+    "peak_tilt": 10.121,
+    "wave": 162.941,
+    "fell": false,
+    "case": "more grip",
+    "friction": 0.84,
+    "mass_factor": 1,
+    "torque_factor": 1,
+    "reached": false
+  },
+  {
+    "forward_mm": 290.398,
+    "side_mm": 15.245,
+    "settle": [
+      290.832,
+      295.199,
+      287.408,
+      287.877,
+      290.398,
+      290.398
+    ],
+    "peak_tilt": 13.971,
+    "wave": 162.941,
+    "fell": false,
+    "case": "lighter",
+    "friction": 0.78,
+    "mass_factor": 0.95,
+    "torque_factor": 1,
+    "reached": false
+  },
+  {
+    "forward_mm": 313.017,
+    "side_mm": 11.095,
+    "settle": [
+      294.125,
+      297.105,
+      311.947,
+      313.017,
+      313.017,
+      313.017
+    ],
+    "peak_tilt": 11.184,
+    "wave": 162.941,
+    "fell": false,
+    "case": "heavier",
+    "friction": 0.78,
+    "mass_factor": 1.05,
+    "torque_factor": 1,
+    "reached": true
+  },
+  {
+    "forward_mm": 293.971,
+    "side_mm": 11.058,
+    "settle": [
+      292.529,
+      298.099,
+      304.699,
+      291.362,
+      293.971,
+      293.971
+    ],
+    "peak_tilt": 11.121,
+    "wave": 162.941,
+    "fell": false,
+    "case": "torque loss",
+    "friction": 0.78,
+    "mass_factor": 1,
+    "torque_factor": 0.9,
+    "reached": false
+  },
+  {
+    "forward_mm": 293.845,
+    "side_mm": 16.092,
+    "settle": [
+      293.251,
+      299.299,
+      292.942,
+      298.288,
+      293.845,
+      293.845
+    ],
+    "peak_tilt": 11.154,
+    "wave": 162.941,
+    "fell": false,
+    "case": "combined",
+    "friction": 0.72,
+    "mass_factor": 1.05,
+    "torque_factor": 0.9,
+    "reached": false
+  },
+  {
+    "forward_mm": 295.741,
+    "side_mm": 17.634,
+    "settle": [
+      293.007,
+      300.853,
+      293.702,
+      295.181,
+      295.741,
+      295.741
+    ],
+    "peak_tilt": 10.087,
+    "wave": 162.941,
+    "fell": false,
+    "case": "repeat 2",
+    "friction": 0.78,
+    "mass_factor": 1,
+    "torque_factor": 1,
+    "reached": false
+  }
+]

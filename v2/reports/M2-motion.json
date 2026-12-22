@@ -1,0 +1,128 @@
+{
+  "fell": false,
+  "max_tilt": 13.084323890987326,
+  "samples": 6800,
+  "course_delta_mm": [
+    300.4724,
+    12.7232,
+    0.0
+  ],
+  "first_300mm_s": 19.016,
+  "cycles": 21,
+  "stop_error_mm": 0.4724,
+  "hold_s": [
+    23,
+    33.6
+  ],
+  "hold_drift_mm": 0.0,
+  "furthest_forward_before_dance_mm": 307.5241,
+  "ten_cycle_forward_mm": 140.398,
+  "phases": {
+    "shuffle": {
+      "delta_mm": [
+        306.97,
+        12.48,
+        1.15
+      ],
+      "peak_degrees": {
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "left_arm": 22.049,
+        "right_arm": 22.049,
+        "left_hip": 12.682,
+        "right_hip": 12.59,
+        "left_ankle": 13.681,
+        "right_ankle": 13.653
+      }
+    },
+    "sway": {
+      "delta_mm": [
+        0.0,
+        1.41,
+        0.59
+      ],
+      "peak_degrees": {
+        "yaw": 17.68,
+        "pitch": 5.387,
+        "left_arm": 29.609,
+        "right_arm": 29.609,
+        "left_hip": 0.0,
+        "right_hip": 0.0,
+        "left_ankle": 9.829,
+        "right_ankle": 9.829
+      }
+    },
+    "heel": {
+      "delta_mm": [
+        0.01,
+        -0.23,
+        -0.1
+      ],
+      "peak_degrees": {
+        "yaw": 3.169,
+        "pitch": 8.975,
+        "left_arm": 62.368,
+        "right_arm": 62.373,
+        "left_hip": 0.0,
+        "right_hip": 0.0,
+        "left_ankle": 7.225,
+        "right_ankle": 7.214
+      }
+    },
+    "bounce": {
+      "delta_mm": [
+        -0.0,
+        0.3,
+        0.13
+      ],
+      "peak_degrees": {
+        "yaw": 13.404,
+        "pitch": 8.563,
+        "left_arm": 44.908,
+        "right_arm": 44.908,
+        "left_hip": 0.005,
+        "right_hip": 0.0,
+        "left_ankle": 8.933,
+        "right_ankle": 8.938
+      }
+    },
+    "wave": {
+      "delta_mm": [
+        -0.0,
+        -0.01,
+        -0.0
+      ],
+      "peak_degrees": {
+        "yaw": 0.037,
+        "pitch": 0.021,
+        "left_arm": 0.165,
+        "right_arm": 162.941,
+        "left_hip": 0.0,
+        "right_hip": 0.0,
+        "left_ankle": 0.024,
+        "right_ankle": 0.024
+      }
+    }
+  },
+  "wave_peaks_deg_fingertip_palm_eye_mm": [
+    [
+      162.94,
+      296.64,
+      276.65,
+      275.97
+    ],
+    [
+      162.94,
+      296.64,
+      276.65,
+      275.97
+    ],
+    [
+      162.94,
+      296.64,
+      276.65,
+      275.97
+    ]
+  ],
+  "end_right_arm_deg": 6.69707527777967e-06
+}

@@ -1,0 +1,35 @@
+Item,Joint,X mm,Y mm,Z mm,Depth X,Width Y,Height Z,Mass allowance g,Mount
+Talk,body,51.05,0,170,9,9,9,5,Behind return key
+Music_speaker,body,51,0,136,14,29,29,15,Rear shoulder of grille
+left_SER0046,body,0,52,178,14,34,35,13,"Shoulder pocket, shaft outward"
+left_hip_MG90S,body,6,35,102,34,30,14,14,Insert through underside before retaining plate
+right_SER0046,body,0,-52,178,14,34,35,13,"Shoulder pocket, shaft outward"
+right_hip_MG90S,body,6,-35,102,34,30,14,14,Insert through underside before retaining plate
+yaw_SG90,body,6,0,192,34,14,30,10,Top cradle
+Master,body,-43,-24,143,14,16,18,7,Rear round switch
+Stop,body,-42,24,143,16,20,22,12,Rear latching disconnect plus sense
+Arm_switch,body,-54,0,149,8,9,9,5,Rear momentary
+Pack_liner,body,-11,0,119.25,36,68,2,2,"Compliant liner on flat bed, keep strap slots open"
+Pack,body,-11,0,130.25,37.5,69,19.5,92,"GEB 2S1P 1500 mAh 10C protected. Maximum dimensions, nominal mass. Leads and plug separate."
+PCA9685,body,-28,0,169.5,18,67,29,16,Driver carrier
+Leg_regulator,body,0,-25,154,23,42,12,12,"Power shelf, four MG90S only"
+Upper_regulator,body,0,17,154,23,40,12,12,Two neck and two shoulder servos only
+Logic_regulator,body,0,16,169,16,28,14,6,Separate logic branch
+RTC,body,40,0,170,11,33,20,6,Cell outward
+MAX98357A,body,0,-23,171,12,20,18,5,I2S amplifier
+Fuse,body,-44,0,126,13,29,10,5,Inside removable rear cover
+WROOM,body,26,-25,144,15,32,57,14,"Logic rack, USB downward"
+MCP23017,body,26,10,151,15,31,30,7,Logic rack
+ADS1115,body,26,10,126,15,28,20,5,Logic rack
+BMI270,body,24,36,143,11,16,20,3,"Body datum, Z upright"
+right_touch,pitch,18,-22,309.5,17,15,5,2,Support board behind crown. Check electrode coupling and adjust before bonding.
+left_touch,pitch,18,22,309.5,17,15,5,2,Support board behind crown. Check electrode coupling and adjust before bonding.
+pitch_SG90,pitch,-6,30,274,34,30,14,10,Shaft points toward fork
+Voice_speaker,pitch,-48,0,274,10,27,18,8,Rear vent with foam seat
+AMOLED_31261,pitch,43.8,0,274,10.4,48.96,48.96,25,Three M2.0-H3.5 standoffs
+H2_plug,pitch,31.5,0,255.32,13,22,6,2,Right angle 8-way plug keep-out
+USB_C,pitch,44,-25.1,274,7,1,10,0,Allow plug with display removed
+left_ankle_MG90S,left_hip,0,69,36,30,34,14,14,Shaft faces rear
+left_sole_switch,left_ankle,9,66,5,8,13,9,2,Compression boss on top of tread. Verify force and travel under real loads.
+right_ankle_MG90S,right_hip,0,-69,36,30,34,14,14,Shaft faces rear
+right_sole_switch,right_ankle,9,-66,5,8,13,9,2,Compression boss on top of tread. Verify force and travel under real loads.

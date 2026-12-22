@@ -1,0 +1,15 @@
+{
+  "active_mm": 43.76,
+  "display_px": 466,
+  "opening_mm": 46.6,
+  "mask_mm": 59.6,
+  "eye_size_mm": [
+    14.837,
+    15.401
+  ],
+  "eye_centre_z_mm": 275.972017167382,
+  "span_mm": 36.24755364806867,
+  "maximum_radius_mm": 18.80808771638295,
+  "blink_boundaries": "pass",
+  "scope": "idle marks only, excluding clock, text, controls and other expressions"
+}

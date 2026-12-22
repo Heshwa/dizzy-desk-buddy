@@ -1,0 +1,238 @@
+{
+  "passed": true,
+  "faces": [
+    {
+      "id": 0,
+      "name": "Soft smile",
+      "style": "Mint",
+      "max_radius_px": 197.09,
+      "distinct_frames": 11
+    },
+    {
+      "id": 1,
+      "name": "Big grin",
+      "style": "Mint",
+      "max_radius_px": 189.64,
+      "distinct_frames": 11
+    },
+    {
+      "id": 2,
+      "name": "Curious tilt",
+      "style": "Mint",
+      "max_radius_px": 200.66,
+      "distinct_frames": 11
+    },
+    {
+      "id": 3,
+      "name": "Playful wink",
+      "style": "Mint",
+      "max_radius_px": 197.09,
+      "distinct_frames": 11
+    },
+    {
+      "id": 4,
+      "name": "Starry eyes",
+      "style": "Mint",
+      "max_radius_px": 184.7,
+      "distinct_frames": 11
+    },
+    {
+      "id": 5,
+      "name": "Head in clouds",
+      "style": "Mint",
+      "max_radius_px": 179.63,
+      "distinct_frames": 11
+    },
+    {
+      "id": 6,
+      "name": "Found you",
+      "style": "Mint",
+      "max_radius_px": 205.46,
+      "distinct_frames": 11
+    },
+    {
+      "id": 7,
+      "name": "Warm hug",
+      "style": "Mint",
+      "max_radius_px": 165.12,
+      "distinct_frames": 11
+    },
+    {
+      "id": 8,
+      "name": "Pixel smile",
+      "style": "Pixel",
+      "max_radius_px": 197.09,
+      "distinct_frames": 11
+    },
+    {
+      "id": 9,
+      "name": "High score",
+      "style": "Pixel",
+      "max_radius_px": 189.64,
+      "distinct_frames": 11
+    },
+    {
+      "id": 10,
+      "name": "Thinking squares",
+      "style": "Pixel",
+      "max_radius_px": 200.66,
+      "distinct_frames": 11
+    },
+    {
+      "id": 11,
+      "name": "Pixel wink",
+      "style": "Pixel",
+      "max_radius_px": 197.09,
+      "distinct_frames": 11
+    },
+    {
+      "id": 12,
+      "name": "Power up",
+      "style": "Pixel",
+      "max_radius_px": 184.7,
+      "distinct_frames": 11
+    },
+    {
+      "id": 13,
+      "name": "Sleep mode",
+      "style": "Pixel",
+      "max_radius_px": 179.63,
+      "distinct_frames": 11
+    },
+    {
+      "id": 14,
+      "name": "Surprise!",
+      "style": "Pixel",
+      "max_radius_px": 205.46,
+      "distinct_frames": 11
+    },
+    {
+      "id": 15,
+      "name": "Pixel heart",
+      "style": "Pixel",
+      "max_radius_px": 169.92,
+      "distinct_frames": 11
+    },
+    {
+      "id": 16,
+      "name": "Moonbeam",
+      "style": "Starlight",
+      "max_radius_px": 197.09,
+      "distinct_frames": 11
+    },
+    {
+      "id": 17,
+      "name": "Sunburst",
+      "style": "Starlight",
+      "max_radius_px": 189.64,
+      "distinct_frames": 11
+    },
+    {
+      "id": 18,
+      "name": "Little detective",
+      "style": "Starlight",
+      "max_radius_px": 200.66,
+      "distinct_frames": 11
+    },
+    {
+      "id": 19,
+      "name": "Side-eye",
+      "style": "Starlight",
+      "max_radius_px": 197.09,
+      "distinct_frames": 11
+    },
+    {
+      "id": 20,
+      "name": "Twinkle",
+      "style": "Starlight",
+      "max_radius_px": 184.7,
+      "distinct_frames": 11
+    },
+    {
+      "id": 21,
+      "name": "Dream time",
+      "style": "Starlight",
+      "max_radius_px": 179.63,
+      "distinct_frames": 11
+    },
+    {
+      "id": 22,
+      "name": "Wide awake",
+      "style": "Starlight",
+      "max_radius_px": 205.46,
+      "distinct_frames": 11
+    },
+    {
+      "id": 23,
+      "name": "Heart orbit",
+      "style": "Starlight",
+      "max_radius_px": 165.12,
+      "distinct_frames": 11
+    },
+    {
+      "id": 24,
+      "name": "Idle",
+      "style": "Status",
+      "max_radius_px": 218.76,
+      "distinct_frames": 2
+    },
+    {
+      "id": 25,
+      "name": "Recording",
+      "style": "Status",
+      "max_radius_px": 206.71,
+      "distinct_frames": 11
+    },
+    {
+      "id": 26,
+      "name": "Thinking",
+      "style": "Status",
+      "max_radius_px": 198.09,
+      "distinct_frames": 1
+    },
+    {
+      "id": 27,
+      "name": "Speaking",
+      "style": "Status",
+      "max_radius_px": 193.71,
+      "distinct_frames": 11
+    },
+    {
+      "id": 28,
+      "name": "Alarm",
+      "style": "Status",
+      "max_radius_px": 193.71,
+      "distinct_frames": 1
+    },
+    {
+      "id": 29,
+      "name": "Fault",
+      "style": "Status",
+      "max_radius_px": 178.44,
+      "distinct_frames": 1
+    }
+  ],
+  "samples_per_face": 265,
+  "step_ms": 20,
+  "checked": [
+    "voice states",
+    "blink",
+    "neck",
+    "both arms",
+    "tempo",
+    "stopwatch",
+    "focus",
+    "phone transport",
+    "tap and stroke",
+    "wave",
+    "sway",
+    "heel",
+    "bounce",
+    "M2 shuffle",
+    "quiet",
+    "alarm",
+    "fault latch",
+    "duration validation",
+    "camera unavailable"
+  ]
+}

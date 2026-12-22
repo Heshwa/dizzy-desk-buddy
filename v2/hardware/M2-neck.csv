@@ -1,0 +1,14 @@
+termination,signal,head,body,trial_insulated_OD_mm
+H2-1,LOGIC_5V,VBUS,Logic converter through programming isolation,1.05
+H2-2,GND,Head return,Logic ground to star,1.05
+H2-3,I2C_3V3,3V3 and touch VCC,Sensor and driver logic supply,0.75
+H2-4,UART_HEAD_TX,TX43,WROOM RX2 GPIO16,0.75
+H2-5,UART_HEAD_RX,RX44,WROOM TX2 GPIO17,0.75
+H2-6,PWM_DISABLE,IO16,PCA9685 OE with pull-up,0.75
+H2-7,BODY_SDA,IO17,Body bus SDA,0.75
+H2-8,BODY_SCL,IO18,Body bus SCL,0.75
+PITCH-S,PITCH,SG90 signal,PCA channel 1,0.75
+PITCH-V,UPPER_5V,SG90 supply,Upper rail after cut,1.05
+PITCH-G,GND,SG90 return,Motor return to star,1.05
+CAP-L,CROWN_LEFT,Left active-low touch output,MCP23017 GPA1,0.75
+CAP-R,CROWN_RIGHT,Right active-low touch output,MCP23017 GPA2,0.75

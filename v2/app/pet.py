@@ -1,7 +1,7 @@
 """V2 simulator device. The real controller uses a parallel firmware action endpoint."""
 import time
 from dizzy.core import DeviceError, Dizzy
-from .native import MOTION, pose
+from .native import M2_SECONDS, MOTION, pose, walk_m2
 
 EVENT_DEFAULTS = {'pet': [0, 1], 'greeting': [7, 15, 23], 'win': [4, 12, 20]}
 STATUSES = {'recording': 25, 'thinking': 26, 'speaking': 27, 'alarm': 28, 'fault': 29}
@@ -62,6 +62,26 @@ class Pet(Dizzy):
             self.last_visual = face
         return face, round((now - self.visual_started) * 1000)
 
+    def pose_arms(self, name, autonomous=False):
+        if name != 'wave':
+            if self.motion == 'wave':
+                self.motion = 'rest'
+            return super().pose_arms(name, autonomous)
+        if self.motion_fault or self.settings['quiet'] or self.ringing:
+            return
+        super().pose_arms('rest')
+        self.execute('motion_play', {'name': 'wave'})
+
+    def stop_motion(self):
+        self.leg_armed = False
+        self.motion = 'rest'
+        self.arm_sequence.clear()
+        self.arm_pose = 'rest'
+        self.arm_targets = [0., 0.]
+        self.arms = [0., 0.]
+        self.target = self.head = self.pitch_target = self.pitch = 0.
+        self.return_at = 0
+
     def tick(self, face_offset=None):
         previous = self.last_motion_tick
         try:
@@ -70,25 +90,31 @@ class Pet(Dizzy):
             # An offline double tap reports delivery state and must not interrupt the clock.
             pass
         now = self.motion_now()
-        if self.settings['quiet'] or self.ringing or now >= self.motion_until:
+        if self.settings['quiet'] or self.ringing or self.motion_fault:
+            self.stop_motion()
+        elif now >= self.motion_until:
             self.motion = 'rest'
         dt = min(max(now - previous, 0), 0.1)
         self.pitch += max(-dt*60, min(dt*60, self.pitch_target-self.pitch))
         # The animated robot uses the same joint limits as the firmware.
-        target = [self.head, self.pitch, *[min(90, v) for v in self.arms], 0, 0, 0, 0]
-        if self.motion != 'rest':
+        target = [self.head, self.pitch, *self.arms, 0, 0, 0, 0]
+        if self.motion == 'shuffle':
+            target = walk_m2(now - self.motion_started)
+        elif self.motion != 'rest':
             target = pose(self.motion, now - self.motion_started, self.settings['tempo'])
         if self.motion_fault:
             target = [0.] * 8
         for axis, angle in enumerate(target):
-            speed = (75 if axis < 4 else 120) * dt
+            speed = 90 * dt
             self.angles[axis] += max(-speed, min(speed, angle-self.angles[axis]))
 
     def status(self):
         state = super().status()
         face, phase = self.visual()
-        state.update(face=face, phase=phase, favorites=self.settings['favorites'],
+        state.update(arm_degrees=dict(zip(('left','right'), self.angles[2:4])),
+            face=face, phase=phase, favorites=self.settings['favorites'],
             reactions=self.settings['reactions'], angles=self.angles[:], motion=self.motion,
+            motion_elapsed=max(0., self.motion_now()-self.motion_started) if self.motion != 'rest' else 0.,
             floor=self.floor, armed=self.leg_armed, fault=self.motion_fault, bpm=self.settings['tempo'],
             stopwatch=self.stopwatch_saved + (self.motion_now()-self.stopwatch_at if self.stopwatch_at is not None else 0))
         return state
@@ -133,39 +159,50 @@ class Pet(Dizzy):
             side = args.get('side')
             if side not in ('left', 'right'):
                 raise DeviceError('Choose left or right.')
-            angle = self.number(args.get('degrees', 65), 0, 90)
+            angle = self.number(args.get('degrees', 160), 0, 164)
             target = [angle, 0] if side == 'left' else [0, angle]
             now = self.motion_now()
-            self.arm_sequence = [(now, *target), (now+2, 0, 0)]
+            self.arm_sequence = [(now, *target), (now+max(2,angle/65+1), 0, 0)]
             return {'side': side, 'degrees': angle}
+        if action == 'quiet_set':
+            result = super().execute(action, args)
+            if self.settings['quiet']:
+                self.stop_motion()
+            return result
         if action == 'floor_select':
             self.floor = args.get('enabled') is True
-            self.leg_armed = False
-            self.motion = 'rest'
+            self.stop_motion()
             return {'floor': self.floor}
         if action == 'motion_arm':
-            if not self.floor or not args.get('local'):
+            if self.ringing or self.settings['quiet']:
+                raise DeviceError('Stop the alarm or turn off quiet mode first.')
+            if not self.floor or args.get('local') is not True:
                 raise DeviceError('Select floor mode and arm on the local controls.')
             self.motion_fault = ''
             self.leg_armed = True
             return {'armed': True}
         if action in ('motion_stop', 'motion_fault'):
-            self.motion = 'rest'
-            self.leg_armed = False
-            self.motion_fault = str(args.get('reason', 'Motor stop')) if action == 'motion_fault' else ''
+            self.stop_motion()
+            if action == 'motion_fault':
+                self.motion_fault = str(args.get('reason') or 'Motor stop')
             return {'armed': False}
         if action == 'motion_play':
             name = args.get('name')
+            if self.motion_fault:
+                raise DeviceError('Clear the motor fault on the local controls.')
             if name not in MOTION or name == 'rest':
                 raise DeviceError('Choose a dance, shuffle or wave.')
             if name != 'wave' and not (self.floor and self.leg_armed and not self.motion_fault):
                 raise DeviceError('Arm floor motion locally first.')
             if self.settings['quiet'] or self.ringing:
                 raise DeviceError('Stop the alarm or turn off quiet mode first.')
+            duration = 8.4 if name == 'wave' else 60
+            seconds = self.number(args.get('seconds', duration), 1, 60)
+            if name == 'shuffle':
+                seconds = M2_SECONDS
             self.motion = name
             self.motion_started = self.motion_now()
-            duration = 1200 / self.settings['tempo'] if name == 'shuffle' else 60 if name != 'wave' else 3
-            self.motion_until = self.motion_started + self.number(args.get('seconds', duration), 1, 60)
+            self.motion_until = self.motion_started + seconds
             return {'motion': name}
         if action == 'tempo_tap':
             now = self.motion_now()

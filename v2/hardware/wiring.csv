@@ -9,11 +9,15 @@ GND,Star return,S3 WROOM MAX I2C regulators and servos,Separate high-current ret
 I2C_3V3,S3 regulated 3.3V,I2C breakout VCC and bus pullups,Check S3 3.3V budget and module pullups
 BODY_SDA,S3 GPIO17,PCA9685+MCP23017+BMI270+ADS1115+DS3231 SDA,Body address map 40/20/69/48/68 in hex
 BODY_SCL,S3 GPIO18,PCA9685+MCP23017+BMI270+ADS1115+DS3231 SCL,100 kHz effective pullups once
-PWM_DISABLE,S3 GPIO16 open-drain,PCA9685 OE,External pull-up and released when MCU off
+PWM_DISABLE,S3 GPIO16 open-drain,PCA9685 OE,4.7k to logic 3.3V after checking for and removing conflicting OE pulldown. Measure HIGH during reset
+MOTOR_DISTRIBUTION,Motor buck 5V and return,Fused rated distribution to servo supply leads,Only signals and common ground required from PCA. Do not feed eight servo currents through a breadboard
+MCP_STRAPS,MCP23017 A0 A1 A2 to ground and RESET pulled to 3.3V,Address 0x20,Verify module straps before power
+ADC_STRAP,ADS1115 ADDR to ground,Address 0x48,AIN0 is the battery divider
+IMU_STRAP,7Semi BMI270 default address,Address 0x69,0x68 conflicts with DS3231
 YAW,PCA channel 0,Head yaw SG90 signal,Trim in guarded rig
 PITCH,PCA channel 1,Head pitch SG90 signal,Trim in guarded rig
-LEFT_ARM,PCA channel 2,Left SG90 signal,Trim in guarded rig
-RIGHT_ARM,PCA channel 3,Right SG90 signal,Trim in guarded rig
+LEFT_ARM,PCA channel 2,Left SER0046 signal,Calibrate mirrored travel first. Isolate spare feedback lead
+RIGHT_ARM,PCA channel 3,Right SER0046 signal,Calibrate mirrored travel first. Isolate spare feedback lead
 LEFT_HIP,PCA channel 4,Left MG90S hip signal,Validate safe limits and torque before floor arming
 RIGHT_HIP,PCA channel 5,Right MG90S hip signal,Validate safe limits and torque before floor arming
 LEFT_ANKLE,PCA channel 6,Left MG90S ankle signal,Validate safe limits and torque before floor arming

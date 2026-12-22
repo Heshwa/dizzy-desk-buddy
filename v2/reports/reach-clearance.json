@@ -1,0 +1,51 @@
+{
+  "parts": 29,
+  "boxes": 30,
+  "threshold_mm3": 0.01,
+  "invalid": [],
+  "devices": [],
+  "mounts": [],
+  "prints": [],
+  "samples": {
+    "fork": {
+      "count": 42,
+      "failures": []
+    },
+    "neck": {
+      "count": 42,
+      "failures": []
+    },
+    "raised": {
+      "count": 168,
+      "failures": []
+    },
+    "arms": {
+      "count": 83,
+      "failures": []
+    },
+    "left_ankle": {
+      "count": 25,
+      "failures": []
+    },
+    "left_hip": {
+      "count": 25,
+      "failures": []
+    },
+    "legs": {
+      "count": 150,
+      "failures": []
+    },
+    "right_ankle": {
+      "count": 25,
+      "failures": []
+    },
+    "right_hip": {
+      "count": 25,
+      "failures": []
+    },
+    "pack": {
+      "count": 36,
+      "failures": []
+    }
+  }
+}

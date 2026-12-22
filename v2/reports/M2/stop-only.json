@@ -1,0 +1,16 @@
+{
+  "forward_mm": 300.47239,
+  "side_mm": 12.72319,
+  "peak_tilt_deg": 13.084323890987326,
+  "fell": false,
+  "hold_s": [
+    23,
+    54.4
+  ],
+  "xyz_hold_range_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "frames": 1360
+}

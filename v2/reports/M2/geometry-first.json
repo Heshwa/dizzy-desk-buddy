@@ -1,0 +1,191 @@
+{
+  "invalid": [],
+  "prints": 42,
+  "envelopes": 33,
+  "tests": {
+    "static": 1,
+    "fork": 42,
+    "neck": 42,
+    "neck_wire": 42,
+    "wave": 168,
+    "arms": 83,
+    "left_ankle": 35,
+    "left_hip": 35,
+    "feet": 105,
+    "right_ankle": 35,
+    "right_hip": 35,
+    "motor_insertion": 112,
+    "pack": 41
+  },
+  "threshold_mm3": 0.01,
+  "failures": {
+    "static | Service_cover | left_waist": {
+      "mm3": 41.355,
+      "at": 0,
+      "bounds": [
+        -42.36,
+        47.25,
+        120.5,
+        -35.0,
+        53.5,
+        122.7
+      ]
+    },
+    "static | Service_cover | right_waist": {
+      "mm3": 40.985,
+      "at": 0,
+      "bounds": [
+        -42.36,
+        -53.5,
+        120.5,
+        -35.0,
+        -47.25,
+        122.7
+      ]
+    },
+    "static | Breastplate | left_waist": {
+      "mm3": 39.969,
+      "at": 0,
+      "bounds": [
+        35.0,
+        47.25,
+        120.5,
+        42.36,
+        53.5,
+        122.7
+      ]
+    },
+    "static | Breastplate | right_waist": {
+      "mm3": 41.075,
+      "at": 0,
+      "bounds": [
+        35.0,
+        -53.5,
+        120.5,
+        42.36,
+        -47.25,
+        122.7
+      ]
+    },
+    "static | Spine | left_waist": {
+      "mm3": 25.247,
+      "at": 0,
+      "bounds": [
+        -35.0,
+        50.01,
+        120.5,
+        35.0,
+        53.5,
+        122.7
+      ]
+    },
+    "static | Spine | right_waist": {
+      "mm3": 24.207,
+      "at": 0,
+      "bounds": [
+        -35.0,
+        -53.5,
+        120.5,
+        35.0,
+        -50.19,
+        122.7
+      ]
+    },
+    "static | left_calf | left_waist": {
+      "mm3": 315.983,
+      "at": 0,
+      "bounds": [
+        -11.0,
+        55.5,
+        100.5,
+        11.0,
+        60.5,
+        111.94
+      ]
+    },
+    "static | right_calf | right_waist": {
+      "mm3": 283.611,
+      "at": 0,
+      "bounds": [
+        -11.0,
+        -60.5,
+        100.5,
+        11.0,
+        -55.5,
+        110.56
+      ]
+    },
+    "static | Fuse | Stop": {
+      "mm3": 6.25,
+      "at": 0,
+      "bounds": [
+        -50.0,
+        14.0,
+        132.0,
+        -37.5,
+        14.5,
+        133.0
+      ]
+    },
+    "left_hip | left_calf | left_waist": {
+      "mm3": 316.099,
+      "at": [
+        -14,
+        18
+      ],
+      "bounds": [
+        -11.2,
+        55.5,
+        100.5,
+        11.0,
+        60.5,
+        111.94
+      ]
+    },
+    "right_ankle | right_shoe | right_ankle_door": {
+      "mm3": 49.115,
+      "at": [
+        14,
+        -18
+      ],
+      "bounds": [
+        -1.0,
+        -92.28,
+        24.5,
+        16.1,
+        -89.54,
+        29.82
+      ]
+    },
+    "right_hip | right_calf | right_waist": {
+      "mm3": 283.611,
+      "at": [
+        0,
+        -18
+      ],
+      "bounds": [
+        -11.0,
+        -60.5,
+        100.5,
+        11.0,
+        -55.5,
+        110.56
+      ]
+    },
+    "left_ankle | left_shoe | left_ankle_door": {
+      "mm3": 49.115,
+      "at": [
+        14,
+        18
+      ],
+      "bounds": [
+        -1.0,
+        89.54,
+        24.5,
+        16.1,
+        92.28,
+        29.82
+      ]
+    }
+  }
+}

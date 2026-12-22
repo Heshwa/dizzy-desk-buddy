@@ -1,0 +1,27 @@
+;FFMETADATA1
+title=Dizzy M1 • Webots simulation
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=22200
+title=Shuffle test
+[CHAPTER]
+TIMEBASE=1/1000
+START=22200
+END=25800
+title=Dance • Sway
+[CHAPTER]
+TIMEBASE=1/1000
+START=25800
+END=29400
+title=Dance • Heel tap
+[CHAPTER]
+TIMEBASE=1/1000
+START=29400
+END=33600
+title=Dance • Bounce
+[CHAPTER]
+TIMEBASE=1/1000
+START=33600
+END=42800
+title=Head-height wave

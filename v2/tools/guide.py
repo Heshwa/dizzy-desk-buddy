@@ -1,0 +1,61 @@
+"""Build the portable guide from the actual schedules and Webots report."""
+from html import escape
+from pathlib import Path
+from decimal import Decimal
+import json,csv
+v=Path(__file__).resolve().parents[1]
+out=v/'reports/M2'
+def rows(file):
+    with (v/'hardware'/('M2-'+file+'.csv')).open() as f:return list(csv.DictReader(f))
+bom=rows('BOM')
+assert len(bom)==35 and all(x['listing'].startswith('https://') for x in bom)
+total=sum(Decimal(x['subtotal_INR'] or 0) for x in bom)
+assert total==Decimal('12496.71')
+def link(url,text):return f'<a href="{escape(url)}">{escape(text)}</a>'
+def table(labels,items):
+    return '<div class=scroll><table><thead><tr>'+''.join('<th>'+h+'</th>' for h in labels)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+str(col)+'</td>' for col in r)+'</tr>' for r in items)+'</tbody></table></div>'
+buy=table(['Part','Qty','Line ₹','Source or enquiry','What to confirm'],(
+    [escape(x['part']),x['quantity'],x['subtotal_INR'] or 'Quote',link(x['listing'],x['supplier']),escape(x['conditions'])] for x in bom))
+wires=table(['Signal','From','To','Integration check'],([escape(c) for c in row.values()] for row in rows('wiring')))
+neck=table(['End','Net','Head','Body','Trial Ø mm'],([escape(c) for c in row.values()] for row in rows('neck')))
+motion=json.loads((out.parent/'M2-motion.json').read_text())
+trials=sum([json.loads((out/(n+'.json')).read_text()) for n in ['sensitivity','battery-trials']],[])
+assert len(trials)==14 and all(t['reached'] for t in trials)
+results=table(['Condition','Preset','Grip','Torque ×','Stop mm','Side mm','Overshoot mm','Peak tilt °'],([r[k] for k in ['case','preset','friction','torque_factor','forward_mm','side_mm','overshoot_mm','peak_tilt']] for r in trials))
+html="""<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Dizzy • Prototype guide</title>
+<style>*{box-sizing:border-box}body{font:16px/1.55 system-ui;color:#183239;background:#f0f5f3;margin:auto;max-width:1180px;padding:3vw}h1,h2{letter-spacing:-.04em;line-height:1.14}h1{font-size:clamp(36px,5vw,64px);margin:.25em 0}header,section{padding:clamp(18px,3.2vw,42px);border-radius:22px;margin-bottom:18px;background:#fff}header{color:#ecfaf5;background:#10323b}p,li{max-width:83ch}li{margin-bottom:9px}header a,header small{color:#98e6d5}nav{display:flex;flex-wrap:wrap;gap:16px}a{color:#006962;text-underline-offset:3px;font-weight:600}small{font-weight:680;letter-spacing:.09em}aside{background:#fff2da;color:#714313;border-radius:12px;padding:15px}h2{font-size:30px;margin-top:0}.scroll{overflow-x:auto;max-height:680px}table{border-spacing:0;font-size:14px;width:100%;text-align:left}th{position:sticky;top:0;background:#e3efea}th,td{padding:10px;border-bottom:1px solid #dae6e2;vertical-align:top}td:first-child{font-weight:600}tr:nth-child(even){background:#f7fafa}td:last-child{min-width:150px}img,video{width:100%;display:block;border-radius:14px;margin:20px 0}video{aspect-ratio:16/10;background:#132932}.pins{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;font-size:clamp(10px,1.6vw,17px);text-align:center}.pins b{padding:11px 0;background:#173f49;border-radius:6px;color:white}.pins b:last-child{background:#a34b23}code{white-space:nowrap}details{padding:10px 0}summary{cursor:pointer;font-weight:650}@media print{.scroll{max-height:none;overflow:visible}table{font-size:9px}td,th{padding:3px}tr{break-inside:avoid}section{padding:0}video{display:none}header,header a,header small{color:black}}</style>
+<header><small>DIZZY  /  V2 M2   •   22 DEC 2026</small><h1>Prototype guide</h1>
+<p>Review the moving model and send the workshop one specification. The full parts order and full print are on hold.</p>
+<nav><a href=#try>Test it</a><a href=#fit>Design</a><a href=#shop>Parts &amp; prices</a><a href=#wire>Wiring</a><a href=#power>Power</a><a href=#test>Results</a><a href=#order>Workshop</a></nav></header>
+<section id=try><h2>01  /  Run it yourself</h2>
+<video controls preload=none poster=Standing.png src=Complete.mp4></video>
+<nav><a href=Webots.mp4>Webots camera</a><a href=Walk-30cm.mp4>Walk &amp; hold</a><a href=Complete.mp4>Motion &amp; faces</a><a href=Dizzy-Studio.html>Interactive 3D</a><a href=http://127.0.0.1:19787>Live Wokwi CLI</a></nav>
+<ol><li><b>Webots</b> · On the configured Mac, open <b>Play M2 Webots.command</b> inside v2. Press Play if paused. Watch the distance label during the walk, the hold from 23 to 33.6 s, three dances and the right-hand wave. Reset the simulation to run it again. For walking alone use <b>Walk 30 cm.command</b>. It stays open when finished.</li>
+<li><b>Wokwi</b> · Open <b>Live Wokwi.command</b> and keep its terminal open. Wait for output disabled. Press Arm with one foot to see a refusal. Turn on both feet and 7.44 V. Arm must still be blocked. Release 7.44 V and arm again. Verify eight pulses. Tap Stop, then rearm and test depletion and tilt separately. Expect zero pulses on every trip. Test Talk twice and both crowns. Filter connections by part or pin. Restart circuit after a disconnect.</li>
+<li>The live controller drives the official Wokwi CLI with a local browser interface. The optional graphical editor uses <b>Wokwi VS Code.command</b> and requires a separate <a href=https://docs.wokwi.com/vscode/getting-started>VS Code license</a>. The fixture uses a DevKit and ideal loads, so it cannot prove real pack or head wiring.</li>
+<li><b>3D and face controls</b> · Drag the offline model, select Face, then Play all 30. Try each clip or the head and arm sliders. Use <b>Try Dizzy 3D.command</b> on the configured Mac and choose Follow panel to exercise the desktop simulator. Manual poses do not run physics.</li></ol></section>
+<section id=fit><h2>02  /  Inspect the fit</h2><img src=Assembly.png alt="Eight views of the mechanical model"><nav><a href=../../cad/m2/output/Fitted_interfaces.step>Fitted STEP</a><a href=../../cad/m2/output/Dizzy_M2.FCStd>FreeCAD source</a><a href=../../cad/m2/output/Tread_pair.step>Tread pair</a><a href=../../cad/m2/output/Fasteners.csv>Fasteners</a><a href=Service.png>Service view</a></nav>
+<p>52 shell parts, 34 hardware spaces and 11 exposed control and ankle details. The STEP uses target dimensions for purchased hardware. Request physical samples of the crown, panel, cuff, horn and tread before printing the body. Check the removable rear cover with the master, stop and arm hardware attached. Remove it before sliding out the isolated battery. Check pan retention, strain relief and switch travel.</p>
+<img src=Display-views.png alt="Panel front and profile"><p>The flush 59.6 mm mask has a 46.6 mm opening. The nominal active diameter is 43.76 mm. All 466 × 466 pixels are addressable. A circular panel still crops its corners. The full disc is geometrically clear through 45° in the tested stack. Verify edge visibility and touch on a real board.</p>
+<img src=Faces.png alt="30 eye and mouth expressions"></section>
+<section id=shop><h2>03  /  Parts and sourcing</h2><aside><b>₹@@TOTAL@@ estimated across 29 priced rows.</b> Six additional quotes cover the protected battery and charger, cut-off, connectors, harness, printing and workshop work. Budget separately for delivery, tax differences and fitting. Prices are estimates and site availability can change.</aside>
+<p>Choose the standard <a href="https://www.dnatechindia.com/waveshare-esp32-s3-touch-amoled-1-75-development.html">Waveshare 31261 at DNA Technology</a>. Its page showed 15 units at ₹4,672.80 including GST. Check the included speaker, header photo and postcode. <a href=https://hubtronics.in/esp32-s3-touch-amoled-1.75>Hubtronics</a> showed zero at ₹3,439. Skip the GPS model.</p>
+<p>The motor total is two SG90, four MG90S and two SER0046. The rows separate reusable test samples from later units. Builder links are enquiry routes for custom parts. Require an itemised answer before paying.</p><a href=../../hardware/M2-BOM.csv>Download the shopping sheet</a>@@BUY@@</section>
+<section id=wire><h2>04  /  Wiring by signal</h2>
+<p>Rear view of 31261 with USB on the right and H2 at the bottom. Pin 1 is at the right. Read the actual silk first. The <a href=https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-1.75/ESP32-S3-Touch-AMOLED-1.75-details-intro.jpg>rear photo</a> and <a href=https://files.waveshare.com/wiki/ESP32-S3-Touch-AMOLED-1.75/ESP32-S3-Touch-AMOLED-1.75.pdf>schematic</a> agree. A <a href=https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75/blob/main/HARDWARE_REFERENCE.md>second manufacturer reference</a> disagrees. Require an unpowered sample check of all eight pins. A mating plug seen from the other side is mirrored.</p>
+<div class=pins><b>8<br>IO18</b><b>7<br>IO17</b><b>6<br>IO16</b><b>5<br>RXD</b><b>4<br>TXD</b><b>3<br>3V3</b><b>2<br>GND</b><b>1<br>VBUS</b></div>
+<h3>Thirteen neck leads</h3>@@NECK@@<h3>Physical wiring schedule</h3><p>Keep logic, upper motors and leg motors on separate positive rails. Return separately to the common star. Avoid feeding motor current through the PCA board. Isolate VBUS before connecting USB. Inspect OE high during reset. The indicator wires on the Wokwi surrogate are for probes only.</p>@@WIRES@@</section>
+<section id=power><h2>05  /  Battery and emergency cut</h2>
+<aside>Never connect a 2S pack to the Waveshare single-cell port. Commission the system at a workshop with motors isolated. Leave motor firmware disabled.</aside>
+<p>Request one factory-protected 7.4 V 2S1P 1500 mAh pack from <a href=https://voltbee.in/custom-battery-packs>VoltBee</a> with a supplier-matched external charger. Use the <a href=https://www.geblipo.com/product/geb-18650-7-4v-1500mah-10c-li-ion-battery-pack-2s1p/>GEB pack</a> as the envelope. Specify 15 A continuous, documented protection and balancing, keyed leads, 37.5 × 69 × 19.5 mm maximum body and 89–95 g. Demand a lead exit drawing and DC load data. Single-unit supply and fit are open.</p>
+<p>The integrator must measure total DC path resistance up to 80 mΩ, input current, fusing, logic brownout, emergency cut of both motor outputs, capacitor discharge, thermal limits and ADC error through power transitions. Keep the pack isolated for charging. Use the <a href=../../hardware/M2-RELEASE.md>detailed isolation and pack specification</a>. Software requires three healthy readings for a start at 7.65 V or above. A reading outside 6.8–8.5 V during operation immediately requests a stop. Protection must also work with software stalled.</p>
+<nav><a href=power.json>81 power outcomes</a><a href=sense.json>Sensor model</a><a href=wokwi-live.json>33 Wokwi checks</a></nav></section>
+<section id=test><h2>06  /  Measured Webots runs</h2>
+<p>The target is 300 mm at rest. The nominal base finished at @@FINAL@@ mm, after reaching @@PEAK@@ mm. There is no physical distance sensor. The acceptance limits are ±0.5 mm nominal, ±5 mm in sensitivity runs and 0.1 mm maximum hold travel. The 5% lighter assembly needs a different commissioning preset. Its mass is entered before the test. No automatic mass detection is fitted.</p>@@TESTS@@
+<p><a href=fixed-profile.json>Single-preset comparison</a> · <a href=geometry.json>Geometry checks</a> · <a href=../TEST-REPORT.md>Full results and failures</a></p></section>
+<section id=order><h2>07  /  Hyderabad workshop handoff</h2>
+<p><a href=https://rolandelectronics.in/contact/>Roland Electronics</a> · 4-3-345/5, Gujarati Galli, Bank Street, Koti. Call 040-24756823 before travelling. Ask for a written price against the sheet. Local stock is unverified.</p>
+<p>Send the <a href=../../hardware/M2-ORDER.md>quote request</a> and <a href=../../hardware/M2-BUILDER.md>integration brief</a> to a workshop. <a href=https://tworks.telangana.gov.in/proto-services>T-Works</a> is a fabrication enquiry option. Have the workshop handle calibration and powered tests. Require a signed pin map, protected pack report, stop trace, fit photos and video of repeated restrained trials before floor tests. Approve parts only after review.</p></section></html>"""
+for key,value in dict(BUY=buy,WIRES=wires,NECK=neck,TOTAL=f'{total:,.2f}',TESTS=results,FINAL=round(motion['course_delta_mm'][0],3),PEAK=round(motion['furthest_forward_before_dance_mm'],3)).items():
+    html=html.replace('@@'+key+'@@',str(value))
+(out/'Guide.html').write_text(html)

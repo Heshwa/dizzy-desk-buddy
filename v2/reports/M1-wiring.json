@@ -1,0 +1,11 @@
+{
+  "nets": 39,
+  "neck_leads": 13,
+  "PCA_channels": 8,
+  "GPIO_inputs": 7,
+  "source_tokens": true,
+  "trial_OD_mm": 4.24,
+  "min_insulation_gap_mm": 0.05,
+  "passage_screen_mm": 5.0,
+  "excluded": "Wrap, connectors, flex, slack, bend radius, current capacity, noise and thermal limits"
+}

@@ -298,6 +298,9 @@ def create_app(bridge):
         if not bridge.token or not hmac.compare_digest(req.headers.get('Authorization',''), 'Bearer '+bridge.token):
             raise web.HTTPUnauthorized()
 
+    async def studio(_):
+        return web.FileResponse(ROOT / 'reports/M2/Dizzy-Studio.html')
+
     async def index(_):
         return web.FileResponse(ROOT/'app/index.html')
 
@@ -319,6 +322,8 @@ def create_app(bridge):
         if req.remote not in ('127.0.0.1','::1'):
             protected(req)
         data = await req.json()
+        if req.remote not in ('127.0.0.1','::1') and data.get('action') == 'motion_arm':
+            raise web.HTTPForbidden(text='Arm motion from the local simulator.')
         return web.json_response(await bridge.action(data.get('device','dizzy-v2'), data.get('action',''),data.get('args',{})))
 
     async def conversation(req):
@@ -381,7 +386,7 @@ def create_app(bridge):
         return web.json_response({'ok':True})
 
     app.router.add_static('/assets', ROOT.parent/'assets')
-    app.add_routes([web.get('/',index),web.get('/api/catalog',catalog),web.get('/api/status',status),
+    app.add_routes([web.get('/',index),web.get('/studio',studio),web.get('/api/catalog',catalog),web.get('/api/status',status),
         web.post('/api/action',action),web.post('/api/voice',conversation),web.post('/api/speech',speech),
         web.get('/api/audio/{id}',audio),web.get('/api/frame',renderer),web.get('/api/device/next',robot_next),
         web.post('/api/device/result',robot_result),web.post('/api/device/gesture',robot_gesture),

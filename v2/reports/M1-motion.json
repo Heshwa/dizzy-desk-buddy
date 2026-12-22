@@ -1,0 +1,113 @@
+{
+  "fell": false,
+  "max_tilt": 17.581342272223793,
+  "samples": 5350,
+  "phases": {
+    "shuffle": {
+      "delta_mm": [
+        79.29,
+        -6.12,
+        1.83
+      ],
+      "peak_degrees": {
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "left_arm": 0.0,
+        "right_arm": 0.0,
+        "left_hip": 11.275,
+        "right_hip": 11.25,
+        "left_ankle": 12.966,
+        "right_ankle": 12.96
+      }
+    },
+    "sway": {
+      "delta_mm": [
+        -15.13,
+        0.52,
+        -0.44
+      ],
+      "peak_degrees": {
+        "yaw": 17.88,
+        "pitch": 5.383,
+        "left_arm": 29.617,
+        "right_arm": 29.617,
+        "left_hip": 0.55,
+        "right_hip": 0.347,
+        "left_ankle": 9.855,
+        "right_ankle": 9.618
+      }
+    },
+    "heel": {
+      "delta_mm": [
+        -4.08,
+        0.51,
+        -0.44
+      ],
+      "peak_degrees": {
+        "yaw": 3.198,
+        "pitch": 8.971,
+        "left_arm": 64.234,
+        "right_arm": 64.234,
+        "left_hip": 0.0,
+        "right_hip": 0.0,
+        "left_ankle": 7.177,
+        "right_ankle": 7.175
+      }
+    },
+    "bounce": {
+      "delta_mm": [
+        -0.02,
+        0.37,
+        0.15
+      ],
+      "peak_degrees": {
+        "yaw": 13.41,
+        "pitch": 8.675,
+        "left_arm": 44.977,
+        "right_arm": 44.977,
+        "left_hip": 0.0,
+        "right_hip": 0.0,
+        "left_ankle": 8.94,
+        "right_ankle": 8.935
+      }
+    },
+    "wave": {
+      "delta_mm": [
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "peak_degrees": {
+        "yaw": 0.005,
+        "pitch": 0.003,
+        "left_arm": 0.018,
+        "right_arm": 162.935,
+        "left_hip": 0.0,
+        "right_hip": 0.0,
+        "left_ankle": 0.003,
+        "right_ankle": 0.003
+      }
+    }
+  },
+  "wave_peaks_deg_fingertip_palm_eye_mm": [
+    [
+      162.93,
+      286.12,
+      266.13,
+      276.0
+    ],
+    [
+      162.94,
+      286.12,
+      266.13,
+      276.0
+    ],
+    [
+      162.94,
+      286.12,
+      266.13,
+      276.0
+    ]
+  ],
+  "end_right_arm_deg": 0.0004068425678990302
+}

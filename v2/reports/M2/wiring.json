@@ -1,0 +1,33 @@
+{
+  "nets": 44,
+  "neck_leads": 13,
+  "PCA_channels": 8,
+  "GPIO_inputs": 7,
+  "source_tokens": true,
+  "pdf_h2_order": [
+    "VBUS",
+    "Head return",
+    "3V3 and touch VCC",
+    "TX43",
+    "RX44",
+    "IO16",
+    "IO17",
+    "IO18"
+  ],
+  "rear_left_to_right": [
+    "IO18",
+    "IO17",
+    "IO16",
+    "RXD",
+    "TXD",
+    "3V3",
+    "GND",
+    "VBUS"
+  ],
+  "board_continuity_verified": false,
+  "warning": "PDF agrees with photographed board. Check sample before wiring. GitHub HARDWARE_REFERENCE.md differs from the 31261 PDF at H2 pins 4-8.",
+  "trial_OD_mm": 4.24,
+  "min_insulation_gap_mm": 0.05,
+  "passage_screen_mm": 5.0,
+  "excluded": "Wrap, connectors, flex, slack, bend radius, current capacity, noise and thermal limits"
+}

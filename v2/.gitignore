@@ -1,7 +1,15 @@
 .work/
+hardware/wokwi/*.chip.wasm
 __pycache__/
 build/
 sdkconfig
 sdkconfig.old
 managed_components/
 *.pyc
+
+*.FCBak
+*.step.partial
+*.wbproj
+
+# Webots writes a machine-local thumbnail alongside its project settings.
+/webots/worlds/.*.jpg

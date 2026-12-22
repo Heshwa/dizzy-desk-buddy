@@ -1,0 +1,120 @@
+Wokwi CLI v0.29.1 (0aa185144b92)
+Connected to Wokwi Simulation API 1.0.0-20261216-g8e38f884
+Starting simulation...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x116c
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x3108
+entry 0x403c88b8
+DIZZY V2 HARNESS | BMI fixture OK
+[Dizzy V2 controls and motor lockouts] Expected text matched: "BMI fixture OK"
+ | RTC 13:20:00 | OK
+OE=1 pulses=0
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=1 pulses=0"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO ff ADC 3a20 Z 40 ok 1
+IO fe ADC 3a20 Z 40 ok 1
+RECORDING fixture
+[Dizzy V2 controls and motor lockouts] Expected text matched: "RECORDING fixture"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO fe ADC 3a20 Z 40 ok 1
+STOP fixture
+[Dizzy V2 controls and motor lockouts] Expected text matched: "STOP fixture"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO fd ADC 3a20 Z 40 ok 1
+PET left
+[Dizzy V2 controls and motor lockouts] Expected text matched: "PET left"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO fb ADC 3a20 Z 40 ok 1
+PET right
+[Dizzy V2 controls and motor lockouts] Expected text matched: "PET right"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO f7 ADC 3a20 Z 40 ok 1
+ARM BLOCKED
+[Dizzy V2 controls and motor lockouts] Expected text matched: "ARM BLOCKED"
+OE=1 pulses=0
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=1 pulses=0"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO df ADC 3a20 Z 40 ok 1
+IO d7 ADC 3a20 Z 40 ok 1
+ARM BLOCKED
+[Dizzy V2 controls and motor lockouts] Expected text matched: "ARM BLOCKED"
+OE=1 pulses=0
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=1 pulses=0"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO 9f ADC 3a20 Z 40 ok 1
+IO 97 ADC 3a20 Z 40 ok 1
+ARMED 1
+[Dizzy V2 controls and motor lockouts] Expected text matched: "ARMED 1"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+OE=0 pulses=8
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=0 pulses=8"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO 97 ADC 3a20 Z 40 ok 1
+ARMED 0
+[Dizzy V2 controls and motor lockouts] Expected text matched: "ARMED 0"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+OE=1 pulses=0
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=1 pulses=0"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO 97 ADC 3a20 Z 40 ok 1
+ARMED 1
+[Dizzy V2 controls and motor lockouts] Expected text matched: "ARMED 1"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+OE=0 pulses=8
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=0 pulses=8"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO 8f ADC 3a20 Z 40 ok 1
+MOTOR LOCKOUT
+[Dizzy V2 controls and motor lockouts] Expected text matched: "MOTOR LOCKOUT"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+OE=1 pulses=0
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=1 pulses=0"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO 97 ADC 3a20 Z 40 ok 1
+ARMED 1
+[Dizzy V2 controls and motor lockouts] Expected text matched: "ARMED 1"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+OE=0 pulses=8
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=0 pulses=8"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+MOTOR LOCKOUT
+[Dizzy V2 controls and motor lockouts] Expected text matched: "MOTOR LOCKOUT"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+OE=1 pulses=0
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=1 pulses=0"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO 97 ADC 3a20 Z 40 ok 1
+ARMED 1
+[Dizzy V2 controls and motor lockouts] Expected text matched: "ARMED 1"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+OE=0 pulses=8
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=0 pulses=8"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+MOTOR LOCKOUT
+[Dizzy V2 controls and motor lockouts] Expected text matched: "MOTOR LOCKOUT"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+OE=1 pulses=0
+[Dizzy V2 controls and motor lockouts] Expected text matched: "OE=1 pulses=0"
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO 9e ADC 3a20 Z 40 ok 1
+RECORDING fixture
+[Dizzy V2 controls and motor lockouts] Expected text matched: "RECORDING fixture"
+[Dizzy V2 controls and motor lockouts] delay 120ms
+[Dizzy V2 controls and motor lockouts] delay 150ms
+IO 9f ADC 3a20 Z 40 ok 1
+IO 9f ADC 3a20 Z 40 ok 1
+IO 9f ADC 3a20 Z 40 ok 1
+IO 9f ADC 3a20 Z 40 ok 1
+IO 9f ADC 3a20 Z 40 ok 1
+STOP after 30 seconds
+[Dizzy V2 controls and motor lockouts] Expected text matched: "STOP after 30 seconds"
+[Dizzy V2 controls and motor lockouts] Scenario completed successfully

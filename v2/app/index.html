@@ -4,7 +4,7 @@
 <style>
 :root{color-scheme:dark;background:#131b21;color:#edf6f2;font:16px/1.45 system-ui,sans-serif;--panel:#1c2930;--border:#334751;--mint:#a4f3dc;--sub:#aabfc4}
 *{box-sizing:border-box}body{margin:0;padding:24px}header,main{max-width:1110px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}h1,h2,h3,p{margin:0}h1{font-size:38px;letter-spacing:-.05em}h1 small{font-size:15px;color:var(--mint);letter-spacing:0}h2{font-size:21px;margin-bottom:12px}h3{font-size:16px;margin:12px 0 8px}main{display:grid;grid-template-columns:minmax(270px,1fr) minmax(360px,1.36fr);gap:18px;align-items:start}section{border:1px solid var(--border);border-radius:20px;background:var(--panel);padding:20px;margin-bottom:16px}
-.face{max-width:400px;aspect-ratio:1;margin:0 auto 12px;background:#071017;border-radius:50%;overflow:hidden;box-shadow:0 12px 44px #0007,inset 0 0 0 2px #416065;display:grid;place-items:center;position:relative}
+.face{max-width:400px;aspect-ratio:1;margin:0 auto 12px;background:#000000;border-radius:50%;overflow:hidden;box-shadow:0 12px 44px #0007,inset 0 0 0 2px #416065;display:grid;place-items:center;position:relative}
 canvas{display:block;width:100%;height:auto}.faceLabel{position:absolute;bottom:15%;text-align:center;max-width:78%;pointer-events:none;font-size:15px;color:#b1e2db}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.split{justify-content:space-between}.row+.row{margin-top:10px}.muted,small,output{color:var(--sub)}output{min-height:1.5em;display:block;margin-top:10px}.good{color:var(--mint)}.warn{color:#ffbb9b}
 button, input,select{font:inherit;color:inherit;border-radius:10px;border:1px solid #516970;background:#23363e;padding:9px 12px}button{cursor:pointer}button:hover{background:#334c57}button:active{transform:translateY(1px)}button.primary, button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#102a26}button.stop{border-color:#dd9989;color:#ffd1c8}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:2px}input[type=range]{width:120px;padding:0}input[type=text]{min-width:115px;flex:1}label{display:inline-flex;gap:8px;align-items:center}form{margin-top:10px;display:flex;gap:7px}button[hidden]{display:none}
@@ -13,7 +13,7 @@ button, input,select{font:inherit;color:inherit;border-radius:10px;border:1px so
 #gameBoard{min-height:80px;margin-top:12px}.game{min-width:72px;min-height:51px}.activeCue{background:var(--mint);color:#112923}
 a{color:var(--mint)}@media(max-width:780px){main{display:block}body{padding:13px}section{padding:16px}.face{max-width:300px}}
 </style>
-<header><div><h1>Dizzy <small>V2</small></h1><p class="muted">Desk companion simulator</p></div>
+<header><div><h1>Dizzy <small>V2</small></h1><p class="muted"><a href="/studio" target="_blank" rel="noopener">Open 3D studio ↗</a></p></div>
 <label>Pet <select id="device"><option value="dizzy-v2">Dizzy</option><option value="dizzy-v2-partner">Partner</option></select></label></header>
 <main><div><section aria-label="Dizzy face"><div class="face">
 <canvas id="face" width="466" height="466" aria-label="Animated face"></canvas><span id="faceLabel" class="faceLabel"></span></div>
@@ -36,6 +36,7 @@ a{color:var(--mint)}@media(max-width:780px){main{display:block}body{padding:13px
 <div class="row"><button data-action="arm_lift" data-args='{"side":"left"}'>Lift left arm</button><button data-action="arm_lift" data-args='{"side":"right"}'>Lift right arm</button><button data-action="motion_play" data-args='{"name":"wave"}'>Wave</button></div>
 <h3>Floor motion</h3><div class="row"><button id="floor">Select floor mode</button><button data-action="motion_arm" data-args='{"local":true}'>Arm floor motion</button><button class="stop" data-action="motion_fault">Motor stop</button></div>
 <div class="row"><button data-action="motion_play" data-args='{"name":"sway"}'>Sway</button><button data-action="motion_play" data-args='{"name":"heel"}'>Heel taps</button><button data-action="motion_play" data-args='{"name":"bounce"}'>Bounce</button><button data-action="motion_play" data-args='{"name":"shuffle"}'>Shuffle</button><button data-action="tempo_tap">Tap tempo</button></div>
+<p class="muted">In the simulator, Shuffle uses the M2 walk at 130 BPM for 21 cycles. Tap tempo sets the dance speed. Open the 3D studio and select Follow panel to see Dizzy move.</p>
 <p id="motionSummary" class="muted"></p><p id="gait" class="muted"></p></article>
 <article id="music" hidden><h2>Phone music</h2><p class="muted">Use the simulated phone to test pairing, playback and volume.</p>
 <div class="row"><button id="pair">Connect simulated phone</button><button data-action="phone_forget">Forget phone</button></div>

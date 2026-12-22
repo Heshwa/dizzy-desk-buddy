@@ -1,0 +1,44 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dizzy • Live Wokwi</title>
+<style>
+*{box-sizing:border-box}body{background:#eef4f2;color:#142f35;font:16px/1.52 system-ui;margin:5vh auto;padding:0 20px;max-width:1060px}h1{font-size:36px;letter-spacing:-1.6px;margin:0}h2{font-size:17px;margin:0 0 16px}a,b{color:#056c64}header,main{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}main{align-items:stretch}section,details{background:white;flex:1 1 340px;padding:24px;border-radius:20px}button{background:#f6faf9;color:inherit;border:1px solid #cddfdb;border-radius:12px;cursor:pointer;text-align:left;font:600 15px system-ui;padding:16px 10px}button:hover{border-color:#059680}button[aria-pressed=true]{background:#036e65;color:white}button:disabled{opacity:.55}button:nth-child(5){color:#a0260f;background:#fff3ef}#keys{display:grid;grid-template-columns:1fr 1fr;gap:10px}#serial{background:#10282e;color:#b5f3db;min-width:0}pre{height:302px;white-space:pre-wrap;overflow:auto;font:14px/1.6 monospace}details{margin-top:16px}summary{cursor:pointer;font-weight:650}td{padding:6px 18px 6px 0;border-bottom:1px solid #dfebe6;font:14px monospace}small{display:block;margin-top:18px}#state{font-weight:650}p{max-width:840px}
+</style>
+<header><h1>Dizzy / Live Wokwi</h1><span id=state>Connecting…</span><button id=restart>Restart circuit</button></header>
+<p>Turn on <b>both feet</b> and tap <b>Arm</b>. Look for <b>OE=0 pulses=8</b>. Tap Stop and wait for <b>OE=1 pulses=0</b>. Try arming with both feet and 7.44 V selected. The fixture should refuse.</p>
+<main><section><h2>Simulated inputs</h2><div id=keys></div><small>Feet and 7.44 V stay pressed until you tap again. All other controls are momentary. Allow the serial monitor to settle after each command.</small></section>
+<section id=serial><h2>ESP32-S3 · serial monitor</h2><div id=gate style="background:#21434a;border-radius:12px;padding:12px">Awaiting probe results</div><pre id=log></pre></section></main>
+<details><summary>Inspect the simulator connections</summary><p>From the running project’s diagram.json. The green, orange and purple signals include measurement wires for the test sketch. The real board needs separate supplies.</p><input id=filter type=search placeholder="Find a pin or part" style="padding:9px;font:inherit;width:100%"><table id=pins></table></details>
+<p>Wokwi CLI · DevKitC surrogate with I²C fixtures and eight PWM channels. These are simulated button inputs. Battery current, the head connector and physical motion need separate tests.</p>
+<script>
+const el=id=>document.getElementById(id),labels=['Talk','Crown L','Crown R','Arm / disarm','Stop','Low · 6.30 V','Tilt','Left foot','Right foot','7.44 V'];
+let busy=false,ready=false,pending=null;
+for(let i=0;i<10;i++){const b=document.createElement('button');b.textContent=(i+1)%10+'  ·  '+labels[i];b.onclick=()=>update(i);b.disabled=true;el('keys').append(b)}
+async function update(action){
+ if(busy){
+   if(action!==undefined && pending===null)pending=action;
+   return;
+ }
+ busy=true;
+ const buttons=[...el('keys').children],post=action!==undefined;
+ if(post){el('restart').disabled=true;buttons.forEach(b=>b.disabled=true);
+ el('state').textContent=action==='reset'?'Starting a fresh simulation…':'Sending input…'}
+ try{
+ const s=await (await fetch(post?'/'+action:'/status',{method:post?'POST':'GET'})).json();
+ if(!s.connected)throw Error();
+ ready=s.events.some(x=>x.includes('OE='));
+ el('state').textContent=(ready?'Live':'Starting')+'  •  '+s.seconds.toFixed(1)+' s';
+ const report=s.events.filter(row=>/^OE=[01] pulses=/.test(row)).pop();
+ if(report)el('gate').textContent=report==='OE=1 pulses=0'?'Last check · output disabled  /  0 pulses':report==='OE=0 pulses=8'?'Last check · output enabled  /  8 channels':report;
+ else el('gate').textContent='Waiting for PWM check';
+ const l=el('log'),t=s.events.join('\n');if(l.textContent!==t){l.textContent=t;l.scrollTop=l.scrollHeight}
+ buttons.forEach((b,i)=>{if(i>=7)b.setAttribute('aria-pressed',s.held.includes(i))});
+ }catch{el('gate').textContent='No live reading';el('state').textContent='Disconnected · restart circuit';ready=false}
+ finally{
+  busy=false;el('restart').disabled=false;buttons.forEach(b=>b.disabled=!ready);
+  if(pending!==null){const next=pending;pending=null;update(next)}
+ }
+}
+el('restart').onclick=()=>update('reset');
+fetch('/diagram').then(r=>r.json()).then(d=>{for(const edge of d.connections){let row=el('pins').insertRow();for(let key of edge.slice(0,3))row.insertCell().textContent=key}});
+el('filter').oninput=()=>{for(const row of el('pins').rows)row.hidden=!row.textContent.toLowerCase().includes(el('filter').value.toLowerCase())};
+update();setInterval(()=>update(),900);
+</script></html>

@@ -1,0 +1,437 @@
+[
+  {
+    "part": "Battery_door",
+    "link": "body",
+    "color": [
+      0.95,
+      0.96,
+      0.95
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 36.367
+  },
+  {
+    "part": "Carrier",
+    "link": "body",
+    "color": [
+      0.11,
+      0.16,
+      0.2
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 14.498
+  },
+  {
+    "part": "Speaker_grille",
+    "link": "body",
+    "color": [
+      0.35,
+      0.48,
+      0.56
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 3.938
+  },
+  {
+    "part": "Talk_ring",
+    "link": "body",
+    "color": [
+      0.38,
+      0.69,
+      0.67
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 0.814
+  },
+  {
+    "part": "Talk_key",
+    "link": "body",
+    "color": [
+      0.11,
+      0.16,
+      0.2
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 0.471
+  },
+  {
+    "part": "Chest",
+    "link": "body",
+    "color": [
+      0.95,
+      0.96,
+      0.95
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 46.52
+  },
+  {
+    "part": "Chassis",
+    "link": "body",
+    "color": [
+      0.95,
+      0.96,
+      0.95
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 144.573
+  },
+  {
+    "part": "Fork",
+    "link": "yaw",
+    "color": [
+      0.35,
+      0.48,
+      0.56
+    ],
+    "explosion_axis": [
+      0,
+      -1,
+      0
+    ],
+    "volume_cm3": 21.144
+  },
+  {
+    "part": "right_crown",
+    "link": "pitch",
+    "color": [
+      0.38,
+      0.69,
+      0.67
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 0.401
+  },
+  {
+    "part": "left_crown",
+    "link": "pitch",
+    "color": [
+      0.38,
+      0.69,
+      0.67
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 0.401
+  },
+  {
+    "part": "Helmet",
+    "link": "pitch",
+    "color": [
+      0.95,
+      0.96,
+      0.95
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 42.925
+  },
+  {
+    "part": "Faceplate",
+    "link": "pitch",
+    "color": [
+      0.95,
+      0.96,
+      0.95
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 30.555
+  },
+  {
+    "part": "Trim",
+    "link": "pitch",
+    "color": [
+      0.105,
+      0.13,
+      0.145
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 11.287
+  },
+  {
+    "part": "left_shoulder_cage",
+    "link": "body",
+    "color": [
+      0.11,
+      0.16,
+      0.2
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 4.237
+  },
+  {
+    "part": "left_sleeve",
+    "link": "left_arm",
+    "color": [
+      0.35,
+      0.48,
+      0.56
+    ],
+    "explosion_axis": [
+      0,
+      1,
+      0
+    ],
+    "volume_cm3": 53.117
+  },
+  {
+    "part": "left_accent",
+    "link": "left_arm",
+    "color": [
+      0.38,
+      0.69,
+      0.67
+    ],
+    "explosion_axis": [
+      0,
+      1,
+      0
+    ],
+    "volume_cm3": 0.681
+  },
+  {
+    "part": "left_hand",
+    "link": "left_arm",
+    "color": [
+      0.35,
+      0.48,
+      0.56
+    ],
+    "explosion_axis": [
+      0,
+      1,
+      0
+    ],
+    "volume_cm3": 16.676
+  },
+  {
+    "part": "left_socket",
+    "link": "body",
+    "color": [
+      0.95,
+      0.96,
+      0.95
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 43.481
+  },
+  {
+    "part": "left_shin",
+    "link": "left_hip",
+    "color": [
+      0.35,
+      0.48,
+      0.56
+    ],
+    "explosion_axis": [
+      0,
+      1,
+      0
+    ],
+    "volume_cm3": 38.144
+  },
+  {
+    "part": "left_upper",
+    "link": "left_ankle",
+    "color": [
+      0.95,
+      0.96,
+      0.95
+    ],
+    "explosion_axis": [
+      0,
+      1,
+      0
+    ],
+    "volume_cm3": 8.781
+  },
+  {
+    "part": "left_foot",
+    "link": "left_ankle",
+    "color": [
+      0.11,
+      0.16,
+      0.2
+    ],
+    "explosion_axis": [
+      0,
+      1,
+      0
+    ],
+    "volume_cm3": 31.533
+  },
+  {
+    "part": "right_shoulder_cage",
+    "link": "body",
+    "color": [
+      0.11,
+      0.16,
+      0.2
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 4.237
+  },
+  {
+    "part": "right_sleeve",
+    "link": "right_arm",
+    "color": [
+      0.35,
+      0.48,
+      0.56
+    ],
+    "explosion_axis": [
+      0,
+      -1,
+      0
+    ],
+    "volume_cm3": 53.117
+  },
+  {
+    "part": "right_accent",
+    "link": "right_arm",
+    "color": [
+      0.38,
+      0.69,
+      0.67
+    ],
+    "explosion_axis": [
+      0,
+      -1,
+      0
+    ],
+    "volume_cm3": 0.681
+  },
+  {
+    "part": "right_hand",
+    "link": "right_arm",
+    "color": [
+      0.35,
+      0.48,
+      0.56
+    ],
+    "explosion_axis": [
+      0,
+      -1,
+      0
+    ],
+    "volume_cm3": 16.676
+  },
+  {
+    "part": "right_socket",
+    "link": "body",
+    "color": [
+      0.95,
+      0.96,
+      0.95
+    ],
+    "explosion_axis": [
+      1,
+      0,
+      0
+    ],
+    "volume_cm3": 43.481
+  },
+  {
+    "part": "right_shin",
+    "link": "right_hip",
+    "color": [
+      0.35,
+      0.48,
+      0.56
+    ],
+    "explosion_axis": [
+      0,
+      -1,
+      0
+    ],
+    "volume_cm3": 38.144
+  },
+  {
+    "part": "right_upper",
+    "link": "right_ankle",
+    "color": [
+      0.95,
+      0.96,
+      0.95
+    ],
+    "explosion_axis": [
+      0,
+      -1,
+      0
+    ],
+    "volume_cm3": 8.781
+  },
+  {
+    "part": "right_foot",
+    "link": "right_ankle",
+    "color": [
+      0.11,
+      0.16,
+      0.2
+    ],
+    "explosion_axis": [
+      0,
+      -1,
+      0
+    ],
+    "volume_cm3": 31.533
+  }
+]

@@ -1,0 +1,18 @@
+Joint,Quantity,Nominal screw,Confirm before ordering
+left hip clamp,2,M2.5 x 10,Check pilot and clamp preload
+right hip clamp,2,M2.5 x 10,Check pilot and clamp preload
+Logic rack,4,M2.5 x 8,Pilot diameter trial required
+Rear cover,4,M2.5,Confirm engagement or heat-set pilot in coupon
+Front cover,4,M2.5,Confirm engagement or heat-set pilot in coupon
+Yaw horn,2,M2,Use only after matching supplied horn
+Helmet seam,4,M2.5,"Internal tabs, confirm driver access on sample"
+Display bezel,4,M2.5,Measure stack before selecting length
+AMOLED standoffs,3,M2,Measure available thread. Include insulating washers
+left wrist,1,2 mm dowel,Check retention after cycling
+left shoulder,2,M2,Confirm horn centres and spline screw
+left sole,4,M2.5,"Fit depth to pilot, verify toe thickness"
+left hip and ankle,4,M2,"Confirm horn centres, spline screws supplied"
+right wrist,1,2 mm dowel,Check retention after cycling
+right shoulder,2,M2,Confirm horn centres and spline screw
+right sole,4,M2.5,"Fit depth to pilot, verify toe thickness"
+right hip and ankle,4,M2,"Confirm horn centres, spline screws supplied"

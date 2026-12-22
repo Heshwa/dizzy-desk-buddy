@@ -1,0 +1,1463 @@
+{
+  "pivots": {
+    "body": [
+      0,
+      0,
+      114
+    ],
+    "yaw": [
+      0,
+      0,
+      212
+    ],
+    "pitch": [
+      0,
+      0,
+      274
+    ],
+    "left_arm": [
+      0,
+      92,
+      184
+    ],
+    "left_hip": [
+      0,
+      66,
+      102
+    ],
+    "left_ankle": [
+      0,
+      66,
+      36
+    ],
+    "right_arm": [
+      0,
+      -92,
+      184
+    ],
+    "right_hip": [
+      0,
+      -66,
+      102
+    ],
+    "right_ankle": [
+      0,
+      -66,
+      36
+    ]
+  },
+  "parts": [
+    {
+      "name": "Grille",
+      "link": "body",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 5303.888,
+      "centroid": [
+        60.99999999999991,
+        -3.70818968240276e-15,
+        135.9999999999999
+      ],
+      "fit": "Bond to lip after speaker test"
+    },
+    {
+      "name": "Talk_ring",
+      "link": "body",
+      "color": [
+        0.34,
+        0.78,
+        0.71
+      ],
+      "volume_mm3": 1255.805,
+      "centroid": [
+        60.0,
+        -1.0401985654185415e-15,
+        170.0
+      ],
+      "fit": ""
+    },
+    {
+      "name": "Talk_key",
+      "link": "body",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 941.322,
+      "centroid": [
+        59.7295108666631,
+        -2.5199389741906875e-16,
+        169.99999999999997
+      ],
+      "fit": ""
+    },
+    {
+      "name": "Music_seat",
+      "link": "body",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 3421.194,
+      "centroid": [
+        52.999999999999986,
+        -1.6967845591772801e-15,
+        136.00000000000009
+      ],
+      "fit": "Bond to rear of grille, thin foam gasket"
+    },
+    {
+      "name": "left_hip_clamp",
+      "link": "body",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 3908.655,
+      "centroid": [
+        6.0,
+        32.00000000000001,
+        89.83963212823629
+      ],
+      "fit": "Shim to measured motor height"
+    },
+    {
+      "name": "left_waist",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 3046.898,
+      "centroid": [
+        -0.8702704895227618,
+        56.45659840294499,
+        113.45896972901656
+      ],
+      "fit": "Serviceable infill between cowl and torso"
+    },
+    {
+      "name": "left_hip_cowl",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 6019.609,
+      "centroid": [
+        -0.0004804770393470351,
+        71.83304903814079,
+        117.1390340940436
+      ],
+      "fit": "Bond to flank after joint setup"
+    },
+    {
+      "name": "right_hip_clamp",
+      "link": "body",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 3908.655,
+      "centroid": [
+        6.0,
+        -32.00000000000001,
+        89.8396321282363
+      ],
+      "fit": "Shim to measured motor height"
+    },
+    {
+      "name": "right_waist",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 3046.888,
+      "centroid": [
+        -0.8699897472605361,
+        -56.45661972123919,
+        113.45897978839156
+      ],
+      "fit": "Serviceable infill between cowl and torso"
+    },
+    {
+      "name": "right_hip_cowl",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 6016.808,
+      "centroid": [
+        -0.0032217258601801415,
+        -71.83822396052153,
+        117.13406743987973
+      ],
+      "fit": "Bond to flank after joint setup"
+    },
+    {
+      "name": "right_lower_plug",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 27.821,
+      "centroid": [
+        43.418804164776944,
+        -46.04249287554046,
+        124.99602758685441
+      ],
+      "fit": "Removable curved fastener cap. Check countersink and adhesive thickness."
+    },
+    {
+      "name": "right_upper_plug",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 27.405,
+      "centroid": [
+        44.23064031718579,
+        -46.039265337878405,
+        162.00395299839948
+      ],
+      "fit": "Removable curved fastener cap. Check countersink and adhesive thickness."
+    },
+    {
+      "name": "left_lower_plug",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 27.819,
+      "centroid": [
+        43.419012593074726,
+        46.04214320052551,
+        124.995991929986
+      ],
+      "fit": "Removable curved fastener cap. Check countersink and adhesive thickness."
+    },
+    {
+      "name": "left_upper_plug",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 27.403,
+      "centroid": [
+        44.2304770090726,
+        46.03950561563996,
+        162.00411451310234
+      ],
+      "fit": "Removable curved fastener cap. Check countersink and adhesive thickness."
+    },
+    {
+      "name": "Battery_bed",
+      "link": "body",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 10628.383,
+      "centroid": [
+        -11.0,
+        1.9360723485972415e-15,
+        117.79747219044081
+      ],
+      "fit": "9 mm insulating straps through four slots. End rails leave 70.7 mm clear."
+    },
+    {
+      "name": "Power_shelf",
+      "link": "body",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 6199.71,
+      "centroid": [
+        -3.3596329102490294,
+        -4.1167538481638655,
+        147.3393361141085
+      ],
+      "fit": "Bond to rack, seat removable driver plate with strips"
+    },
+    {
+      "name": "Driver_carrier",
+      "link": "body",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 4948.0,
+      "centroid": [
+        -16.99999999999999,
+        6.892896385708328e-17,
+        169.49999999999997
+      ],
+      "fit": "PCA faces rear, remove plug before cover service"
+    },
+    {
+      "name": "Logic_rack",
+      "link": "body",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 11848.523,
+      "centroid": [
+        16.0,
+        -0.3137943797542017,
+        147.19968733257087
+      ],
+      "fit": "Mount on insulated spacers with ties through slots"
+    },
+    {
+      "name": "Belly_pan",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 16202.013,
+      "centroid": [
+        -0.6995343213970222,
+        0.0002823065623650505,
+        84.75551716203512
+      ],
+      "fit": "Remove before releasing the hip clamps"
+    },
+    {
+      "name": "Service_cover",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 28850.679,
+      "centroid": [
+        -48.63754454931233,
+        -0.2473543578625045,
+        148.4053534487912
+      ],
+      "fit": ""
+    },
+    {
+      "name": "Breastplate",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 27714.611,
+      "centroid": [
+        47.96117281572502,
+        -0.0033530218479797054,
+        149.53088273571635
+      ],
+      "fit": ""
+    },
+    {
+      "name": "Spine",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 138631.594,
+      "centroid": [
+        0.8482202497665031,
+        0.00041748061519107947,
+        151.45904210124397
+      ],
+      "fit": ""
+    },
+    {
+      "name": "left_front_skirt",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 552.116,
+      "centroid": [
+        30.195882537522685,
+        57.63880691358519,
+        92.66078079075429
+      ],
+      "fit": "Bond to fixed cowl upper edge with adhesive film after commissioning the horn."
+    },
+    {
+      "name": "left_rear_skirt",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 552.116,
+      "centroid": [
+        -30.195882910622707,
+        57.638810377855975,
+        92.66077702078005
+      ],
+      "fit": "Bond to fixed cowl upper edge with adhesive film after commissioning the horn."
+    },
+    {
+      "name": "right_front_skirt",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 552.116,
+      "centroid": [
+        30.19588381497171,
+        -57.63880869254121,
+        92.66077396904448
+      ],
+      "fit": "Bond to fixed cowl upper edge with adhesive film after commissioning the horn."
+    },
+    {
+      "name": "right_rear_skirt",
+      "link": "body",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 552.117,
+      "centroid": [
+        -30.195885037608726,
+        -57.63881182008108,
+        92.66076951356148
+      ],
+      "fit": "Bond to fixed cowl upper edge with adhesive film after commissioning the horn."
+    },
+    {
+      "name": "Neck_shield",
+      "link": "yaw",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 1710.723,
+      "centroid": [
+        6.8981930405785,
+        -3.7348155363936895e-15,
+        228.99999999999997
+      ],
+      "fit": "Conceals drive on front. Keep rear lead free"
+    },
+    {
+      "name": "Pitch_fork",
+      "link": "yaw",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 18537.925,
+      "centroid": [
+        0.9800854074069918,
+        2.3156933364805232e-14,
+        236.4044967682602
+      ],
+      "fit": "Two horn screws and opposing support pivot"
+    },
+    {
+      "name": "right_crown",
+      "link": "pitch",
+      "color": [
+        0.49,
+        0.73,
+        0.7
+      ],
+      "volume_mm3": 1077.075,
+      "centroid": [
+        18.143886086744374,
+        -22.085120148314175,
+        320.5412829739371
+      ],
+      "fit": "Inner flange bonded under crown. Continuous surface, capacitive input."
+    },
+    {
+      "name": "left_crown",
+      "link": "pitch",
+      "color": [
+        0.49,
+        0.73,
+        0.7
+      ],
+      "volume_mm3": 1077.076,
+      "centroid": [
+        18.1439029959591,
+        22.085125349480805,
+        320.54127187149544
+      ],
+      "fit": "Inner flange bonded under crown. Continuous surface, capacitive input."
+    },
+    {
+      "name": "Pitch_saddle",
+      "link": "pitch",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 12681.0,
+      "centroid": [
+        -5.8426780222379895,
+        43.614088005677786,
+        274.2444996451383
+      ],
+      "fit": "Tie through slots and bond rear land"
+    },
+    {
+      "name": "Trunnion",
+      "link": "pitch",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 4825.486,
+      "centroid": [
+        6.886994049469052e-16,
+        -38.00000000000001,
+        274.0
+      ],
+      "fit": "Fit pin after confirming alignment"
+    },
+    {
+      "name": "Helmet_rear",
+      "link": "pitch",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 53622.9,
+      "centroid": [
+        -28.059087140009463,
+        -0.017447194857836128,
+        278.64284881931883
+      ],
+      "fit": ""
+    },
+    {
+      "name": "Helmet_front",
+      "link": "pitch",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 37907.577,
+      "centroid": [
+        21.549581674779482,
+        0.016833144494915544,
+        278.1268743369941
+      ],
+      "fit": ""
+    },
+    {
+      "name": "Lens_trim",
+      "link": "pitch",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 122.045,
+      "centroid": [
+        49.58,
+        -3.8751972005334534e-14,
+        273.9999999999995
+      ],
+      "fit": "Inset perimeter strip bonded in recess"
+    },
+    {
+      "name": "Visor_mask",
+      "link": "pitch",
+      "color": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "volume_mm3": 867.457,
+      "centroid": [
+        49.58000000000001,
+        -3.587374509012786e-15,
+        274.0
+      ],
+      "fit": "Removable flat black insert, 46.6 mm clear aperture."
+    },
+    {
+      "name": "Display_bezel",
+      "link": "pitch",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 18882.128,
+      "centroid": [
+        45.169254518961296,
+        0.1314654094896995,
+        274.0008296604623
+      ],
+      "fit": "Bond skirt at 0.3 mm radial gap after microphone and USB checks"
+    },
+    {
+      "name": "Display_retainer",
+      "link": "pitch",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 3548.928,
+      "centroid": [
+        37.3640986535316,
+        -1.2269871940446739e-14,
+        271.335629021223
+      ],
+      "fit": "M2 clearance \u00d82.3. Shim 0.3 mm to actual board height"
+    },
+    {
+      "name": "left_sleeve",
+      "link": "left_arm",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 40255.433,
+      "centroid": [
+        0.38904941913979796,
+        94.64101448035805,
+        156.04709050926607
+      ],
+      "fit": "Horn recessed inboard. Fit before cap"
+    },
+    {
+      "name": "left_disc",
+      "link": "left_arm",
+      "color": [
+        0.34,
+        0.78,
+        0.71
+      ],
+      "volume_mm3": 1058.968,
+      "centroid": [
+        4.953076055183606e-17,
+        109.0,
+        184.0
+      ],
+      "fit": "Removable adhesive"
+    },
+    {
+      "name": "left_hand",
+      "link": "left_arm",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 10570.83,
+      "centroid": [
+        15.64624729008402,
+        102.35277843556943,
+        91.65035271510513
+      ],
+      "fit": "0.3 mm per side at key. Fit 2 mm pin"
+    },
+    {
+      "name": "left_ankle_door",
+      "link": "left_hip",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 7540.046,
+      "centroid": [
+        15.513006762579845,
+        69.2600887326766,
+        36.084494143979455
+      ],
+      "fit": "Removable tape over servo bay after retention test"
+    },
+    {
+      "name": "left_calf",
+      "link": "left_hip",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 42505.024,
+      "centroid": [
+        -0.412475112530175,
+        67.14566885620923,
+        59.88749344647683
+      ],
+      "fit": "Fit ankle motor through front. Route leads through top"
+    },
+    {
+      "name": "left_sole",
+      "link": "left_ankle",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 34599.595,
+      "centroid": [
+        9.074199143294745,
+        65.99999999999987,
+        5.497998080531744
+      ],
+      "fit": "Recess screw heads below sole. Bond nonslip pads"
+    },
+    {
+      "name": "left_shoe",
+      "link": "left_ankle",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 43678.621,
+      "centroid": [
+        19.856900260251184,
+        65.64973429748697,
+        13.070097882827444
+      ],
+      "fit": "Test switch travel before fitting"
+    },
+    {
+      "name": "right_sleeve",
+      "link": "right_arm",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 40255.508,
+      "centroid": [
+        0.3890473013038627,
+        -94.64100888618083,
+        156.04709521536643
+      ],
+      "fit": "Horn recessed inboard. Fit before cap"
+    },
+    {
+      "name": "right_disc",
+      "link": "right_arm",
+      "color": [
+        0.34,
+        0.78,
+        0.71
+      ],
+      "volume_mm3": 1058.968,
+      "centroid": [
+        4.953076055183606e-17,
+        -109.0,
+        184.0
+      ],
+      "fit": "Removable adhesive"
+    },
+    {
+      "name": "right_hand",
+      "link": "right_arm",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 10570.83,
+      "centroid": [
+        15.646247202557193,
+        -102.35277861679914,
+        91.65035280492873
+      ],
+      "fit": "0.3 mm per side at key. Fit 2 mm pin"
+    },
+    {
+      "name": "right_ankle_door",
+      "link": "right_hip",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 7540.037,
+      "centroid": [
+        15.513010138152474,
+        -69.26008850887428,
+        36.084476334580295
+      ],
+      "fit": "Removable tape over servo bay after retention test"
+    },
+    {
+      "name": "right_calf",
+      "link": "right_hip",
+      "color": [
+        0.3,
+        0.42,
+        0.5
+      ],
+      "volume_mm3": 42505.029,
+      "centroid": [
+        -0.4124762317750932,
+        -67.14566952236336,
+        59.88749308070464
+      ],
+      "fit": "Fit ankle motor through front. Route leads through top"
+    },
+    {
+      "name": "right_sole",
+      "link": "right_ankle",
+      "color": [
+        0.11,
+        0.16,
+        0.19
+      ],
+      "volume_mm3": 34599.595,
+      "centroid": [
+        9.074199143294884,
+        -66.00000000000007,
+        5.497998080531746
+      ],
+      "fit": "Recess screw heads below sole. Bond nonslip pads"
+    },
+    {
+      "name": "right_shoe",
+      "link": "right_ankle",
+      "color": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "volume_mm3": 43678.621,
+      "centroid": [
+        19.85690030179376,
+        -65.6497342722735,
+        13.070097884452782
+      ],
+      "fit": "Test switch travel before fitting"
+    }
+  ],
+  "hardware": [
+    {
+      "name": "Talk",
+      "center": [
+        51.05,
+        0,
+        170
+      ],
+      "size": [
+        9,
+        9,
+        9
+      ],
+      "link": "body",
+      "grams": 5,
+      "mount": "Behind return key",
+      "radius": 0
+    },
+    {
+      "name": "Music_speaker",
+      "center": [
+        51,
+        0,
+        136
+      ],
+      "size": [
+        14,
+        29,
+        29
+      ],
+      "link": "body",
+      "grams": 15,
+      "mount": "Rear shoulder of grille",
+      "radius": 14.5
+    },
+    {
+      "name": "left_SER0046",
+      "center": [
+        0,
+        52,
+        178
+      ],
+      "size": [
+        14,
+        34,
+        35
+      ],
+      "link": "body",
+      "grams": 13,
+      "mount": "Shoulder pocket, shaft outward",
+      "radius": 0
+    },
+    {
+      "name": "left_hip_MG90S",
+      "center": [
+        6,
+        35,
+        102
+      ],
+      "size": [
+        34,
+        30,
+        14
+      ],
+      "link": "body",
+      "grams": 14,
+      "mount": "Insert through underside before retaining plate",
+      "radius": 0
+    },
+    {
+      "name": "right_SER0046",
+      "center": [
+        0,
+        -52,
+        178
+      ],
+      "size": [
+        14,
+        34,
+        35
+      ],
+      "link": "body",
+      "grams": 13,
+      "mount": "Shoulder pocket, shaft outward",
+      "radius": 0
+    },
+    {
+      "name": "right_hip_MG90S",
+      "center": [
+        6,
+        -35,
+        102
+      ],
+      "size": [
+        34,
+        30,
+        14
+      ],
+      "link": "body",
+      "grams": 14,
+      "mount": "Insert through underside before retaining plate",
+      "radius": 0
+    },
+    {
+      "name": "yaw_SG90",
+      "center": [
+        6,
+        0,
+        192
+      ],
+      "size": [
+        34,
+        14,
+        30
+      ],
+      "link": "body",
+      "grams": 10,
+      "mount": "Top cradle",
+      "radius": 0
+    },
+    {
+      "name": "Master",
+      "center": [
+        -43,
+        -24,
+        143
+      ],
+      "size": [
+        14,
+        16,
+        18
+      ],
+      "link": "body",
+      "grams": 7,
+      "mount": "Rear round switch",
+      "radius": 0
+    },
+    {
+      "name": "Stop",
+      "center": [
+        -42,
+        24,
+        143
+      ],
+      "size": [
+        16,
+        20,
+        22
+      ],
+      "link": "body",
+      "grams": 12,
+      "mount": "Rear latching disconnect plus sense",
+      "radius": 0
+    },
+    {
+      "name": "Arm_switch",
+      "center": [
+        -54,
+        0,
+        149
+      ],
+      "size": [
+        8,
+        9,
+        9
+      ],
+      "link": "body",
+      "grams": 5,
+      "mount": "Rear momentary",
+      "radius": 0
+    },
+    {
+      "name": "Pack_liner",
+      "center": [
+        -11,
+        0,
+        119.25
+      ],
+      "size": [
+        36,
+        68,
+        2
+      ],
+      "link": "body",
+      "grams": 2,
+      "mount": "Compliant liner on flat bed, keep strap slots open",
+      "radius": 0
+    },
+    {
+      "name": "Pack",
+      "center": [
+        -11,
+        0,
+        130.25
+      ],
+      "size": [
+        37.5,
+        69,
+        19.5
+      ],
+      "link": "body",
+      "grams": 92,
+      "mount": "GEB 2S1P 1500 mAh 10C protected. Maximum dimensions, nominal mass. Leads and plug separate.",
+      "radius": 0
+    },
+    {
+      "name": "PCA9685",
+      "center": [
+        -28,
+        0,
+        169.5
+      ],
+      "size": [
+        18,
+        67,
+        29
+      ],
+      "link": "body",
+      "grams": 16,
+      "mount": "Driver carrier",
+      "radius": 0
+    },
+    {
+      "name": "Leg_regulator",
+      "center": [
+        0,
+        -25,
+        154
+      ],
+      "size": [
+        23,
+        42,
+        12
+      ],
+      "link": "body",
+      "grams": 12,
+      "mount": "Power shelf, four MG90S only",
+      "radius": 0
+    },
+    {
+      "name": "Upper_regulator",
+      "center": [
+        0,
+        17,
+        154
+      ],
+      "size": [
+        23,
+        40,
+        12
+      ],
+      "link": "body",
+      "grams": 12,
+      "mount": "Two neck and two shoulder servos only",
+      "radius": 0
+    },
+    {
+      "name": "Logic_regulator",
+      "center": [
+        0,
+        16,
+        169
+      ],
+      "size": [
+        16,
+        28,
+        14
+      ],
+      "link": "body",
+      "grams": 6,
+      "mount": "Separate logic branch",
+      "radius": 0
+    },
+    {
+      "name": "RTC",
+      "center": [
+        40,
+        0,
+        170
+      ],
+      "size": [
+        11,
+        33,
+        20
+      ],
+      "link": "body",
+      "grams": 6,
+      "mount": "Cell outward",
+      "radius": 0
+    },
+    {
+      "name": "MAX98357A",
+      "center": [
+        0,
+        -23,
+        171
+      ],
+      "size": [
+        12,
+        20,
+        18
+      ],
+      "link": "body",
+      "grams": 5,
+      "mount": "I2S amplifier",
+      "radius": 0
+    },
+    {
+      "name": "Fuse",
+      "center": [
+        -44,
+        0,
+        126
+      ],
+      "size": [
+        13,
+        29,
+        10
+      ],
+      "link": "body",
+      "grams": 5,
+      "mount": "Inside removable rear cover",
+      "radius": 0
+    },
+    {
+      "name": "WROOM",
+      "center": [
+        26,
+        -25,
+        144
+      ],
+      "size": [
+        15,
+        32,
+        57
+      ],
+      "link": "body",
+      "grams": 14,
+      "mount": "Logic rack, USB downward",
+      "radius": 0
+    },
+    {
+      "name": "MCP23017",
+      "center": [
+        26,
+        10,
+        151
+      ],
+      "size": [
+        15,
+        31,
+        30
+      ],
+      "link": "body",
+      "grams": 7,
+      "mount": "Logic rack",
+      "radius": 0
+    },
+    {
+      "name": "ADS1115",
+      "center": [
+        26,
+        10,
+        126
+      ],
+      "size": [
+        15,
+        28,
+        20
+      ],
+      "link": "body",
+      "grams": 5,
+      "mount": "Logic rack",
+      "radius": 0
+    },
+    {
+      "name": "BMI270",
+      "center": [
+        24,
+        36,
+        143
+      ],
+      "size": [
+        11,
+        16,
+        20
+      ],
+      "link": "body",
+      "grams": 3,
+      "mount": "Body datum, Z upright",
+      "radius": 0
+    },
+    {
+      "name": "right_touch",
+      "center": [
+        18,
+        -22,
+        309.5
+      ],
+      "size": [
+        17,
+        15,
+        5
+      ],
+      "link": "pitch",
+      "grams": 2,
+      "mount": "Support board behind crown. Check electrode coupling and adjust before bonding.",
+      "radius": 0
+    },
+    {
+      "name": "left_touch",
+      "center": [
+        18,
+        22,
+        309.5
+      ],
+      "size": [
+        17,
+        15,
+        5
+      ],
+      "link": "pitch",
+      "grams": 2,
+      "mount": "Support board behind crown. Check electrode coupling and adjust before bonding.",
+      "radius": 0
+    },
+    {
+      "name": "pitch_SG90",
+      "center": [
+        -6,
+        30,
+        274
+      ],
+      "size": [
+        34,
+        30,
+        14
+      ],
+      "link": "pitch",
+      "grams": 10,
+      "mount": "Shaft points toward fork",
+      "radius": 0
+    },
+    {
+      "name": "Voice_speaker",
+      "center": [
+        -48,
+        0,
+        274
+      ],
+      "size": [
+        10,
+        27,
+        18
+      ],
+      "link": "pitch",
+      "grams": 8,
+      "mount": "Rear vent with foam seat",
+      "radius": 0
+    },
+    {
+      "name": "AMOLED_31261",
+      "center": [
+        43.8,
+        0,
+        274
+      ],
+      "size": [
+        10.4,
+        48.96,
+        48.96
+      ],
+      "link": "pitch",
+      "grams": 25,
+      "mount": "Three M2.0-H3.5 standoffs",
+      "radius": 24.48
+    },
+    {
+      "name": "H2_plug",
+      "center": [
+        31.5,
+        0,
+        255.32
+      ],
+      "size": [
+        13,
+        22,
+        6
+      ],
+      "link": "pitch",
+      "grams": 2,
+      "mount": "Right angle 8-way plug keep-out",
+      "radius": 0
+    },
+    {
+      "name": "USB_C",
+      "center": [
+        44,
+        -25.1,
+        274
+      ],
+      "size": [
+        7,
+        1,
+        10
+      ],
+      "link": "pitch",
+      "grams": 0,
+      "mount": "Allow plug with display removed",
+      "radius": 0
+    },
+    {
+      "name": "left_ankle_MG90S",
+      "center": [
+        0,
+        69,
+        36
+      ],
+      "size": [
+        30,
+        34,
+        14
+      ],
+      "link": "left_hip",
+      "grams": 14,
+      "mount": "Shaft faces rear",
+      "radius": 0
+    },
+    {
+      "name": "left_sole_switch",
+      "center": [
+        9,
+        66,
+        5
+      ],
+      "size": [
+        8,
+        13,
+        9
+      ],
+      "link": "left_ankle",
+      "grams": 2,
+      "mount": "Compression boss on top of tread. Verify force and travel under real loads.",
+      "radius": 0
+    },
+    {
+      "name": "right_ankle_MG90S",
+      "center": [
+        0,
+        -69,
+        36
+      ],
+      "size": [
+        30,
+        34,
+        14
+      ],
+      "link": "right_hip",
+      "grams": 14,
+      "mount": "Shaft faces rear",
+      "radius": 0
+    },
+    {
+      "name": "right_sole_switch",
+      "center": [
+        9,
+        -66,
+        5
+      ],
+      "size": [
+        8,
+        13,
+        9
+      ],
+      "link": "right_ankle",
+      "grams": 2,
+      "mount": "Compression boss on top of tread. Verify force and travel under real loads.",
+      "radius": 0
+    }
+  ]
+}

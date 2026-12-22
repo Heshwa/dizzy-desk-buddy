@@ -1,0 +1,33 @@
+Item,Joint,X mm,Y mm,Z mm,Depth X,Width Y,Height Z,Mass allowance g,Mount
+Talk,body,51.05,0,170,9,9,9,5,Behind return key
+Music_speaker,body,51,0,136,14,29,29,15,Rear shoulder of grille
+left_SER0046,body,0,52,178,14,34,35,13,"Shoulder pocket, shaft outward"
+left_hip_MG90S,body,6,35,102,34,30,14,14,Insert through underside before retaining plate
+right_SER0046,body,0,-52,178,14,34,35,13,"Shoulder pocket, shaft outward"
+right_hip_MG90S,body,6,-35,102,34,30,14,14,Insert through underside before retaining plate
+yaw_SG90,body,6,0,192,34,14,30,10,Top cradle
+Master,body,-43,-24,143,14,16,18,7,Rear round switch
+Stop,body,-42,24,143,16,20,22,12,Rear latching disconnect plus sense
+Arm_switch,body,-54,0,149,8,9,9,5,Rear momentary
+Pack,body,-11,0,132,46,78,26,108,Insulated tray and two straps
+PCA9685,body,-28,0,169.5,18,67,29,16,Driver carrier
+Motor_regulator,body,0,-26,154,22,44,12,7,"Power shelf, D24V90F5 envelope"
+Logic_regulator,body,0,19,155,16,28,14,6,Separate logic branch
+RTC,body,40,0,170,11,33,20,6,Cell outward
+MAX98357A,body,0,-23,171,12,20,18,5,I2S amplifier
+Fuse,body,0,15,169,13,29,10,5,Accessible when rear is open
+WROOM,body,26,-25,144,15,32,57,14,"Logic rack, USB downward"
+MCP23017,body,26,10,151,15,31,30,7,Logic rack
+ADS1115,body,26,10,126,15,28,20,5,Logic rack
+BMI270,body,24,36,143,11,16,20,3,"Body datum, Z upright"
+right_touch,pitch,9,-23,315.25,17,15,5,2,Insulated pad under crown
+left_touch,pitch,9,23,315.25,17,15,5,2,Insulated pad under crown
+pitch_SG90,pitch,-6,30,274,34,30,14,10,Shaft points toward fork
+Voice_speaker,pitch,-48,0,274,10,27,18,8,Rear vent with foam seat
+AMOLED_31261,pitch,43.8,0,274,10.4,48.96,48.96,25,Three M2.0-H3.5 standoffs
+H2_plug,pitch,31.5,0,255.32,13,22,6,2,Right angle 8-way plug keep-out
+USB_C,pitch,44,-25.1,274,7,1,10,0,Allow plug with display removed
+left_ankle_MG90S,left_hip,0,69,36,30,34,14,14,Shaft faces rear
+left_sole_switch,left_ankle,42,66,5,8,13,9,2,Normally-open contact at sole opening
+right_ankle_MG90S,right_hip,0,-69,36,30,34,14,14,Shaft faces rear
+right_sole_switch,right_ankle,42,-66,5,8,13,9,2,Normally-open contact at sole opening

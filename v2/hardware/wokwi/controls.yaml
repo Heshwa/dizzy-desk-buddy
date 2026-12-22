@@ -1,0 +1,103 @@
+name: Dizzy V2 controls and motor lockouts
+version: 1
+steps:
+  - wait-serial: "BMI fixture OK"
+  - wait-serial: "OE=1 pulses=0"
+  - delay: 150ms
+  - set-control: {part-id: button0, name: pressed, value: 1}
+  - wait-serial: "RECORDING fixture"
+  - delay: 120ms
+  - set-control: {part-id: button0, name: pressed, value: 0}
+  - delay: 150ms
+  - set-control: {part-id: button0, name: pressed, value: 1}
+  - wait-serial: "STOP fixture"
+  - delay: 120ms
+  - set-control: {part-id: button0, name: pressed, value: 0}
+  - delay: 150ms
+  - set-control: {part-id: button1, name: pressed, value: 1}
+  - wait-serial: "PET left"
+  - delay: 120ms
+  - set-control: {part-id: button1, name: pressed, value: 0}
+  - delay: 150ms
+  - set-control: {part-id: button2, name: pressed, value: 1}
+  - wait-serial: "PET right"
+  - delay: 120ms
+  - set-control: {part-id: button2, name: pressed, value: 0}
+  - delay: 150ms
+  - set-control: {part-id: button3, name: pressed, value: 1}
+  - wait-serial: "ARM BLOCKED"
+  - set-control: {part-id: button3, name: pressed, value: 0}
+  - wait-serial: "OE=1 pulses=0"
+  - set-control: {part-id: button7, name: pressed, value: 1}
+  - delay: 150ms
+  - set-control: {part-id: button3, name: pressed, value: 1}
+  - wait-serial: "ARM BLOCKED"
+  - set-control: {part-id: button3, name: pressed, value: 0}
+  - wait-serial: "OE=1 pulses=0"
+  - set-control: {part-id: button8, name: pressed, value: 1}
+  - delay: 150ms
+  - set-control: {part-id: button9, name: pressed, value: 1}
+  - delay: 150ms
+  - set-control: {part-id: button3, name: pressed, value: 1}
+  - wait-serial: "ADC 3a20"
+  - wait-serial: "ARM BLOCKED"
+  - set-control: {part-id: button3, name: pressed, value: 0}
+  - wait-serial: "OE=1 pulses=0"
+  - set-control: {part-id: button9, name: pressed, value: 0}
+  - delay: 150ms
+  - set-control: {part-id: button3, name: pressed, value: 1}
+  - wait-serial: "ARMED 1"
+  - delay: 120ms
+  - set-control: {part-id: button3, name: pressed, value: 0}
+  - wait-serial: "OE=0 pulses=8"
+  - delay: 150ms
+  - set-control: {part-id: button3, name: pressed, value: 1}
+  - wait-serial: "ARMED 0"
+  - delay: 120ms
+  - set-control: {part-id: button3, name: pressed, value: 0}
+  - wait-serial: "OE=1 pulses=0"
+  - delay: 150ms
+  - set-control: {part-id: button3, name: pressed, value: 1}
+  - wait-serial: "ARMED 1"
+  - delay: 120ms
+  - set-control: {part-id: button3, name: pressed, value: 0}
+  - wait-serial: "OE=0 pulses=8"
+  - delay: 150ms
+  - set-control: {part-id: button4, name: pressed, value: 1}
+  - wait-serial: "MOTOR LOCKOUT STOP"
+  - delay: 120ms
+  - set-control: {part-id: button4, name: pressed, value: 0}
+  - wait-serial: "OE=1 pulses=0"
+  - delay: 150ms
+  - set-control: {part-id: button3, name: pressed, value: 1}
+  - wait-serial: "ARMED 1"
+  - delay: 120ms
+  - set-control: {part-id: button3, name: pressed, value: 0}
+  - wait-serial: "OE=0 pulses=8"
+  - delay: 150ms
+  - set-control: {part-id: button5, name: pressed, value: 1}
+  - wait-serial: "ADC 3138"
+  - wait-serial: "MOTOR LOCKOUT BATTERY"
+  - delay: 120ms
+  - set-control: {part-id: button5, name: pressed, value: 0}
+  - wait-serial: "OE=1 pulses=0"
+  - delay: 150ms
+  - set-control: {part-id: button3, name: pressed, value: 1}
+  - wait-serial: "ARMED 1"
+  - delay: 120ms
+  - set-control: {part-id: button3, name: pressed, value: 0}
+  - wait-serial: "OE=0 pulses=8"
+  - delay: 150ms
+  - set-control: {part-id: button6, name: pressed, value: 1}
+  - wait-serial: "Z 00"
+  - wait-serial: "MOTOR LOCKOUT TILT"
+  - delay: 120ms
+  - set-control: {part-id: button6, name: pressed, value: 0}
+  - wait-serial: "OE=1 pulses=0"
+  - delay: 150ms
+  - set-control: {part-id: button0, name: pressed, value: 1}
+  - wait-serial: "RECORDING fixture"
+  - delay: 120ms
+  - set-control: {part-id: button0, name: pressed, value: 0}
+  - delay: 150ms
+  - wait-serial: "STOP after 30 seconds"

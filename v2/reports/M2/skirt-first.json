@@ -1,0 +1,125 @@
+{
+  "invalid": [],
+  "prints": 50,
+  "envelopes": 34,
+  "tests": {
+    "static": 1,
+    "fork": 42,
+    "neck": 42,
+    "neck_wire": 42,
+    "wave": 168,
+    "arms": 83,
+    "left_ankle": 35,
+    "left_hip": 35,
+    "feet": 105,
+    "right_ankle": 35,
+    "right_hip": 35,
+    "motor_insertion": 112,
+    "pack": 41
+  },
+  "threshold_mm3": 0.01,
+  "failures": {
+    "static | Spine | left_hip_skirt": {
+      "mm3": 8.949,
+      "at": 0,
+      "bounds": [
+        24.0,
+        47.25,
+        97.5,
+        25.5,
+        50.31,
+        100.2
+      ]
+    },
+    "static | Spine | right_hip_skirt": {
+      "mm3": 8.982,
+      "at": 0,
+      "bounds": [
+        24.0,
+        -50.3,
+        97.5,
+        25.5,
+        -47.25,
+        100.2
+      ]
+    },
+    "static | left_calf | left_hip_skirt": {
+      "mm3": 351.845,
+      "at": 0,
+      "bounds": [
+        -17.58,
+        75.17,
+        88.1,
+        17.58,
+        82.2,
+        97.85
+      ]
+    },
+    "static | right_calf | right_hip_skirt": {
+      "mm3": 351.04,
+      "at": 0,
+      "bounds": [
+        -17.58,
+        -82.2,
+        88.1,
+        17.57,
+        -75.18,
+        97.86
+      ]
+    },
+    "static | left_hip_MG90S | left_hip_skirt": {
+      "mm3": 0.168,
+      "at": 0,
+      "bounds": [
+        22.49,
+        47.25,
+        95.0,
+        23.0,
+        47.71,
+        100.2
+      ]
+    },
+    "static | right_hip_MG90S | right_hip_skirt": {
+      "mm3": 0.176,
+      "at": 0,
+      "bounds": [
+        22.49,
+        -47.73,
+        95.0,
+        23.0,
+        -47.25,
+        100.2
+      ]
+    },
+    "left_hip | left_calf | left_hip_skirt": {
+      "mm3": 513.655,
+      "at": [
+        14,
+        18
+      ],
+      "bounds": [
+        -11.28,
+        52.75,
+        81.0,
+        27.7,
+        82.2,
+        99.14
+      ]
+    },
+    "right_hip | right_calf | right_hip_skirt": {
+      "mm3": 513.043,
+      "at": [
+        -14,
+        18
+      ],
+      "bounds": [
+        -27.69,
+        -82.2,
+        81.0,
+        11.27,
+        -52.75,
+        99.15
+      ]
+    }
+  }
+}

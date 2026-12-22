@@ -1,7 +1,7 @@
 {
   "test": "PASS",
   "fixture": "Chrome fake microphone",
-  "reply": "You: Look left.\nDizzy: Turning my head to the left.",
+  "reply": "You: Look left\nDizzy: Turning my head to the left.",
   "checked": [
     "reactions",
     "local floor arming",

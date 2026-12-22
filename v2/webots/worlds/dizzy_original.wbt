@@ -1,0 +1,162 @@
+#VRML_SIM R2025a utf8
+WorldInfo {
+  title "Dizzy • November proportions"
+  basicTimeStep 8
+  contactProperties [ ContactProperties { material1 "default" material2 "default" coulombFriction [ 0.78 ] bounce 0 softCFM 0.0002 } ]
+}
+Viewpoint { follow "Dizzy original" orientation -0.093065 0.019941 0.99546 2.721304 position .52 -.234 .226 fieldOfView .83 }
+Background { skyColor [ .09 .14 .18 ] }
+DirectionalLight { direction -.7 -.8 -1 intensity 1.35 castShadows TRUE }
+DirectionalLight { direction -.4 1 -1 intensity .7 }
+Solid {
+  translation 0 0 -.012
+  children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor .44 .54 .60 roughness 0.67 metalness 0 }
+      geometry Box { size 2 2 .024 } } ] } ]
+  boundingObject Box { size 2 2 .024 }
+}
+Robot {
+  translation 0 0 .081
+  name "Dizzy original"
+  customData "original"
+  supervisor TRUE
+  controller "dizzy_v2"
+  selfCollision TRUE
+  children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.91 0.93 0.93 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/body_0.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.092 0.13 0.15 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/body_1.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.36 0.49 0.56 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/body_2.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.044 0.061 0.07 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/body_3.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.425 0.71 0.68 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/body_4.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.18 0.26 0.3 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/body_5.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.122 0.178 0.205 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/body_6.obj" ] } } ] } HingeJoint {
+      jointParameters HingeJointParameters { axis 0 0 1 anchor 0 0 .069 minStop -0.785398 maxStop 0.785398 dampingConstant 0.012 }
+      device [
+        RotationalMotor { name "yaw" maxVelocity 4 maxTorque 0.11
+          minPosition -0.785398 maxPosition 0.785398 acceleration 15 }
+        PositionSensor { name "yaw_angle" }
+      ]
+      endPoint Solid { name "Neck" translation 0 0 .069 children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.36 0.49 0.56 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/yaw_0.obj" ] } } ] } HingeJoint {
+      jointParameters HingeJointParameters { axis 0 -1 0 anchor 0 0 .046 minStop -0.349066 maxStop 0.436333 dampingConstant 0.012 }
+      device [
+        RotationalMotor { name "pitch" maxVelocity 4 maxTorque 0.11
+          minPosition -0.349066 maxPosition 0.436333 acceleration 15 }
+        PositionSensor { name "pitch_angle" }
+      ]
+      endPoint Solid { name "Helmet" translation 0 0 .046 children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.91 0.93 0.93 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/pitch_0.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.135 0.165 0.18 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/pitch_1.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.068 0.091 0.105 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/pitch_2.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.36 0.49 0.56 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/pitch_3.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.425 0.71 0.68 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/pitch_4.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.735 0.93 0.89 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/pitch_5.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.122 0.178 0.205 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/pitch_6.obj" ] } } ] } ]
+     boundingObject Sphere { radius .039 } physics Physics { density -1 mass 0.092 } }
+    } ]
+     boundingObject Cylinder { radius .015 height .009 } physics Physics { density -1 mass 0.017 } }
+    } HingeJoint {
+      jointParameters HingeJointParameters { axis 0 -1 0 anchor 0 0.047 -.008 minStop -0.24435 maxStop 0.24435 dampingConstant 0.012 }
+      device [
+        RotationalMotor { name "left_hip" maxVelocity 4 maxTorque 0.17
+          minPosition -0.24435 maxPosition 0.24435 acceleration 15 }
+        PositionSensor { name "left_hip_angle" }
+      ]
+      endPoint Solid { name "left leg" translation 0 0.047 -.008 children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.36 0.49 0.56 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/left_hip_0.obj" ] } } ] } HingeJoint {
+      jointParameters HingeJointParameters { axis 1 0 0 anchor 0 0 -.047 minStop -0.31416 maxStop 0.31416 dampingConstant 0.012 }
+      device [
+        RotationalMotor { name "left_ankle" maxVelocity 4 maxTorque 0.17
+          minPosition -0.31416 maxPosition 0.31416 acceleration 15 }
+        PositionSensor { name "left_ankle_angle" }
+      ]
+      endPoint Solid { name "left shoe" translation 0 0 -.047 children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.092 0.13 0.15 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/left_ankle_0.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.122 0.178 0.205 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/left_ankle_1.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.28 0.34 0.37 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/left_ankle_2.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.91 0.93 0.93 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/left_ankle_3.obj" ] } } ] } ]
+     boundingObject Pose { translation .009 0 -.021 children [ Box { size .072 .044 .010 } ] } physics Physics { density -1 mass 0.028 } }
+    } ]
+     boundingObject Pose { translation 0 0 -.026 children [ Box { size .035 .030 .033 } ] } physics Physics { density -1 mass 0.042 } }
+    } HingeJoint {
+      jointParameters HingeJointParameters { axis 0 -1 0 anchor 0 0.066 .051 minStop -0.00872665 maxStop 2.86234 dampingConstant 0.012 }
+      device [
+        RotationalMotor { name "left_arm" maxVelocity 4 maxTorque 0.1
+          minPosition 0 maxPosition 2.86234 acceleration 15 }
+        PositionSensor { name "left_arm_angle" }
+      ]
+      endPoint Solid { name "left arm" translation 0 0.066 .051 children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.122 0.178 0.205 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/left_arm_0.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.425 0.71 0.68 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/left_arm_1.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.36 0.49 0.56 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/left_arm_2.obj" ] } } ] } ]
+     boundingObject Pose { translation .002 0 -.014 children [ Box { size .021 .022 .060 } ] } physics Physics { density -1 mass 0.024 } }
+    } HingeJoint {
+      jointParameters HingeJointParameters { axis 0 -1 0 anchor 0 -0.047 -.008 minStop -0.24435 maxStop 0.24435 dampingConstant 0.012 }
+      device [
+        RotationalMotor { name "right_hip" maxVelocity 4 maxTorque 0.17
+          minPosition -0.24435 maxPosition 0.24435 acceleration 15 }
+        PositionSensor { name "right_hip_angle" }
+      ]
+      endPoint Solid { name "right leg" translation 0 -0.047 -.008 children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.36 0.49 0.56 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/right_hip_0.obj" ] } } ] } HingeJoint {
+      jointParameters HingeJointParameters { axis 1 0 0 anchor 0 0 -.047 minStop -0.31416 maxStop 0.31416 dampingConstant 0.012 }
+      device [
+        RotationalMotor { name "right_ankle" maxVelocity 4 maxTorque 0.17
+          minPosition -0.31416 maxPosition 0.31416 acceleration 15 }
+        PositionSensor { name "right_ankle_angle" }
+      ]
+      endPoint Solid { name "right shoe" translation 0 0 -.047 children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.092 0.13 0.15 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/right_ankle_0.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.122 0.178 0.205 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/right_ankle_1.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.28 0.34 0.37 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/right_ankle_2.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.91 0.93 0.93 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/right_ankle_3.obj" ] } } ] } ]
+     boundingObject Pose { translation .009 0 -.021 children [ Box { size .072 .044 .010 } ] } physics Physics { density -1 mass 0.028 } }
+    } ]
+     boundingObject Pose { translation 0 0 -.026 children [ Box { size .035 .030 .033 } ] } physics Physics { density -1 mass 0.042 } }
+    } HingeJoint {
+      jointParameters HingeJointParameters { axis 0 -1 0 anchor 0 -0.066 .051 minStop -0.00872665 maxStop 2.86234 dampingConstant 0.012 }
+      device [
+        RotationalMotor { name "right_arm" maxVelocity 4 maxTorque 0.1
+          minPosition 0 maxPosition 2.86234 acceleration 15 }
+        PositionSensor { name "right_arm_angle" }
+      ]
+      endPoint Solid { name "right arm" translation 0 -0.066 .051 children [ Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.122 0.178 0.205 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/right_arm_0.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.425 0.71 0.68 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/right_arm_1.obj" ] } } ] } Pose { translation 0 0 0 rotation 0 0 1 0
+      children [ Shape { appearance PBRAppearance { baseColor 0.36 0.49 0.56 roughness 0.67 metalness 0 }
+      geometry Mesh { url [ "../../cad/original/meshes/right_arm_2.obj" ] } } ] } ]
+     boundingObject Pose { translation .002 0 -.014 children [ Box { size .021 .022 .060 } ] } physics Physics { density -1 mass 0.024 } }
+    } ]
+  boundingObject Pose { translation 0 0 .025 children [ Box { size .078 .090 .090 } ] }
+  physics Physics { density -1 mass .295 centerOfMass [ 0 0 .018 ] }
+}

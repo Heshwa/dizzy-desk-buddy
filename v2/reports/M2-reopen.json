@@ -1,0 +1,18 @@
+{
+  "FreeCAD": [
+    "1",
+    "1",
+    "4"
+  ],
+  "FCStd": 86,
+  "Dizzy_M2": {
+    "count": 52,
+    "invalid": [],
+    "expected": 52
+  },
+  "M2_with_envelopes": {
+    "count": 86,
+    "invalid": [],
+    "expected": 86
+  }
+}

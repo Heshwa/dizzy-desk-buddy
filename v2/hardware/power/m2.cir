@@ -1,0 +1,43 @@
+* M2 instantaneous 2S envelope. Two distinct motor converters, 5A per regulated branch.
+.param P=7.4 RPACK=.05 UPPER=2.46 LEG=4 ENABLE=1 RLINE=.035
+Vpack pcm 0 {P}
+Rpack pcm batt {RPACK}
+Cpack batt 0 100u
+* Constant power demand, 80 percent efficiency. Inputs include bleed current and output charging.
+Binput batt 0 I=(max(0,-I(Bupper))*5+max(0,-I(Bleg))*5+max(0,-I(Blogic))*5.02)/(max(V(batt),2)*.8)+.03
+Blogic sl 0 V=min(5.02,max(0,V(batt)-.75))
+Rlogic sl logic .045
+Clogic logic 0 470u
+Ilogic logic 0 PWL(0 .42 .1 .42 .1001 1.45 .8 1.45 .801 .70 1 .7)
+* Dropout allowance 1 V. Ideal motor disconnect opens both branches, shunts downstream caps.
+Vcut cut 0 PWL(0 {ENABLE} .880 {ENABLE} .8801 0 1 0)
+Bupper su 0 V=min(5,max(0,V(batt)-1))
+Bleg sf 0 V=min(5,max(0,V(batt)-1))
+.model iso sw(Ron=.001 Roff=1e9 Vt=.5 Vh=.01)
+Su su ou cut 0 iso
+Sf sf ofe cut 0 iso
+Ru ou upper {RLINE}
+Rf ofe feet {RLINE}
+Cu upper 0 1000u
+Cf feet 0 1000u
+* Switched discharge, interlocked with the disconnect. Verify on real hardware.
+Boff discharge 0 V=1-V(cut)
+Sdu upper du discharge 0 iso
+Sdf feet df discharge 0 iso
+Rdu du 0 47
+Rdf df 0 47
+Vprofile load 0 PWL(0 .025 .06 .025 .0601 .31 .12 .31 .1201 .62 .18 .62
++ .1801 .3 .3 .3 .3001 1 .316 1 .3161 .58 .60 .58 .6001 .09 .95 .09)
+Bu upper 0 I=V(cut)*V(load)*UPPER
+Bf feet 0 I=V(cut)*V(load)*LEG
+.tran .0001 1.1
+.meas tran logic_min MIN V(logic) FROM=.01 TO=1.1
+.meas tran upper_min MIN V(upper) FROM=.01 TO=.85
+.meas tran legs_min MIN V(feet) FROM=.01 TO=.85
+.meas tran battery_min MIN V(batt) FROM=.01 TO=.85
+.meas tran input_peak MIN I(Vpack) FROM=.01 TO=.85
+.meas tran coast_u MAX V(upper) FROM=1.03 TO=1.10
+.meas tran coast_f MAX V(feet) FROM=1.03 TO=1.10
+.meas tran motor_peak MAX V(feet) FROM=.01 TO=.85
+.meas tran aux_peak MAX V(upper) FROM=.01 TO=.85
+.end

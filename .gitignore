@@ -1,5 +1,6 @@
 .venv/
 .env
+/wokwi-token
 __pycache__/
 .pytest_cache/
 runtime/

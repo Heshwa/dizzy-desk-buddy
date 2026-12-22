@@ -1,49 +1,51 @@
 {
   "shuffle": {
     "motion": "shuffle",
-    "distance": 0.3160935549843972,
-    "forward": 0.30353428930344883,
+    "profile": "reach",
+    "distance": 0.31885432609356595,
+    "forward": 0.31636258018404795,
     "fell": false,
-    "max_tilt": 13.56628385495814,
+    "max_tilt": 14.397866573624695,
     "cycles": 10,
     "observed_peak_joint_deg": [
       0.0,
       0.0,
-      2.69,
-      2.37,
-      11.92,
-      11.97,
-      16.11,
-      16.11
+      0.0,
+      0.0,
+      10.94,
+      10.97,
+      10.06,
+      11.62
     ],
     "observed_min_joint_deg": [
-      -0.0,
       0.0,
       0.0,
       0.0,
-      -11.83,
-      -11.72,
-      -9.78,
-      -16.11
+      0.0,
+      -9.68,
+      -9.75,
+      -8.01,
+      -11.62
     ],
     "observed_max_joint_deg": [
-      -0.0,
       0.0,
-      2.69,
-      2.37,
-      11.92,
-      11.97,
-      16.11,
-      9.78
+      0.0,
+      0.0,
+      0.0,
+      10.94,
+      10.97,
+      10.06,
+      8.04
     ],
     "pass": true
   },
   "sway": {
     "motion": "sway",
-    "distance": 0.0019468815396677162,
-    "forward": 1.4331830740612154e-05,
+    "profile": "reach",
+    "distance": 0.002806687559082301,
+    "forward": 1.958636029345002e-06,
     "fell": false,
-    "max_tilt": 0.01517532444477608,
+    "max_tilt": 0.02582708476961171,
     "cycles": 50,
     "observed_peak_joint_deg": [
       17.87,
@@ -79,10 +81,11 @@
   },
   "heel": {
     "motion": "heel",
-    "distance": 0.003958396275991017,
-    "forward": -2.5633707455797737e-05,
+    "profile": "reach",
+    "distance": 0.0015145301341640126,
+    "forward": 2.927587770176333e-06,
     "fell": false,
-    "max_tilt": 4.539319465871919,
+    "max_tilt": 0.6426138868042587,
     "cycles": 50,
     "observed_peak_joint_deg": [
       0.0,
@@ -91,37 +94,38 @@
       64.22,
       0.0,
       0.0,
-      12.33,
-      12.47
+      7.9,
+      8.06
     ],
     "observed_min_joint_deg": [
-      -0.0,
+      0.0,
       -8.95,
       0.0,
       0.0,
       0.0,
       0.0,
-      0.0,
-      -12.47
+      -7.14,
+      -8.06
     ],
     "observed_max_joint_deg": [
-      -0.0,
+      0.0,
       8.92,
       64.22,
       64.22,
       0.0,
       0.0,
-      12.33,
-      -0.0
+      7.9,
+      7.13
     ],
     "pass": true
   },
   "bounce": {
     "motion": "bounce",
-    "distance": 0.0017667453260875752,
-    "forward": 1.032092210110963e-05,
+    "profile": "reach",
+    "distance": 0.002540720227018394,
+    "forward": 1.8336814024034056e-06,
     "fell": false,
-    "max_tilt": 0.014028089344573601,
+    "max_tilt": 0.02570523588392975,
     "cycles": 50,
     "observed_peak_joint_deg": [
       13.4,
@@ -157,16 +161,17 @@
   },
   "limits": {
     "motion": "limits",
-    "distance": 0.00020067067584234762,
-    "forward": -0.0001822253955384926,
+    "profile": "reach",
+    "distance": 2.16243806485975e-14,
+    "forward": 1.7639598556826088e-15,
     "fell": false,
-    "max_tilt": 0.27313933321927386,
+    "max_tilt": 0.0019113379725589034,
     "cycles": 0,
     "observed_peak_joint_deg": [
       45.2,
       25.11,
-      78.05,
-      78.24,
+      164.63,
+      164.63,
       0.0,
       0.0,
       0.0,
@@ -175,22 +180,69 @@
     "observed_min_joint_deg": [
       -45.11,
       -20.0,
-      -0.27,
-      -0.27,
+      -0.58,
+      -0.58,
       0.0,
       0.0,
-      0.0,
-      -0.0
+      -0.0,
+      0.0
     ],
     "observed_max_joint_deg": [
       45.2,
       25.11,
-      78.05,
-      78.24,
+      164.63,
+      164.63,
+      0.0,
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "pass": true
+  },
+  "wave": {
+    "motion": "wave",
+    "profile": "reach",
+    "distance": 2.0242730975076786e-13,
+    "forward": 1.4963937864785862e-14,
+    "fell": false,
+    "max_tilt": 0.0007581000389534812,
+    "cycles": 3,
+    "observed_peak_joint_deg": [
       0.0,
       0.0,
       0.0,
-      -0.0
+      162.92,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "observed_min_joint_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "observed_max_joint_deg": [
+      0.0,
+      0.0,
+      0.0,
+      162.92,
+      0.0,
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "idle_arm_excursion_deg": 0.0,
+    "strokes": 3,
+    "returned_deg": 0.0,
+    "reach_palm_z_mm": [
+      249.86,
+      264.02
     ],
     "pass": true
   }

@@ -1,0 +1,48 @@
+{
+  "corners": 448,
+  "range": [
+    {
+      "input_V": 6.3,
+      "low_error_mV": -15.144,
+      "high_error_mV": 17.046
+    },
+    {
+      "input_V": 6.8,
+      "low_error_mV": -15.877,
+      "high_error_mV": 17.932
+    },
+    {
+      "input_V": 7.44,
+      "low_error_mV": -16.815,
+      "high_error_mV": 19.065
+    },
+    {
+      "input_V": 7.65,
+      "low_error_mV": -17.123,
+      "high_error_mV": 19.438
+    },
+    {
+      "input_V": 7.8,
+      "low_error_mV": -17.342,
+      "high_error_mV": 19.703
+    },
+    {
+      "input_V": 8.4,
+      "low_error_mV": -18.222,
+      "high_error_mV": 20.766
+    },
+    {
+      "input_V": 8.5,
+      "low_error_mV": -18.368,
+      "high_error_mV": 20.943
+    }
+  ],
+  "off_bound_V": 0.09989979999999998,
+  "ngspice_V": {
+    "off_max": 0.0998103,
+    "above_supply": 0.0998103,
+    "live": 2.1269,
+    "after": 0.0998103
+  },
+  "scope": "Ideal switch timing, 5 ms supply ramps and 50 pF at A0. Excludes ADC gain, abrupt brownouts, PCB, pack, leakage outside model, pickup and regulator response. Scope full power sequence and calibrate."
+}

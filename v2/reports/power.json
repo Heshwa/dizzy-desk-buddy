@@ -2,7 +2,9 @@
   {
     "case": "fresh",
     "test": "PASS",
+    "within_candidate_5A": true,
     "rails_in_bounds": true,
+    "above_motor_cutoff": true,
     "board_min": 4.95465,
     "motor_min": 4.85594,
     "battery_min": 8.1162,
@@ -12,7 +14,9 @@
   {
     "case": "nominal",
     "test": "PASS",
+    "within_candidate_5A": true,
     "rails_in_bounds": true,
+    "above_motor_cutoff": true,
     "board_min": 4.95465,
     "motor_min": 4.85594,
     "battery_min": 6.89977,
@@ -22,7 +26,9 @@
   {
     "case": "low charge",
     "test": "PASS",
+    "within_candidate_5A": true,
     "rails_in_bounds": true,
+    "above_motor_cutoff": false,
     "board_min": 4.95465,
     "motor_min": 4.85594,
     "battery_min": 6.33444,
@@ -32,7 +38,9 @@
   {
     "case": "aged pack",
     "test": "PASS",
+    "within_candidate_5A": true,
     "rails_in_bounds": false,
+    "above_motor_cutoff": false,
     "board_min": 4.31422,
     "motor_min": 3.98192,
     "battery_min": 5.13512,
@@ -42,11 +50,37 @@
   {
     "case": "undercharged pack",
     "test": "PASS",
+    "within_candidate_5A": true,
     "rails_in_bounds": false,
+    "above_motor_cutoff": false,
     "board_min": 4.95465,
     "motor_min": 4.70451,
     "battery_min": 5.84885,
     "input_max": 6.54729,
+    "after_cut": 6.95595e-27
+  },
+  {
+    "case": "open motor supply after cut",
+    "test": "PASS",
+    "within_candidate_5A": true,
+    "rails_in_bounds": true,
+    "above_motor_cutoff": true,
+    "board_min": 4.95465,
+    "motor_min": 4.85532,
+    "battery_min": 6.89977,
+    "input_max": 5.55808,
+    "after_cut": 4.93386
+  },
+  {
+    "case": "6.46 A hypothetical motor overload",
+    "test": "PASS",
+    "within_candidate_5A": false,
+    "rails_in_bounds": true,
+    "above_motor_cutoff": false,
+    "board_min": 4.95465,
+    "motor_min": 4.80612,
+    "battery_min": 6.75391,
+    "input_max": 7.17879,
     "after_cut": 6.95595e-27
   }
 ]

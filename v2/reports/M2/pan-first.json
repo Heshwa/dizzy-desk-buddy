@@ -1,0 +1,59 @@
+{
+  "invalid": [],
+  "prints": 48,
+  "envelopes": 34,
+  "tests": {
+    "static": 1
+  },
+  "threshold_mm3": 0.01,
+  "failures": {
+    "static | Belly_pan | left_calf": {
+      "mm3": 54.002,
+      "at": 0,
+      "bounds": [
+        -10.71,
+        44.2,
+        78.26,
+        10.76,
+        47.0,
+        82.41
+      ]
+    },
+    "static | Belly_pan | right_calf": {
+      "mm3": 53.936,
+      "at": 0,
+      "bounds": [
+        -10.76,
+        -47.0,
+        78.24,
+        10.76,
+        -44.16,
+        82.42
+      ]
+    },
+    "static | Spine | left_hip_MG90S": {
+      "mm3": 36.75,
+      "at": 0,
+      "bounds": [
+        21.5,
+        37.5,
+        105.5,
+        23.0,
+        44.5,
+        109.0
+      ]
+    },
+    "static | Spine | right_hip_MG90S": {
+      "mm3": 36.75,
+      "at": 0,
+      "bounds": [
+        21.5,
+        -44.5,
+        105.5,
+        23.0,
+        -37.5,
+        109.0
+      ]
+    }
+  }
+}

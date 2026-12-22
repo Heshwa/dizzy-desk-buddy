@@ -22,6 +22,7 @@ std::atomic<int64_t> reaction_started{0},timer_at{0},watch_start{0},watch_value{
 std::atomic<bool> record_requested{false},phone_connected{false},phone_playing{false},
     phone_discoverable{false},bridge_online{false},armed{false},floor_mode{false},motor_fault{false};
 std::atomic<float> battery_voltage{0};
+static bool start_ready=false; // protected by lock
 char status_text[100]{};
 namespace {
 std::recursive_mutex lock;
@@ -131,7 +132,7 @@ void react(PetEvent event){
 // A failed or implausible IMU read keeps the fault latched.
 bool clear_fault_if_safe(){
     std::lock_guard<std::recursive_mutex> guard(lock);
-    if(!dizzy_safety::can_clear_fault(ready_io,cut_switch,battery_voltage,[](float &tilt){return board_imu(tilt);}))return false;
+    if(!start_ready || !dizzy_safety::can_clear_fault(ready_io,cut_switch,battery_voltage,[](float &tilt){return board_imu(tilt);}))return false;
     motor_fault=false;
     return true;
 }
@@ -143,7 +144,7 @@ void latch_stop() {
 bool local_arm(){
 #if CONFIG_DIZZY_ALLOW_FLOOR
     std::lock_guard<std::recursive_mutex> guard(lock);
-    if(!dizzy_safety::can_floor_arm(ready_io,cut_switch,ringing,settings.quiet,battery_voltage,
+    if(!start_ready || !dizzy_safety::can_floor_arm(ready_io,cut_switch,ringing,settings.quiet,battery_voltage,
        (board_buttons() & (LeftFoot | RightFoot)) == (LeftFoot | RightFoot),
        [](float &tilt){return board_imu(tilt);}))return false;
     floor_mode=true;armed=true;motor_fault=false;
@@ -263,7 +264,7 @@ cJSON *execute(const char *action,const cJSON *args){
         settings.volume=lround(level*100);save_settings();
     }else if(same(action,"head_turn")||same(action,"head_pitch")||same(action,"arm_lift")||same(action,"arms_pose")||same(action,"motion_play")){
 #if CONFIG_DIZZY_ALLOW_MOTORS
-        if(!dizzy_safety::motion_allowed(ready_io,motor_fault,cut_switch,battery_voltage,settings.quiet,ringing))
+        if(!start_ready || !dizzy_safety::motion_allowed(ready_io,motor_fault,cut_switch,battery_voltage,settings.quiet,ringing))
             return reply(false,"Motion is locked. Check power and the local controls.");
         if(same(action,"head_turn")||same(action,"head_pitch")){
             const bool yaw=same(action,"head_turn");
@@ -277,10 +278,16 @@ cJSON *execute(const char *action,const cJSON *args){
             return reply(true,nullptr,move);
         }else if(same(action,"arm_lift")){
             const char *side=str(args,"side");
+#if CONFIG_DIZZY_SER0046
+            double degree=num(args,"degrees",160);
+            constexpr int limit=164;
+#else
             double degree=num(args,"degrees",65);
-            if((!same(side,"left")&&!same(side,"right"))||!between(degree,0,90))return reply(false,"Choose a side and an angle of at most 90 degrees.");
+            constexpr int limit=90;
+#endif
+            if((!same(side,"left")&&!same(side,"right"))||!between(degree,0,limit))return reply(false,"Invalid side or angle for the fitted shoulder.");
             motion=DIZZY_REST;targets[same(side,"left")?2:3]=degree;
-            arm_return=milliseconds()+2000;
+            arm_return=milliseconds()+(degree>90?3500:2000);
         }else {
             const char *choice=same(action,"arms_pose")?str(args,"pose"):str(args,"name");
             if(same(choice,"rest"))stop_motion();
@@ -292,8 +299,11 @@ cJSON *execute(const char *action,const cJSON *args){
                 for(int i=1;i<6;++i)if(same(choice,motion_names[i]))selected=i;
                 if(!selected)return reply(false,"Unknown dance or wave.");
                 if(selected>DIZZY_WAVE&&(!armed||!floor_mode))return reply(false,"Arm floor motion on the robot first.");
-                double seconds=num(args,"seconds",selected==DIZZY_SHUFFLE?1200.0/settings.tempo:selected==DIZZY_WAVE?3:60);
+                double seconds=num(args,"seconds",selected==DIZZY_SHUFFLE?1200.0/settings.tempo:selected==DIZZY_WAVE?8.4:60);
                 if(!between(seconds,1,60))return reply(false,"Choose a duration of 1–60 seconds.");
+#if CONFIG_DIZZY_M2_GAIT
+                if(selected==DIZZY_SHUFFLE)seconds=DIZZY_M2_SECONDS;
+#endif
                 motion=selected;launch_at=milliseconds();finish_at=launch_at+(int64_t)(seconds*1000);
             }
         }
@@ -359,19 +369,44 @@ extern "C" void app_main(){
     for(const auto &a:settings.alarms)alarm_id=std::max(alarm_id,a.id+1);
     setenv("TZ","IST-5:30",1);tzset();
     ready_io=board_init();
+#if CONFIG_DIZZY_ALLOW_MOTORS
+    // Motor-enabled builds require a fresh local key press even after a clean reset.
+    motor_fault=true;
+#endif
     const auto rtc=board_rtc_read();
     if(rtc>1700000000){timeval current{rtc,0};settimeofday(&current,nullptr);}
     phone_setup();setup_interface();setup_network();
-    uint8_t previous=0, last=0;
-    int64_t pad_at=0, tap_at=0, read_at=0;
+    uint8_t previous=ArmKey, last=ArmKey;
+    int64_t pad_at=0, tap_at=0;
     time_t seen=0;
     int last_gain=-1;
+    dizzy_safety::StartWindow start_window;
     while(true){
+        TickType_t cycle_start=xTaskGetTickCount();
         const auto t=milliseconds();
         uint8_t raw=board_buttons();
+        // Never debounce assertion of STOP. A failed expander read also returns StopKey.
+        if(raw&StopKey){
+            cut_switch=true;
+            if(!motor_fault)latch_stop();
+        }else if(raw==last){
+            cut_switch=false;
+        }
+        {
+            // Qualify this cycle before a local arm key can clear the stop.
+            std::lock_guard<std::recursive_mutex> guard(lock);
+            battery_voltage=board_battery();
+            start_ready=start_window.sample(cut_switch ? 0.f : battery_voltage.load());
+#if CONFIG_DIZZY_ALLOW_MOTORS
+            if(!motor_fault){
+                float tilt=0;
+                const bool imu_ok=board_imu(tilt);
+                if(dizzy_safety::should_latch_stop(imu_ok,tilt,battery_voltage))latch_stop();
+            }
+#endif
+        }
         if(raw==last&&raw!=previous) {
             uint8_t rise=raw&~previous, fall=previous&~raw;
-            cut_switch=raw&StopKey;
             if(rise&Talk)toggle_record();
             if(rise&ArmKey) {
                 if(floor_mode){armed=false;floor_mode=false;}
@@ -380,7 +415,6 @@ extern "C" void app_main(){
                     // after a fresh upright IMU reading and a healthy battery (see clear_fault_if_safe).
                 }
             }
-            if(rise&StopKey)latch_stop();
             if(rise&(LeftPad|RightPad)){
                 if(ringing){auto *a=execute("alarm_snooze",nullptr);cJSON_Delete(a);}
                 else pad_at=t;
@@ -395,14 +429,6 @@ extern "C" void app_main(){
         }
         last=raw;
         if(tap_at&&t-tap_at>=350){react(Petted);tap_at=0;}
-        if(t-read_at>=100){
-            read_at=t; battery_voltage=board_battery();
-            if(armed){
-                float tilt=0;
-                const bool imu_ok=board_imu(tilt);
-                if(dizzy_safety::should_latch_stop(imu_ok,tilt,battery_voltage))latch_stop();
-            }
-        }
         const auto now=time(nullptr);
         if(now!=seen){std::lock_guard<std::recursive_mutex> guard(lock);alarms_tick(now);seen=now;}
         {
@@ -412,16 +438,32 @@ extern "C" void app_main(){
             if(arm_return&&t>=arm_return){targets[2]=targets[3]=0;arm_return=0;}
             if(head_return&&t>=head_return){targets[0]=targets[1]=0;head_return=0;}
             auto target=targets;
+#if CONFIG_DIZZY_M2_GAIT
+            if(motion==DIZZY_SHUFFLE){
+#if CONFIG_DIZZY_M2_LIGHT
+                dizzy_m2_walk_light((t-launch_at)/1000.0,target.data());
+#else
+                dizzy_m2_walk((t-launch_at)/1000.0,target.data());
+#endif
+            }
+            else
+#endif
             if(motion!=DIZZY_REST)dizzy_pose(motion,(t-launch_at)/1000.0,settings.tempo,target.data());
+#if !CONFIG_DIZZY_SER0046
+            if(motion==DIZZY_WAVE)target[3]*=84.f/164.f;
+#endif
             for(int axis=0;axis<8;++axis)angles[axis]+=std::clamp(target[axis]-angles[axis],-1.8f,1.8f);
 #if CONFIG_DIZZY_ALLOW_MOTORS
-            board_servo(dizzy_safety::servo_power_allowed(ready_io,cut_switch,motor_fault,battery_voltage),angles.data());
+            bool enable=dizzy_safety::servo_power_allowed(ready_io,cut_switch,motor_fault,battery_voltage);
+            if(!board_servo(enable,angles.data()))latch_stop();
 #else
             board_servo(false,nullptr);
 #endif
             int gain=settings.quiet?0:voice!=Ready||ringing?settings.volume*15/100:settings.volume;
             if(t%1000<25 || gain!=last_gain) { phone_command("GAIN",gain,false);last_gain=gain; }
         }
-        vTaskDelay(pdMS_TO_TICKS(20));
+        // Include sensor reads and the PCA frame in the 20 ms budget. Start
+        // a new budget on overrun instead of replaying missed motor frames.
+        xTaskDelayUntil(&cycle_start,pdMS_TO_TICKS(20));
     }
 }

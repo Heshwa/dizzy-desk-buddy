@@ -1,0 +1,4 @@
+PASS 60 BPM, three peaks at 164.0 degrees, returned to rest
+PASS 100 BPM, three peaks at 164.0 degrees, returned to rest
+PASS 130 BPM, three peaks at 164.0 degrees, returned to rest
+PASS both lifts, gesture dispatch, fault and quiet lockout

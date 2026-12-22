@@ -1,0 +1,122 @@
+[
+  {
+    "forward_mm": 297.35,
+    "side_mm": 15.053,
+    "settle": [
+      295.592,
+      297.771,
+      294.955,
+      298.616,
+      297.35,
+      297.35
+    ],
+    "peak_tilt": 10.82,
+    "wave": 162.941,
+    "fell": false,
+    "case": "89 g pack",
+    "friction": 0.78,
+    "mass_factor": 1,
+    "torque_factor": 1,
+    "reached": false
+  },
+  {
+    "forward_mm": 298.5,
+    "side_mm": 22.211,
+    "settle": [
+      296.679,
+      304.859,
+      299.47,
+      297.339,
+      298.5,
+      298.5
+    ],
+    "peak_tilt": 10.176,
+    "wave": 162.941,
+    "fell": false,
+    "case": "89 g pack",
+    "friction": 0.84,
+    "mass_factor": 1,
+    "torque_factor": 1,
+    "reached": false
+  },
+  {
+    "forward_mm": 298.391,
+    "side_mm": 16.718,
+    "settle": [
+      296.799,
+      299.947,
+      296.142,
+      301.26,
+      298.391,
+      298.391
+    ],
+    "peak_tilt": 11.13,
+    "wave": 162.941,
+    "fell": false,
+    "case": "89 g pack",
+    "friction": 0.78,
+    "mass_factor": 1,
+    "torque_factor": 0.9,
+    "reached": false
+  },
+  {
+    "forward_mm": 293.809,
+    "side_mm": 20.818,
+    "settle": [
+      292.874,
+      294.915,
+      292.488,
+      293.166,
+      293.809,
+      293.809
+    ],
+    "peak_tilt": 12.819,
+    "wave": 162.941,
+    "fell": false,
+    "case": "95 g pack",
+    "friction": 0.78,
+    "mass_factor": 1,
+    "torque_factor": 1,
+    "reached": false
+  },
+  {
+    "forward_mm": 298.659,
+    "side_mm": 22.526,
+    "settle": [
+      296.443,
+      301.274,
+      298.168,
+      298.659,
+      298.659,
+      298.659
+    ],
+    "peak_tilt": 10.192,
+    "wave": 162.941,
+    "fell": false,
+    "case": "95 g pack",
+    "friction": 0.84,
+    "mass_factor": 1,
+    "torque_factor": 1,
+    "reached": false
+  },
+  {
+    "forward_mm": 293.19,
+    "side_mm": 38.077,
+    "settle": [
+      291.259,
+      296.84,
+      290.646,
+      292.507,
+      293.19,
+      293.19
+    ],
+    "peak_tilt": 11.113,
+    "wave": 162.941,
+    "fell": false,
+    "case": "95 g pack",
+    "friction": 0.78,
+    "mass_factor": 1,
+    "torque_factor": 0.9,
+    "reached": false
+  }
+]

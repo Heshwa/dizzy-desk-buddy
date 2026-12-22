@@ -1,12 +1,31 @@
-# Dizzy desk pet project
+# Dizzy Desk Buddy
 
-> **Project status: early prototype.** Nothing here has been tested on physical hardware. The firmware compiles in CI, and the safety logic has host-side unit tests, but motion has never been run on a real device. Motor output (`CONFIG_DIZZY_ALLOW_MOTORS`) and floor arming (`CONFIG_DIZZY_ALLOW_FLOOR`) are off by default; do not enable them on real hardware without your own safety review. Licenses are set per part (see the table below and [LICENSE](LICENSE)). Outside components and their licenses are listed in [THIRD_PARTY.md](THIRD_PARTY.md). The V2 firmware also needs the Bosch BMI270 driver fetched into `v2/.work/bmi270` (see that file).
+Dizzy is a small, expressive desktop robot. **V2 M2 is the current prototype.** Its simulated sequence includes a 30 cm walk, a standing hold, three dances and a head-height wave. V1 is the original seated companion.
 
-This repository contains the original V1 simulation and the newer V2 full-motion prototype. For the current design and implementation, start with [Dizzy V2](v2/README.md). New contributors and agents should follow the [handover guide](HANDOVER.md) and use the [V2 test report](v2/reports/TEST-REPORT.md) to distinguish simulation results from hardware checks. The sections below document V1.
+**Ready for a workshop quote only.** No physical robot has passed testing. Keep purchases, final prints and powered motion on hold. Motor output and floor arming are disabled by default. The lighter model missed the 30 cm stop with the standard preset and needed separate calibration.
+
+[Status tracker](STATUS.md) · [Project memory](PROJECT_MEMORY.md) · [Handover](HANDOVER.md) · [V2 setup](v2/README.md) · [Test report](v2/reports/TEST-REPORT.md)
+
+![Dizzy V2 M2 assembly](v2/reports/M2/Assembly.png)
+
+## Explore the current prototype
+
+| Goal | Start here |
+| --- | --- |
+| Watch the sequence | [Complete film](v2/reports/M2/Complete.mp4) · [Webots recording](v2/reports/M2/Webots.mp4) · [All 30 expressions](v2/reports/M2/Faces.png) |
+| Try the controls | [Offline 3D player](v2/reports/M2/Dizzy-Studio.html) · [Webots setup](v2/README.md) · [Wokwi setup](v2/hardware/wokwi/README.md) |
+| Review the engineering | [CAD and reproduction](v2/cad/m2/README.md) · [Wiring](v2/hardware/M2-wiring.csv) · [Display and battery constraints](v2/hardware/M2-RELEASE.md) |
+| Get a quotation | [Workshop ZIP](v2/deliverables/Dizzy-M2-Engineering.zip) · [SHA-256](v2/deliverables/SHA256SUMS.txt) · [Cost sheet](v2/hardware/M2-BOM.csv) · [Quote request](v2/hardware/M2-ORDER.md) |
+
+Download and extract the ZIP, then open `START-HERE.md`. Open the [illustrated guide](v2/reports/M2/Guide.html) and the player locally in a browser. GitHub displays HTML as source. For development use the full repository and the [handover](HANDOVER.md).
+
+Licenses vary by component. See [LICENSE](LICENSE) and [third-party dependencies](THIRD_PARTY.md), including the Bosch BMI270 driver required for V2 firmware.
+
+## V1 seated companion
 
 Dizzy is a seated mini humanoid in Webots with two lifting mitten hands, a rotating head, animated 240×240 face on a recessed 1.28-inch round GC9A01 LCD, two touch zones, camera, speaker, clock, alarms, music controls, and a paired pet. The desktop voice service supports push-to-talk speech and typed requests using Gemini tools.
 
-The compact revision is about20.3cm tall and16.7cm across the hands. It keeps the selected parts, with higher shoulders, tapered forearms and smoothly blended mittens.
+The compact revision is about 20.3 cm tall and 16.7 cm across the hands. It keeps the selected parts, with higher shoulders, tapered forearms and smoothly blended mittens.
 
 The large top pad is for petting; the chest capsule starts/stops recording; the helmet ear buttons adjust volume. Use **Show components** to inspect the fitted board spaces. See [the seated design](SEATED_COMPANION_DESIGN.md) and [test report](reports/TEST_REPORT.md).
 

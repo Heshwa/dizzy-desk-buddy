@@ -1,0 +1,252 @@
+{
+  "body": [
+    {
+      "file": "Battery_door.obj",
+      "color": [
+        0.95,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "file": "Carrier.obj",
+      "color": [
+        0.11,
+        0.16,
+        0.2
+      ]
+    },
+    {
+      "file": "Speaker_grille.obj",
+      "color": [
+        0.35,
+        0.48,
+        0.56
+      ]
+    },
+    {
+      "file": "Talk_ring.obj",
+      "color": [
+        0.38,
+        0.69,
+        0.67
+      ]
+    },
+    {
+      "file": "Talk_key.obj",
+      "color": [
+        0.11,
+        0.16,
+        0.2
+      ]
+    },
+    {
+      "file": "Chest.obj",
+      "color": [
+        0.95,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "file": "Chassis.obj",
+      "color": [
+        0.95,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "file": "left_shoulder_cage.obj",
+      "color": [
+        0.11,
+        0.16,
+        0.2
+      ]
+    },
+    {
+      "file": "left_socket.obj",
+      "color": [
+        0.95,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "file": "right_shoulder_cage.obj",
+      "color": [
+        0.11,
+        0.16,
+        0.2
+      ]
+    },
+    {
+      "file": "right_socket.obj",
+      "color": [
+        0.95,
+        0.96,
+        0.95
+      ]
+    }
+  ],
+  "yaw": [
+    {
+      "file": "Fork.obj",
+      "color": [
+        0.35,
+        0.48,
+        0.56
+      ]
+    }
+  ],
+  "pitch": [
+    {
+      "file": "right_crown.obj",
+      "color": [
+        0.38,
+        0.69,
+        0.67
+      ]
+    },
+    {
+      "file": "left_crown.obj",
+      "color": [
+        0.38,
+        0.69,
+        0.67
+      ]
+    },
+    {
+      "file": "Helmet.obj",
+      "color": [
+        0.95,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "file": "Faceplate.obj",
+      "color": [
+        0.95,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "file": "Trim.obj",
+      "color": [
+        0.105,
+        0.13,
+        0.145
+      ]
+    }
+  ],
+  "left_arm": [
+    {
+      "file": "left_sleeve.obj",
+      "color": [
+        0.35,
+        0.48,
+        0.56
+      ]
+    },
+    {
+      "file": "left_accent.obj",
+      "color": [
+        0.38,
+        0.69,
+        0.67
+      ]
+    },
+    {
+      "file": "left_hand.obj",
+      "color": [
+        0.35,
+        0.48,
+        0.56
+      ]
+    }
+  ],
+  "left_hip": [
+    {
+      "file": "left_shin.obj",
+      "color": [
+        0.35,
+        0.48,
+        0.56
+      ]
+    }
+  ],
+  "left_ankle": [
+    {
+      "file": "left_upper.obj",
+      "color": [
+        0.95,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "file": "left_foot.obj",
+      "color": [
+        0.11,
+        0.16,
+        0.2
+      ]
+    }
+  ],
+  "right_arm": [
+    {
+      "file": "right_sleeve.obj",
+      "color": [
+        0.35,
+        0.48,
+        0.56
+      ]
+    },
+    {
+      "file": "right_accent.obj",
+      "color": [
+        0.38,
+        0.69,
+        0.67
+      ]
+    },
+    {
+      "file": "right_hand.obj",
+      "color": [
+        0.35,
+        0.48,
+        0.56
+      ]
+    }
+  ],
+  "right_hip": [
+    {
+      "file": "right_shin.obj",
+      "color": [
+        0.35,
+        0.48,
+        0.56
+      ]
+    }
+  ],
+  "right_ankle": [
+    {
+      "file": "right_upper.obj",
+      "color": [
+        0.95,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "file": "right_foot.obj",
+      "color": [
+        0.11,
+        0.16,
+        0.2
+      ]
+    }
+  ]
+}

@@ -12,6 +12,9 @@
     "ARM",
     "STOP",
     "LOW_BAT",
-    "TILT"
+    "TILT",
+    "FOOT_L",
+    "FOOT_R",
+    "MARGINAL"
   ]
 }

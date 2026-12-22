@@ -114,6 +114,8 @@ def shortcut(prompt):
         return 'alarm_set', {'at':due.isoformat()}, f'Alarm set for {due.strftime("%I:%M %p on %A").lstrip("0")}.'
     if normalized in ('look up','look down'):
         return 'head_pitch', {'degrees':20 if normalized.endswith('up') else -15}, 'Looking '+normalized.split()[-1]+'.'
+    if normalized in ('wave','wave hello','wave your hand','wave your right hand'):
+        return 'motion_play', {'name':'wave'}, 'Waving hello.'
     if normalized in ('send a wave','send good night'):
         return 'gesture_send', {'gesture':'wave' if normalized.endswith('wave') else 'goodnight'}, 'Gesture queued for delivery.'
     match = re.fullmatch(r'(?:set|start) (?:a )?timer for (\d+) (seconds?|minutes?)',normalized)

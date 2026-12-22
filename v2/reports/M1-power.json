@@ -1,0 +1,57 @@
+[
+  {
+    "V": 8.4,
+    "ohm": 0.06,
+    "board_min": 4.95465,
+    "motor_min": 4.80612,
+    "battery_min": 8.0378,
+    "input_max": 6.03672,
+    "rails_over_4V75": true,
+    "above_cutoff": true,
+    "within_7A5": true
+  },
+  {
+    "V": 7.4,
+    "ohm": 0.04,
+    "board_min": 4.95465,
+    "motor_min": 4.80612,
+    "battery_min": 7.12742,
+    "input_max": 6.81443,
+    "rails_over_4V75": true,
+    "above_cutoff": true,
+    "within_7A5": true
+  },
+  {
+    "V": 7.4,
+    "ohm": 0.09,
+    "board_min": 4.95465,
+    "motor_min": 4.80612,
+    "battery_min": 6.75391,
+    "input_max": 7.17879,
+    "rails_over_4V75": true,
+    "above_cutoff": false,
+    "within_7A5": true
+  },
+  {
+    "V": 7.0,
+    "ohm": 0.11,
+    "board_min": 4.95465,
+    "motor_min": 4.80612,
+    "battery_min": 6.13077,
+    "input_max": 7.90209,
+    "rails_over_4V75": true,
+    "above_cutoff": false,
+    "within_7A5": false
+  },
+  {
+    "V": 6.7,
+    "ohm": 0.13,
+    "board_min": 4.75122,
+    "motor_min": 4.37527,
+    "battery_min": 5.56981,
+    "input_max": 8.69375,
+    "rails_over_4V75": false,
+    "above_cutoff": false,
+    "within_7A5": false
+  }
+]
